@@ -4,6 +4,7 @@
 !index.html
 !events.json
 !CLAUDE.md
+!README.md
 !data/
 data/*
 !data/asbab_books.json
