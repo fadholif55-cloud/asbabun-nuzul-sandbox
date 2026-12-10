@@ -14,27 +14,6 @@
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
 
-<script src="https://cdn.tailwindcss.com"></script>
-<script>
-  tailwind.config = {
-    theme: {
-      extend: {
-        fontFamily: {
-          sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
-          mono: ['"JetBrains Mono"', 'ui-monospace', 'monospace'],
-          arabic: ['Amiri', 'serif'],
-        },
-        colors: {
-          parch: { 50:'#FBF7EE', 100:'#F5EDDB', 200:'#EADCBF', 300:'#DAC49A', 400:'#C4A673', 500:'#A98952' },
-          sand:  { 600:'#7A6443', 700:'#5E4C33', 800:'#3F3324', 900:'#2A2118' },
-          emer:  { 50:'#E7F1EC', 100:'#CFE3D9', 500:'#1F7A5C', 600:'#17664D', 700:'#0F4C3A', 800:'#0B3A2C', 900:'#082A20' },
-          gold:  { 300:'#E3C27F', 400:'#D4A853', 500:'#B8893A', 600:'#966D27' },
-          terra: { 400:'#CF7550', 500:'#B5532E', 600:'#933F21' },
-        },
-      },
-    },
-  };
-</script>
 
 <style>
   :root{
@@ -55,6 +34,7 @@
   .ayah .num{font-family:"Amiri",serif; color:var(--gold); font-size:1.1rem; padding:0 .25rem; white-space:nowrap;}
   .asbab-ar{font-family:"Amiri",serif; font-size:1.25rem; line-height:2.4; color:#1d1710; text-align:right; overflow-wrap:anywhere;}
   .asbab-ar .book-ayah{color:var(--emer); font-weight:700;}
+  @media (pointer:coarse){ .asb-tab, .asb-copy, .asb-badge{min-height:40px;} }
   .asbab-ar table{border-collapse:collapse; width:100%; margin:.5rem 0;}
   .asbab-ar td{border:1px solid rgba(90,70,40,.25); padding:.3rem .5rem; vertical-align:top;}
   .scroll-thin{scrollbar-width:thin; scrollbar-color:#C4A673 transparent;}
@@ -135,6 +115,7 @@
   details>summary{list-style:none; cursor:pointer;}
   details>summary::-webkit-details-marker{display:none;}
 </style>
+<link rel="stylesheet" href="assets/tailwind.css" />
 </head>
 
 <body class="h-screen overflow-hidden flex flex-col text-[14px]">
@@ -1360,10 +1341,30 @@ function openAsbabModal(sn, a){
       <div class="flex items-center justify-between p-4 border-b hairline"><h3 class="font-extrabold text-emer-800 text-[15px]">Asbāb al-Nuzūl · QS ${sn}:${a}</h3><button class="text-sand-600 text-[22px] leading-none px-2" data-asb-close aria-label="Tutup">×</button></div>
       <div class="p-4 overflow-y-auto scroll-thin">${asbabPanelHtml(asbabFor(sn, [a]))}</div>
     </div>`;
+  asbabPrevFocus = document.activeElement;
   m.classList.remove('hidden');
+  const cb = m.querySelector('[aria-label="Tutup"]'); if (cb) cb.focus();
 }
-function closeAsbabModal(){ const m = document.getElementById('asbabModal'); if (m) m.classList.add('hidden'); }
-document.addEventListener('keydown', ev => { if (ev.key === 'Escape') closeAsbabModal(); });
+let asbabPrevFocus = null;
+function closeAsbabModal(){
+  const m = document.getElementById('asbabModal');
+  if (!m || m.classList.contains('hidden')) return;
+  m.classList.add('hidden');
+  if (asbabPrevFocus && document.contains(asbabPrevFocus)) asbabPrevFocus.focus();
+  asbabPrevFocus = null;
+}
+document.addEventListener('keydown', ev => {
+  const m = document.getElementById('asbabModal');
+  if (!m || m.classList.contains('hidden')) return;
+  if (ev.key === 'Escape'){ closeAsbabModal(); return; }
+  if (ev.key !== 'Tab') return;
+  const f = [...m.querySelectorAll('button, [href], [tabindex]:not([tabindex="-1"])')].filter(x => !x.hidden && x.offsetParent !== null && !x.disabled);
+  if (!f.length) return;
+  const first = f[0], last = f[f.length - 1];
+  if (!m.contains(document.activeElement)){ ev.preventDefault(); first.focus(); }
+  else if (ev.shiftKey && document.activeElement === first){ ev.preventDefault(); last.focus(); }
+  else if (!ev.shiftKey && document.activeElement === last){ ev.preventDefault(); first.focus(); }
+});
 document.addEventListener('click', ev => {
   const t = ev.target.closest('.asb-tab');
   if (t){

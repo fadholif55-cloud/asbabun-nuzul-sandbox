@@ -1,4 +1,4 @@
-# Whitelist: hanya file produksi yang di-push
+# Whitelist: hanya file produksi + sumber build CSS yang di-push
 *
 !.gitignore
 !index.html
@@ -8,3 +8,12 @@
 !data/
 data/*
 !data/asbab_books.json
+!assets/
+assets/*
+!assets/tailwind.css
+!package.json
+!package-lock.json
+!tailwind.config.js
+!src/
+src/*
+!src/input.css
