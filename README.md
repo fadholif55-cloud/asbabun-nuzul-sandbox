@@ -4,7 +4,7 @@
 
 Data teks primer Asbāb al-Nuzūl (*al-Muḥarrar fī Asbāb Nuzūl al-Qurʾān* karya Khālid ibn Sulaymān al-Muzaynī dan *Asbāb Nuzūl al-Qurʾān* karya Abū al-Ḥasan al-Wāḥidī) bersumber dari [Quranpedia.net](https://quranpedia.net) (versi dump 2026-08-10).
 
-Teks *Lubāb al-Nuqūl fī Asbāb al-Nuzūl* karya Jalāl al-Dīn al-Suyūṭī diambil dari [al-Maktabah al-Shāmilah](https://shamela.ws/book/2247); setiap entri menautkan halaman sumbernya. Pencocokan riwayat ke nomor ayat dilakukan otomatis dan perlu diverifikasi.
+Teks *Lubāb al-Nuqūl fī Asbāb al-Nuzūl* karya Jalāl al-Dīn al-Suyūṭī diambil dari [al-Maktabah al-Shāmilah](https://shamela.ws/book/2247); setiap entri menautkan halaman sumbernya. Pemasangan riwayat ke nomor ayat dilakukan otomatis lalu ditinjau ulang secara manual.
 
 ## Pengembangan
 

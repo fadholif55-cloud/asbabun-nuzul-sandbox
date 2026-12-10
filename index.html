@@ -125,12 +125,7 @@
   <div class="h-14 px-3 lg:px-4 flex items-center gap-3">
     <!-- Brand -->
     <a href="#" class="flex items-center gap-2.5 min-w-0" aria-label="Asbabun Nuzul Geohistorical Sandbox">
-      <svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true" class="shrink-0">
-        <rect x="1" y="1" width="30" height="30" rx="7" fill="#0B3A2C" stroke="#D4A853" stroke-width="1.2"/>
-        <path d="M5 22 C9 15 12 18 15 12 S21 8 27 14" fill="none" stroke="#D4A853" stroke-width="1.4" stroke-linecap="round"/>
-        <path d="M5 26 C10 21 14 23 18 19 S24 17 27 19" fill="none" stroke="#7FB59E" stroke-width="1" stroke-linecap="round" opacity=".8"/>
-        <circle cx="15" cy="12" r="2.4" fill="#CF7550" stroke="#FBF7EE" stroke-width=".8"/>
-      </svg>
+      <span aria-hidden="true" lang="ar" dir="rtl" class="shrink-0 font-arabic text-gold-300 text-[26px] leading-none pr-2.5 border-r border-gold-500/40 -mt-1">سَبَب</span>
       <div class="min-w-0 leading-tight">
         <div class="font-extrabold tracking-tight text-[13.5px] sm:text-[15px] truncate">Asbabun Nuzul <span class="text-gold-300">Geohistorical</span> Sandbox</div>
         <div class="hidden sm:block kicker text-parch-300/80 !text-[9.5px]">Atlas Sabab al-Nuzul · Hijaz abad ke-7</div>
@@ -1258,7 +1253,14 @@ function asbabFor(surah, nums){
   }));
   return out;
 }
-const asbabRange = en => en.ayat_from === en.ayat_to ? String(en.ayat_from) : `${en.ayat_from}–${en.ayat_to}`;
+// Ayat yang benar-benar disebut (ayat_list), diringkas jadi rangkaian: [65,70,71] -> "65, 70–71"
+const asbabRange = en => {
+  const ns = [...new Set((en.ayat_list || []).filter(([s]) => s === en.surah).map(([, a]) => a))].sort((x, y) => x - y);
+  if (!ns.length) return en.ayat_from === en.ayat_to ? String(en.ayat_from) : `${en.ayat_from}–${en.ayat_to}`;
+  const runs = [];
+  ns.forEach(n => { const r = runs[runs.length - 1]; if (r && n === r[1] + 1) r[1] = n; else runs.push([n, n]); });
+  return runs.map(([a, b]) => a === b ? String(a) : `${a}–${b}`).join(', ');
+};
 function chicagoAsbab(en){
   const c = ASBAB.data.books[en.book_id].citation;
   const ed = c.editor ? `, ed. ${c.editor}` : '';
@@ -1338,7 +1340,7 @@ async function fillAsbab(e){
   const g = asbabFor(e.surah, nums);
   if (!ASBAB_ORDER.some(b => g[b].length)){ box.innerHTML = ''; return; }
   box.innerHTML = '<div class="kicker text-sand-600 mb-1.5">Teks Primer Kitab (Asbāb al-Nuzūl)</div>' + asbabPanelHtml(g) +
-    '<p class="text-[10.5px] text-sand-600 mt-2">Teks Arab ditampilkan utuh. al-Wāḥidī dan al-Muzaynī dari dataset Quranpedia.net (dump ' + esc(d.source.dump_version) + '; juz dan halaman mengikuti edisi digital tersebut). al-Suyūṭī dari al-Maktabah al-Shāmilah (halaman mengikuti edisi cetak); pencocokan ke ayat dilakukan otomatis dan perlu diverifikasi.</p>';
+    '<p class="text-[10.5px] text-sand-600 mt-2">Teks Arab ditampilkan utuh. al-Wāḥidī dan al-Muzaynī dari dataset Quranpedia.net (dump ' + esc(d.source.dump_version) + '; juz dan halaman mengikuti edisi digital tersebut). al-Suyūṭī dari al-Maktabah al-Shāmilah (halaman mengikuti edisi cetak); pemasangan riwayat ke ayat dilakukan otomatis lalu ditinjau ulang. Untuk kutipan ilmiah, rujuk halaman Syamilah yang ditautkan.</p>';
 }
 function openAsbabModal(sn, a){
   let m = document.getElementById('asbabModal');

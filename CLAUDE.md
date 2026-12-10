@@ -17,5 +17,6 @@
 ## Dataset Lubāb al-Nuqūl (al-Suyūṭī) dari Maktabah Syamilah: book_id 2247
 - Sumber: shamela.ws/book/2247 (ed. Aḥmad ʿAbd al-Shāfī, Beirut: Dār al-Kutub al-ʿIlmiyyah, t.t.; nomor halaman = edisi cetak). Cache HTML di `data/raw/shamela-2247/`.
 - Skrip `lubab_syamilah.py`: `fetch` (unduh halaman), `build` (potong per "قوله تعالى", cocokkan ayat, gabung ke `data/asbab_books.json`). Field tambahan: `shamela_url`, `page_end`, `match` (cara pencocokan ayat; hasil otomatis, perlu verifikasi).
+- Koreksi manual pemasangan ayat ada di `OVERRIDES` / `EXTRA_PAIRS` dalam `lubab_syamilah.py` (kunci: halaman cetak + awal teks). Tambahkan koreksi di sana, jangan edit JSON langsung.
 - `migrate_asbab.py` menulis ulang `data/asbab_books.json` tanpa Lubāb: setelah menjalankannya, jalankan lagi `python3 lubab_syamilah.py build`.
 - Teks Arab sama aturannya: utuh, hanya tombol/jangkar situs dan tag `<p>` yang dibuang.
