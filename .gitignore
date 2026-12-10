@@ -1,0 +1,9 @@
+# Whitelist: hanya file produksi yang di-push
+*
+!.gitignore
+!index.html
+!events.json
+!CLAUDE.md
+!data/
+data/*
+!data/asbab_books.json

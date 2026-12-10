@@ -1,0 +1,1595 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>Asbabun Nuzul Geohistorical Sandbox</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230F4C3A'/%3E%3Cpath d='M32 14c-5-4-12-5-19-4v38c7-1 14 0 19 4 5-4 12-5 19-4V10c-7-1-14 0-19 4Z' fill='%23F5EDDB'/%3E%3Cpath d='M32 14v38' stroke='%230F4C3A' stroke-width='2.5'/%3E%3Ccircle cx='42' cy='27' r='4.5' fill='%23B8893A'/%3E%3Cpath d='M42 31.5V38' stroke='%23B8893A' stroke-width='2.5' stroke-linecap='round'/%3E%3C/svg%3E" />
+<meta name="description" content="Platform riset & edukasi Ilmu Al-Qur'an dan Tafsir: visualisasi Sabab al-Nuzul di atas peta topografi Hijaz secara kronologis dan geografis." />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        fontFamily: {
+          sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+          mono: ['"JetBrains Mono"', 'ui-monospace', 'monospace'],
+          arabic: ['Amiri', 'serif'],
+        },
+        colors: {
+          parch: { 50:'#FBF7EE', 100:'#F5EDDB', 200:'#EADCBF', 300:'#DAC49A', 400:'#C4A673', 500:'#A98952' },
+          sand:  { 600:'#7A6443', 700:'#5E4C33', 800:'#3F3324', 900:'#2A2118' },
+          emer:  { 50:'#E7F1EC', 100:'#CFE3D9', 500:'#1F7A5C', 600:'#17664D', 700:'#0F4C3A', 800:'#0B3A2C', 900:'#082A20' },
+          gold:  { 300:'#E3C27F', 400:'#D4A853', 500:'#B8893A', 600:'#966D27' },
+          terra: { 400:'#CF7550', 500:'#B5532E', 600:'#933F21' },
+        },
+      },
+    },
+  };
+</script>
+
+<style>
+  :root{
+    --parch-50:#FBF7EE; --parch-100:#F5EDDB; --parch-200:#EADCBF; --parch-300:#DAC49A;
+    --ink:#2A2118; --ink-soft:#5E4C33; --emer:#0F4C3A; --emer-500:#1F7A5C;
+    --gold:#B8893A; --gold-400:#D4A853; --terra:#B5532E;
+  }
+  html,body{height:100%;}
+  body{
+    font-family:"Plus Jakarta Sans",system-ui,sans-serif; color:var(--ink);
+    background:var(--parch-100);
+    background-image:
+      radial-gradient(ellipse at 20% 0%, rgba(212,168,83,.10), transparent 55%),
+      radial-gradient(ellipse at 100% 100%, rgba(15,76,58,.07), transparent 50%);
+  }
+  .font-arabic{font-family:"Amiri",serif;}
+  .ayah{font-family:"Amiri",serif; font-size:1.65rem; line-height:2.45; color:#1d1710; word-spacing:.06em;}
+  .ayah .num{font-family:"Amiri",serif; color:var(--gold); font-size:1.1rem; padding:0 .25rem; white-space:nowrap;}
+  .asbab-ar{font-family:"Amiri",serif; font-size:1.25rem; line-height:2.4; color:#1d1710; text-align:right; overflow-wrap:anywhere;}
+  .asbab-ar .book-ayah{color:var(--emer); font-weight:700;}
+  .asbab-ar table{border-collapse:collapse; width:100%; margin:.5rem 0;}
+  .asbab-ar td{border:1px solid rgba(90,70,40,.25); padding:.3rem .5rem; vertical-align:top;}
+  .scroll-thin{scrollbar-width:thin; scrollbar-color:#C4A673 transparent;}
+  .scroll-thin::-webkit-scrollbar{width:6px;height:6px}
+  .scroll-thin::-webkit-scrollbar-thumb{background:#C4A673;border-radius:6px}
+  .paper{background:linear-gradient(180deg,#FBF7EE 0%,#F7F0E0 100%);}
+  .hairline{border-color:rgba(94,76,51,.18);}
+  .kicker{font-family:"JetBrains Mono",monospace; font-size:.66rem; letter-spacing:.14em; text-transform:uppercase;}
+
+  /* Event cards */
+  .ev-card{position:relative; transition:background .2s, border-color .2s, box-shadow .2s, transform .2s;}
+  .ev-card:hover{background:#FFFBF2; border-color:rgba(184,137,58,.5);}
+  .ev-card.active{background:#fff; border-color:var(--gold); box-shadow:0 6px 22px -10px rgba(15,76,58,.45), inset 4px 0 0 var(--emer);}
+  .ev-card.active .ev-code{background:var(--emer); color:#F5EDDB;}
+  .td-step[aria-pressed="true"]{background:var(--emer); color:#F5EDDB; border-color:var(--emer);}
+  .sr-card{transition:background .2s, border-color .2s, box-shadow .2s;}
+  .sr-card:hover{background:#FFFBF2; border-color:rgba(184,137,58,.5);}
+  .sr-card.active{background:#fff; border-color:var(--gold); box-shadow:0 6px 22px -10px rgba(15,76,58,.45), inset 4px 0 0 var(--emer);}
+  .ev-card:focus-visible{outline:2px solid var(--emer-500); outline-offset:2px;}
+
+  /* Phase pills */
+  .pill{transition:all .15s;}
+  .pill[aria-pressed="true"]{background:var(--emer); color:#F5EDDB; border-color:var(--emer);}
+
+  /* Tabs */
+  .tab-btn[aria-selected="true"]{color:var(--emer); border-color:var(--gold);}
+  .tab-btn[aria-selected="true"] .tab-dot{background:var(--gold);}
+
+  /* Map */
+  #map{background:#E8DFCC;}
+  .leaflet-container{font-family:"Plus Jakarta Sans",sans-serif;}
+  .leaflet-tile-pane{filter:sepia(.28) saturate(.92) contrast(1.02);}
+  .leaflet-popup-content-wrapper,.leaflet-popup-tip{background:#FBF7EE; color:var(--ink); box-shadow:0 8px 24px -8px rgba(42,33,24,.4);}
+  .leaflet-popup-content{margin:10px 14px; font-size:12.5px; line-height:1.45;}
+  .leaflet-tooltip.geo-label{background:rgba(251,247,238,.94); border:1px solid rgba(94,76,51,.25); color:var(--ink); font-size:11px; font-weight:600; box-shadow:none; padding:2px 7px; border-radius:6px;}
+  .leaflet-tooltip.geo-label:before{display:none;}
+  .leaflet-tooltip.tribe-label{background:transparent; border:none; box-shadow:none; font-family:"JetBrains Mono",monospace; font-size:10px; font-weight:600; letter-spacing:.08em; text-transform:uppercase; color:#5E4C33; text-shadow:0 0 3px #fff,0 0 6px #fff;}
+  .leaflet-tooltip.tribe-label:before{display:none;}
+  .leaflet-control-attribution{font-size:9.5px; background:rgba(251,247,238,.82)!important;}
+
+  .pulse-wrap{position:relative; width:22px; height:22px;}
+  .pulse-core{position:absolute; inset:5px; border-radius:9999px; background:var(--terra); border:2px solid #fff; box-shadow:0 0 0 2px rgba(181,83,46,.35), 0 3px 8px rgba(0,0,0,.35);}
+  .pulse-ring{position:absolute; inset:0; border-radius:9999px; border:2px solid var(--terra); animation:pulse 1.9s ease-out infinite; opacity:0;}
+  .pulse-ring.r2{animation-delay:.95s;}
+  @keyframes pulse{0%{transform:scale(.6);opacity:.9}100%{transform:scale(3.1);opacity:0}}
+  .site-dot{width:12px;height:12px;border-radius:9999px;background:var(--emer);border:2px solid #FBF7EE;box-shadow:0 1px 4px rgba(0,0,0,.35);}
+  .site-dot.mk{background:var(--gold);}
+  .wp-dot{width:9px;height:9px;border-radius:9999px;background:#FBF7EE;border:2px solid var(--ink-soft);}
+  .arrow-icon svg{display:block; overflow:visible;}
+  @media (prefers-reduced-motion: reduce){ .pulse-ring{animation:none; opacity:.4} }
+
+  /* Dropdown */
+  .menu{transform-origin:top right; transition:opacity .15s, transform .15s;}
+  .menu[hidden]{display:block!important; opacity:0; transform:scale(.97) translateY(-4px); pointer-events:none;}
+
+  /* Toggle switch */
+  .seg button[aria-pressed="true"]{background:#F5EDDB; color:#0F4C3A; box-shadow:0 1px 2px rgba(0,0,0,.2);}
+
+  /* Modal */
+  .modal-backdrop{background:rgba(26,20,14,.55); backdrop-filter:blur(2px);}
+
+  /* Responsive panel switching */
+  @media (max-width:1023px){
+    .panel{position:absolute!important; inset:0!important; width:auto!important; display:none!important;}
+    .panel.is-active{display:flex!important;}
+  }
+  .mtab[aria-current="page"]{color:#0F4C3A;}
+  .mtab[aria-current="page"] .mtab-bar{opacity:1;}
+
+  .toast{transition:opacity .25s, transform .25s;}
+  .toast.hide{opacity:0; transform:translate(-50%,10px); pointer-events:none;}
+
+  .prose-iat p{margin:.55rem 0; line-height:1.72;}
+  .prose-iat strong{color:#0F4C3A;}
+  .prose-iat em{color:#5E4C33;}
+  .term{font-style:italic; color:#0F4C3A;}
+  .badge-status{font-family:"JetBrains Mono",monospace; font-size:.66rem; letter-spacing:.06em;}
+  details>summary{list-style:none; cursor:pointer;}
+  details>summary::-webkit-details-marker{display:none;}
+</style>
+</head>
+
+<body class="h-screen overflow-hidden flex flex-col text-[14px]">
+
+<!-- ===================== TOP NAV ===================== -->
+<header class="relative z-[1100] shrink-0 bg-emer-800 text-parch-100 border-b border-gold-500/40">
+  <div class="h-14 px-3 lg:px-4 flex items-center gap-3">
+    <!-- Brand -->
+    <a href="#" class="flex items-center gap-2.5 min-w-0" aria-label="Asbabun Nuzul Geohistorical Sandbox">
+      <svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true" class="shrink-0">
+        <rect x="1" y="1" width="30" height="30" rx="7" fill="#0B3A2C" stroke="#D4A853" stroke-width="1.2"/>
+        <path d="M5 22 C9 15 12 18 15 12 S21 8 27 14" fill="none" stroke="#D4A853" stroke-width="1.4" stroke-linecap="round"/>
+        <path d="M5 26 C10 21 14 23 18 19 S24 17 27 19" fill="none" stroke="#7FB59E" stroke-width="1" stroke-linecap="round" opacity=".8"/>
+        <circle cx="15" cy="12" r="2.4" fill="#CF7550" stroke="#FBF7EE" stroke-width=".8"/>
+      </svg>
+      <div class="min-w-0 leading-tight">
+        <div class="font-extrabold tracking-tight text-[13.5px] sm:text-[15px] truncate">Asbabun Nuzul <span class="text-gold-300">Geohistorical</span> Sandbox</div>
+        <div class="hidden sm:block kicker text-parch-300/80 !text-[9.5px]">Atlas Sabab al-Nuzul · Hijaz abad ke-7</div>
+      </div>
+    </a>
+
+    <div class="flex-1"></div>
+
+    <!-- Order toggle -->
+    <div class="hidden md:flex items-center gap-2">
+      <span class="kicker text-parch-300/80">Urutan</span>
+      <div class="seg flex rounded-lg bg-emer-900/70 p-0.5 border border-parch-100/10" role="group" aria-label="Mode urutan wahyu">
+        <button data-order="chrono" aria-pressed="true" class="px-2.5 py-1 rounded-md text-[12px] font-semibold text-parch-200">Kronologis Nuzul</button>
+        <button data-order="mushaf" aria-pressed="false" class="px-2.5 py-1 rounded-md text-[12px] font-semibold text-parch-200">Mushaf</button>
+      </div>
+    </div>
+
+    <!-- Layers -->
+    <div class="relative">
+      <button id="layersBtn" aria-haspopup="true" aria-expanded="false" aria-controls="layersMenu"
+        class="flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg border border-parch-100/20 hover:bg-emer-700 text-[12.5px] font-semibold">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3 2 8l10 5 10-5-10-5Z"/><path d="m2 13 10 5 10-5"/><path d="m2 18 10 5 10-5" opacity=".5"/></svg>
+        <span class="hidden sm:inline">Lapisan Peta</span>
+        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+      </button>
+      <div id="layersMenu" hidden role="menu"
+        class="menu absolute right-0 mt-2 w-[300px] rounded-xl bg-parch-50 text-sand-900 shadow-2xl border hairline p-3">
+        <div class="kicker text-sand-600 mb-2">Tribal &amp; Geopolitical Layers</div>
+        <label class="flex gap-3 p-2 rounded-lg hover:bg-parch-100 cursor-pointer">
+          <input type="checkbox" id="lyrRoutes" class="mt-0.5 accent-emer-700 w-4 h-4" />
+          <span>
+            <span class="block font-semibold text-[13px]">Layer 1 · Jalur Perdagangan &amp; Hijrah</span>
+            <span class="block text-[11.5px] text-sand-600 leading-snug">Riḥlat al-Syitā' (Makkah–Yaman), Riḥlat al-Ṣaif (Makkah–Syam), rute Hijrah 1 H.</span>
+          </span>
+        </label>
+        <label class="flex gap-3 p-2 rounded-lg hover:bg-parch-100 cursor-pointer">
+          <input type="checkbox" id="lyrTribes" class="mt-0.5 accent-emer-700 w-4 h-4" />
+          <span>
+            <span class="block font-semibold text-[13px]">Layer 2 · Wilayah Kabilah Utama</span>
+            <span class="block text-[11.5px] text-sand-600 leading-snug">Quraisy, Aus &amp; Khazraj, Tsaqif, Hawazin, Bani Nadhir &amp; Quraizhah, Ghassan/Romawi.</span>
+          </span>
+        </label>
+        <label class="flex gap-3 p-2 rounded-lg hover:bg-parch-100 cursor-pointer">
+          <input type="checkbox" id="lyrSites" class="mt-0.5 accent-emer-700 w-4 h-4" checked />
+          <span>
+            <span class="block font-semibold text-[13px]">Titik Seluruh Peristiwa</span>
+            <span class="block text-[11.5px] text-sand-600 leading-snug">Penanda kecil untuk semua lokasi dalam dataset.</span>
+          </span>
+        </label>
+        <div class="border-t hairline mt-2 pt-2">
+          <div class="kicker text-sand-600 mb-1.5">Peta Dasar</div>
+          <div class="grid grid-cols-3 gap-1.5" role="radiogroup" aria-label="Peta dasar">
+            <button data-base="topo" aria-checked="true" role="radio" class="base-btn text-[11.5px] font-semibold rounded-md border hairline py-1.5">Topografi</button>
+            <button data-base="terrain" aria-checked="false" role="radio" class="base-btn text-[11.5px] font-semibold rounded-md border hairline py-1.5">Relief</button>
+            <button data-base="sat" aria-checked="false" role="radio" class="base-btn text-[11.5px] font-semibold rounded-md border hairline py-1.5">Satelit</button>
+          </div>
+        </div>
+        <div class="border-t hairline mt-2 pt-2 text-[11px] text-sand-600 leading-snug">
+          <div class="flex items-center gap-2"><span class="inline-block w-6 border-t-2 border-dashed" style="border-color:#B8893A"></span> Rute dagang Quraisy</div>
+          <div class="flex items-center gap-2"><span class="inline-block w-6 border-t-[3px]" style="border-color:#0F4C3A"></span> Rute Hijrah (rekonstruksi)</div>
+          <div class="flex items-center gap-2"><span class="inline-block w-6 border-t-2" style="border-color:#B5532E"></span> Pergerakan pihak lawan</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Journey -->
+    <button id="journeyBtn" class="flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg bg-gold-500 hover:bg-gold-400 text-emer-900 text-[12.5px] font-bold">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="6" cy="18" r="2.5"/><circle cx="18" cy="6" r="2.5"/><path d="M8.5 17.5c5 0 2-11 7-11"/></svg>
+      <span class="hidden sm:inline">Journey Simulator</span>
+    </button>
+  </div>
+
+  <!-- Order toggle (mobile row) -->
+  <div class="md:hidden px-3 pb-2 flex items-center gap-2">
+    <span class="kicker text-parch-300/80">Urutan</span>
+    <div class="seg flex rounded-lg bg-emer-900/70 p-0.5 border border-parch-100/10" role="group" aria-label="Mode urutan wahyu (mobile)">
+      <button data-order="chrono" aria-pressed="true" class="px-2.5 py-1 rounded-md text-[12px] font-semibold text-parch-200">Kronologis Nuzul</button>
+      <button data-order="mushaf" aria-pressed="false" class="px-2.5 py-1 rounded-md text-[12px] font-semibold text-parch-200">Mushaf</button>
+    </div>
+  </div>
+</header>
+
+<!-- ===================== WORKSPACE ===================== -->
+<main class="relative flex-1 min-h-0 flex">
+
+  <!-- ===== LEFT PANEL ===== -->
+  <section id="panel-list" data-panel="list" class="panel flex flex-col min-h-0 lg:w-[26%] lg:min-w-[280px] border-r hairline paper" aria-label="Daftar ayat dan linimasa wahyu">
+    <div class="p-3 border-b hairline space-y-2.5">
+      <div class="relative">
+        <svg class="absolute left-2.5 top-1/2 -translate-y-1/2 text-sand-600" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input id="search" type="search" placeholder="Cari surah, tema, atau lokasi…" autocomplete="off"
+          class="w-full pl-8 pr-3 py-2 rounded-lg bg-white/80 border hairline focus:outline-none focus:ring-2 focus:ring-emer-500/40 text-[13px] placeholder:text-sand-600/70" aria-label="Cari peristiwa" />
+      </div>
+      <div id="modeToggle" class="flex gap-1.5" role="group" aria-label="Mode daftar">
+        <button class="pill flex-1 px-2.5 py-1 rounded-full border hairline text-[11.5px] font-semibold bg-white/70" data-mode="sabab" aria-pressed="true">Kajian Sabab (15+)</button>
+        <button class="pill flex-1 px-2.5 py-1 rounded-full border hairline text-[11.5px] font-semibold bg-white/70" data-mode="surah" aria-pressed="false">Jelajah 114 Surah</button>
+      </div>
+      <div id="surahTools" hidden class="space-y-2">
+        <div id="surahFilter" class="flex flex-wrap gap-1.5" role="group" aria-label="Filter Makkiyah/Madaniyah">
+          <button class="pill px-2.5 py-1 rounded-full border hairline text-[11.5px] font-semibold bg-white/70" data-tempat="all" aria-pressed="true">Semua</button>
+          <button class="pill px-2.5 py-1 rounded-full border hairline text-[11.5px] font-semibold bg-white/70" data-tempat="Mekah" aria-pressed="false">Makkiyah</button>
+          <button class="pill px-2.5 py-1 rounded-full border hairline text-[11.5px] font-semibold bg-white/70" data-tempat="Madinah" aria-pressed="false">Madaniyah</button>
+        </div>
+        <label class="flex items-center gap-2 text-[11.5px] text-sand-700">Rentang ayat
+          <input id="ayatRange" type="text" value="1-5" inputmode="numeric" maxlength="9" autocomplete="off" aria-label="Rentang ayat, contoh 1-5"
+            class="w-24 px-2 py-1 rounded-lg bg-white/80 border hairline font-mono text-[12px] focus:outline-none focus:ring-2 focus:ring-emer-500/40" />
+          <span class="text-sand-600">mis. 1-5 atau 255</span>
+        </label>
+      </div>
+      <div id="phasePills" class="flex flex-wrap gap-1.5" role="group" aria-label="Filter fase">
+        <button class="pill px-2.5 py-1 rounded-full border hairline text-[11.5px] font-semibold bg-white/70" data-phase="all" aria-pressed="true">Semua Fase</button>
+        <button class="pill px-2.5 py-1 rounded-full border hairline text-[11.5px] font-semibold bg-white/70" data-phase="makkiyah-awal" aria-pressed="false">Makkiyah Awal</button>
+        <button class="pill px-2.5 py-1 rounded-full border hairline text-[11.5px] font-semibold bg-white/70" data-phase="makkiyah-pertengahan" aria-pressed="false">Makkiyah Pertengahan</button>
+        <button class="pill px-2.5 py-1 rounded-full border hairline text-[11.5px] font-semibold bg-white/70" data-phase="makkiyah-akhir" aria-pressed="false">Makkiyah Akhir</button>
+        <button class="pill px-2.5 py-1 rounded-full border hairline text-[11.5px] font-semibold bg-white/70" data-phase="madaniyah" aria-pressed="false">Madaniyah</button>
+      </div>
+      <div class="flex items-center justify-between text-[11px] text-sand-600">
+        <span id="listMeta" class="font-mono"></span>
+        <button id="phaseInfoBtn" class="underline decoration-dotted underline-offset-2 hover:text-emer-700">Tentang periodisasi</button>
+      </div>
+      <div id="phaseInfo" hidden class="text-[11.5px] leading-snug text-sand-700 bg-parch-100 border hairline rounded-lg p-2.5">
+        Periodisasi heuristik berbasis kronologi sirah: <b>Makkiyah Awal</b> (th. 1–4 kenabian: dakwah sirriyah s.d. awal jahriyah), <b>Pertengahan</b> (th. 5–9: persekusi, hijrah Habasyah, boikot Syi'b), <b>Akhir</b> (th. 10–13: <span class="term">'Ām al-Ḥuzn</span> s.d. Hijrah), <b>Madaniyah</b> (pasca-Hijrah, 1–10 H). Klasifikasi <span class="term">Makkiyah/Madaniyah</span> mengikuti kriteria <span class="term">zamānī</span> (sebelum/sesudah Hijrah), bukan tempat turun.
+      </div>
+    </div>
+    <ol id="eventList" class="flex-1 min-h-0 overflow-y-auto scroll-thin p-3 space-y-2 relative" aria-label="Daftar peristiwa"></ol>
+  </section>
+
+  <!-- ===== CENTER PANEL (MAP) ===== -->
+  <section id="panel-map" data-panel="map" class="panel flex-col min-h-0 lg:flex lg:w-[42%] relative" aria-label="Peta topografi Hijaz">
+    <div id="map" class="absolute inset-0"></div>
+
+    <!-- Map title chip -->
+    <div class="pointer-events-none absolute top-3 left-3 z-[500] max-w-[70%]">
+      <div class="pointer-events-auto inline-flex items-center gap-2 rounded-lg bg-parch-50/95 border hairline px-2.5 py-1.5 shadow">
+        <span class="w-2 h-2 rounded-full bg-terra-500"></span>
+        <span id="mapChip" class="text-[12px] font-semibold truncate">Hijaz</span>
+      </div>
+    </div>
+
+    <!-- Custom zoom -->
+    <div class="absolute top-3 right-3 z-[500] flex flex-col rounded-xl overflow-hidden bg-parch-50/95 border hairline shadow" role="group" aria-label="Kontrol peta">
+      <button id="zIn" class="w-9 h-9 grid place-items-center hover:bg-parch-200 border-b hairline" aria-label="Perbesar" title="Perbesar">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 5v14M5 12h14"/></svg></button>
+      <button id="zOut" class="w-9 h-9 grid place-items-center hover:bg-parch-200 border-b hairline" aria-label="Perkecil" title="Perkecil">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14"/></svg></button>
+      <button id="zEvent" class="w-9 h-9 grid place-items-center hover:bg-parch-200 border-b hairline" aria-label="Fokus ke peristiwa aktif" title="Fokus ke peristiwa aktif">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/></svg></button>
+      <button id="zHijaz" class="w-9 h-9 grid place-items-center hover:bg-parch-200" aria-label="Tampilkan seluruh Hijaz" title="Seluruh Hijaz">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
+    </div>
+
+    <!-- Floating Geo-Info Card -->
+    <div id="geoCard" class="absolute left-3 bottom-3 z-[500] w-[min(330px,calc(100%-1.5rem))] rounded-xl bg-parch-50/90 backdrop-blur border hairline shadow-xl">
+      <button id="geoToggle" class="w-full flex items-center justify-between px-3 pt-2.5 pb-1.5" aria-expanded="true" aria-controls="geoBody">
+        <span class="kicker text-emer-700">Geo-Info · Lokasi Nuzul</span>
+        <svg id="geoChevron" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="transition-transform"><path d="m6 15 6-6 6 6"/></svg>
+      </button>
+      <div id="geoBody" class="px-3 pb-3 text-[12px] space-y-1.5"></div>
+    </div>
+  </section>
+
+  <!-- ===== RIGHT PANEL ===== -->
+  <section id="panel-tafsir" data-panel="tafsir" class="panel flex-col min-h-0 lg:flex lg:w-[32%] lg:min-w-[340px] border-l hairline paper" aria-label="Bedah ayat">
+    <div id="tafsirScroll" class="flex-1 min-h-0 overflow-y-auto scroll-thin">
+      <div id="ayahHeader" class="p-4 border-b hairline"></div>
+      <div class="sticky top-0 z-10 bg-parch-50/95 backdrop-blur border-b hairline px-2">
+        <div class="flex" role="tablist" aria-label="Analisis konteks">
+          <button role="tab" id="tab-micro" aria-controls="tp-micro" aria-selected="true" class="tab-btn flex-1 px-2 py-2.5 border-b-2 border-transparent text-[12px] font-bold text-sand-600 hover:text-emer-700">
+            <span class="tab-dot inline-block w-1.5 h-1.5 rounded-full bg-transparent align-middle mr-1"></span>Konteks Mikro</button>
+          <button role="tab" id="tab-macro" aria-controls="tp-macro" aria-selected="false" class="tab-btn flex-1 px-2 py-2.5 border-b-2 border-transparent text-[12px] font-bold text-sand-600 hover:text-emer-700">
+            <span class="tab-dot inline-block w-1.5 h-1.5 rounded-full bg-transparent align-middle mr-1"></span>Konteks Makro</button>
+          <button role="tab" id="tab-muna" aria-controls="tp-muna" aria-selected="false" class="tab-btn flex-1 px-2 py-2.5 border-b-2 border-transparent text-[12px] font-bold text-sand-600 hover:text-emer-700">
+            <span class="tab-dot inline-block w-1.5 h-1.5 rounded-full bg-transparent align-middle mr-1"></span>Munasabah</button>
+          <button role="tab" id="tab-mufassir" aria-controls="tp-mufassir" aria-selected="false" class="tab-btn flex-1 px-2 py-2.5 border-b-2 border-transparent text-[12px] font-bold text-sand-600 hover:text-emer-700">
+            <span class="tab-dot inline-block w-1.5 h-1.5 rounded-full bg-transparent align-middle mr-1"></span>Mufassir</button>
+        </div>
+      </div>
+      <div class="p-4">
+        <div role="tabpanel" id="tp-micro" aria-labelledby="tab-micro"></div>
+        <div role="tabpanel" id="tp-macro" aria-labelledby="tab-macro" hidden></div>
+        <div role="tabpanel" id="tp-muna" aria-labelledby="tab-muna" hidden></div>
+        <div role="tabpanel" id="tp-mufassir" aria-labelledby="tab-mufassir" hidden></div>
+      </div>
+    </div>
+    <div class="shrink-0 border-t hairline p-3 bg-parch-50 flex items-center gap-2">
+      <button id="citeBtn" class="flex-1 flex items-center justify-center gap-2 px-3 py-2.5 rounded-lg bg-emer-700 hover:bg-emer-600 text-parch-50 font-bold text-[13px]">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg>
+        Salin Sitasi Akademik
+      </button>
+      <button id="citePreviewBtn" class="px-3 py-2.5 rounded-lg border hairline bg-white/70 hover:bg-white text-[12px] font-semibold" aria-expanded="false" aria-controls="citePreview" title="Pratinjau sitasi">Pratinjau</button>
+      <button id="mdDownloadBtn" class="px-3 py-2.5 rounded-lg border hairline bg-white/70 hover:bg-white text-[12px] font-semibold whitespace-nowrap" title="Unduh ringkasan riset sebagai Markdown">Unduh Riset (.md)</button>
+    </div>
+    <div id="citePreview" hidden class="shrink-0 border-t hairline px-3 pb-3 pt-2 bg-parch-100 text-[11.5px] leading-relaxed max-h-48 overflow-y-auto scroll-thin"></div>
+  </section>
+</main>
+
+<footer class="shrink-0 px-3 py-1 border-t hairline bg-parch-50 text-[10.5px] text-sand-600 text-center truncate">
+  Data Asbāb al-Nuzūl bersumber dari <a href="https://quranpedia.net" target="_blank" rel="noopener noreferrer" class="underline decoration-dotted underline-offset-2 hover:text-emer-700">Quranpedia.net</a> (dump 2026-08-10).
+</footer>
+
+<!-- ===================== MOBILE BOTTOM NAV ===================== -->
+<nav class="lg:hidden shrink-0 h-14 bg-parch-50 border-t hairline grid grid-cols-3 z-[1050]" aria-label="Navigasi panel">
+  <button class="mtab relative flex flex-col items-center justify-center gap-0.5 text-sand-600 text-[11px] font-bold" data-target="list" aria-current="page">
+    <span class="mtab-bar absolute top-0 left-6 right-6 h-0.5 bg-gold-500 opacity-0"></span>
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M8 6h13M8 12h13M8 18h13"/><circle cx="3.5" cy="6" r="1"/><circle cx="3.5" cy="12" r="1"/><circle cx="3.5" cy="18" r="1"/></svg>
+    Daftar Ayat
+  </button>
+  <button class="mtab relative flex flex-col items-center justify-center gap-0.5 text-sand-600 text-[11px] font-bold" data-target="map">
+    <span class="mtab-bar absolute top-0 left-6 right-6 h-0.5 bg-gold-500 opacity-0"></span>
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="m9 4-6 2v14l6-2 6 2 6-2V4l-6 2-6-2Z"/><path d="M9 4v14M15 6v14"/></svg>
+    Peta
+  </button>
+  <button class="mtab relative flex flex-col items-center justify-center gap-0.5 text-sand-600 text-[11px] font-bold" data-target="tafsir">
+    <span class="mtab-bar absolute top-0 left-6 right-6 h-0.5 bg-gold-500 opacity-0"></span>
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M4 5a2 2 0 0 1 2-2h12v16H6a2 2 0 0 0-2 2V5Z"/><path d="M4 19a2 2 0 0 1 2-2h12"/><path d="M9 7h6"/></svg>
+    Panel Tafsir
+  </button>
+</nav>
+
+<!-- ===================== JOURNEY MODAL ===================== -->
+<div id="journeyModal" class="fixed inset-0 z-[2000] hidden" role="dialog" aria-modal="true" aria-labelledby="jTitle">
+  <div class="modal-backdrop absolute inset-0" data-close></div>
+  <div class="absolute inset-x-0 bottom-0 sm:inset-auto sm:top-1/2 sm:left-1/2 sm:-translate-x-1/2 sm:-translate-y-1/2 w-full sm:w-[560px] max-h-[92vh] overflow-y-auto scroll-thin bg-parch-50 rounded-t-2xl sm:rounded-2xl shadow-2xl border hairline">
+    <div class="sticky top-0 bg-parch-50/95 backdrop-blur px-5 pt-4 pb-3 border-b hairline flex items-start gap-3">
+      <div class="flex-1">
+        <div class="kicker text-gold-600">Geo-Distance &amp; Journey Simulator</div>
+        <h2 id="jTitle" class="text-[18px] font-extrabold text-emer-800 leading-tight">Simulasi Jarak &amp; Waktu Tempuh Zaman Nabi</h2>
+      </div>
+      <button class="w-8 h-8 grid place-items-center rounded-lg hover:bg-parch-200" data-close aria-label="Tutup">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+    </div>
+    <div class="p-5 space-y-4">
+      <div class="grid sm:grid-cols-[1fr_auto_1fr] gap-2 items-end">
+        <label class="block">
+          <span class="kicker text-sand-600">Titik Asal</span>
+          <select id="jFrom" class="mt-1 w-full rounded-lg border hairline bg-white px-2.5 py-2 text-[13px] focus:outline-none focus:ring-2 focus:ring-emer-500/40"></select>
+        </label>
+        <button id="jSwap" class="h-10 w-10 mx-auto grid place-items-center rounded-lg border hairline bg-white hover:bg-parch-100" aria-label="Tukar asal dan tujuan" title="Tukar">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 7h13l-3-3M17 17H4l3 3"/></svg>
+        </button>
+        <label class="block">
+          <span class="kicker text-sand-600">Titik Tujuan</span>
+          <select id="jTo" class="mt-1 w-full rounded-lg border hairline bg-white px-2.5 py-2 text-[13px] focus:outline-none focus:ring-2 focus:ring-emer-500/40"></select>
+        </label>
+      </div>
+
+      <div class="grid sm:grid-cols-2 gap-3">
+        <label class="block">
+          <span class="kicker text-sand-600">Faktor liku medan (rute darat ÷ garis udara)</span>
+          <div class="flex items-center gap-2 mt-1">
+            <input id="jTort" type="range" min="1" max="1.6" step="0.05" value="1.25" class="flex-1 accent-emer-700" />
+            <span id="jTortVal" class="font-mono text-[12px] w-10 text-right">1.25×</span>
+          </div>
+        </label>
+        <label class="block">
+          <span class="kicker text-sand-600">Jam berjalan per hari</span>
+          <div class="flex items-center gap-2 mt-1">
+            <input id="jHours" type="range" min="4" max="12" step="1" value="8" class="flex-1 accent-emer-700" />
+            <span id="jHoursVal" class="font-mono text-[12px] w-10 text-right">8 j</span>
+          </div>
+        </label>
+      </div>
+
+      <div id="jResult" class="rounded-xl border hairline bg-white/80 p-4"></div>
+
+      <div class="text-[11.5px] text-sand-600 leading-relaxed">
+        <b>Metode.</b> Jarak udara dihitung dengan formula <span class="font-mono">haversine</span> (R = 6.371 km). Estimasi rute darat = jarak udara × faktor liku (default 1,25 untuk jalur wadi/pegunungan Hijaz). Parameter zaman Nabi: <b>pejalan kaki ±4 km/jam</b>; <b>kafilah unta 35–45 km/hari</b>. Hasil bersifat ilustratif dan tidak menggantikan data rute historis dalam kitab <span class="term">al-Masālik wa al-Mamālik</span>.
+      </div>
+      <div class="flex gap-2">
+        <button id="jShow" class="flex-1 px-3 py-2.5 rounded-lg bg-emer-700 hover:bg-emer-600 text-parch-50 font-bold text-[13px]">Tampilkan di Peta</button>
+        <button id="jClear" class="px-3 py-2.5 rounded-lg border hairline bg-white hover:bg-parch-100 text-[12.5px] font-semibold">Hapus Garis</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Toast -->
+<div id="toast" role="status" aria-live="polite" class="toast hide fixed left-1/2 -translate-x-1/2 bottom-20 lg:bottom-6 z-[3000] px-4 py-2.5 rounded-xl bg-emer-800 text-parch-50 text-[13px] font-semibold shadow-2xl border border-gold-500/40"></div>
+
+<script>
+"use strict";
+/* =====================================================================
+   1. REFERENSI GEOGRAFIS & BIBLIOGRAFI
+   ===================================================================== */
+const P = {
+  haram:   [21.4225, 39.8262],
+  nabawi:  [24.4672, 39.6111],
+  aqsa:    [31.7761, 35.2358],
+  taif:    [21.2703, 40.4158],
+  tabuk:   [28.3838, 36.5662],
+  quba:    [24.4393, 39.6174],
+  tsur:    [21.3772, 39.8497],
+  hira:    [21.4576, 39.8613],
+  badar:   [23.7792, 38.7906],
+  usfan:   [21.9190, 39.3540],
+  dzulhulaifah: [24.4136, 39.5428],
+  mina:    [21.4133, 39.8933],
+  muzdalifah: [21.3833, 39.9361],
+  arafah:  [21.3549, 39.9841],
+  jiranah: [21.5640, 39.9590],
+  khaibar: [25.6960, 39.2920],
+  sanaa:   [15.3694, 44.1910],
+  najran:  [17.4930, 44.1277],
+  ula:     [26.6085, 37.9232],
+  maan:    [30.1962, 35.7341],
+  bushra:  [32.5170, 36.4810],
+  gaza:    [31.5017, 34.4668],
+  adzriat: [32.6189, 36.1021],
+  yanbu:   [24.0890, 38.0618],
+};
+
+const BOOKS = {
+  wahidi:  `Abū al-Ḥasan ʿAlī ibn Aḥmad al-Wāḥidī, <i>Asbāb Nuzūl al-Qurʾān</i>, ed. Kamāl Basyūnī Zaghlūl (Beirut: Dār al-Kutub al-ʿIlmiyyah, 1991)`,
+  lubab:   `Jalāl al-Dīn al-Suyūṭī, <i>Lubāb al-Nuqūl fī Asbāb al-Nuzūl</i> (Beirut: Dār al-Kutub al-ʿIlmiyyah, t.t.)`,
+  itqan:   `Jalāl al-Dīn al-Suyūṭī, <i>al-Itqān fī ʿUlūm al-Qurʾān</i> (Kairo: al-Hayʾah al-Miṣriyyah al-ʿĀmmah li al-Kitāb, 1974)`,
+  bukhari: `Muḥammad ibn Ismāʿīl al-Bukhārī, <i>Ṣaḥīḥ al-Bukhārī</i>`,
+  muslim:  `Muslim ibn al-Ḥajjāj al-Naysābūrī, <i>Ṣaḥīḥ Muslim</i>`,
+  tirmidzi:`Muḥammad ibn ʿĪsā al-Tirmidzī, <i>Sunan al-Tirmidzī</i>`,
+  abudawud:`Abū Dāwud al-Sijistānī, <i>Sunan Abī Dāwud</i>`,
+  ibnhisyam:`ʿAbd al-Malik ibn Hisyām, <i>al-Sīrah al-Nabawiyyah</i>`,
+  ibnkatsir:`Ismāʿīl ibn ʿUmar ibn Katsīr, <i>Tafsīr al-Qurʾān al-ʿAẓīm</i>`,
+  thabari: `Muḥammad ibn Jarīr al-Ṭabarī, <i>Jāmiʿ al-Bayān ʿan Taʾwīl Āy al-Qurʾān</i>`,
+  musnad:  `Muqbil bin Hādī al-Wādiʿī, <i>al-Ṣaḥīḥ al-Musnad min Asbāb al-Nuzūl</i>`,
+};
+
+const PHASES = {
+  'makkiyah-awal':        { label:'Makkiyah Awal',        color:'#B8893A' },
+  'makkiyah-pertengahan': { label:'Makkiyah Pertengahan', color:'#A06A2C' },
+  'makkiyah-akhir':       { label:'Makkiyah Akhir',       color:'#B5532E' },
+  'madaniyah':            { label:'Madaniyah',            color:'#0F4C3A' },
+  'umum-makkiyah':        { label:'Makkiyah (umum)',      color:'#A06A2C' },
+  'umum-madaniyah':       { label:'Madaniyah (umum)',     color:'#0F4C3A' },
+};
+
+const STATUS_STYLE = {
+  'Sahih':               'bg-emer-50 text-emer-700 border-emer-500/40',
+  'Hasan':               'bg-gold-300/25 text-gold-600 border-gold-500/50',
+  'No-Riwayat Spesifik': 'bg-parch-200 text-sand-700 border-sand-600/30',
+  'Perlu Verifikasi (Draft OCR)': 'bg-parch-200 text-sand-700 border-sand-600/30',
+  'Perlu Verifikasi (Draft Syamilah)': 'bg-parch-200 text-sand-700 border-sand-600/30',
+};
+
+/* =====================================================================
+   2. DATASET PERISTIWA (15 entri)
+   ===================================================================== */
+let EVENTS = [];
+
+/* =====================================================================
+   3. UTILITAS GEO
+   ===================================================================== */
+const R_EARTH = 6371;
+const toRad = d => d * Math.PI / 180, toDeg = r => r * 180 / Math.PI;
+function haversine(a, b){
+  const dLat = toRad(b[0]-a[0]), dLng = toRad(b[1]-a[1]);
+  const h = Math.sin(dLat/2)**2 + Math.cos(toRad(a[0]))*Math.cos(toRad(b[0]))*Math.sin(dLng/2)**2;
+  return 2*R_EARTH*Math.asin(Math.sqrt(h));
+}
+function bearing(a, b){
+  const φ1=toRad(a[0]), φ2=toRad(b[0]), Δλ=toRad(b[1]-a[1]);
+  const y=Math.sin(Δλ)*Math.cos(φ2), x=Math.cos(φ1)*Math.sin(φ2)-Math.sin(φ1)*Math.cos(φ2)*Math.cos(Δλ);
+  return (toDeg(Math.atan2(y,x))+360)%360;
+}
+function compass(deg){
+  const d=['U','UTL','TL','TTL','T','TMg','Tg','SMg','S','SBD','BD','BBD','B','BBL','BL','UBL'];
+  return d[Math.round(deg/22.5)%16];
+}
+function destPoint(a, brg, distKm){
+  const δ=distKm/R_EARTH, θ=toRad(brg), φ1=toRad(a[0]), λ1=toRad(a[1]);
+  const φ2=Math.asin(Math.sin(φ1)*Math.cos(δ)+Math.cos(φ1)*Math.sin(δ)*Math.cos(θ));
+  const λ2=λ1+Math.atan2(Math.sin(θ)*Math.sin(δ)*Math.cos(φ1),Math.cos(δ)-Math.sin(φ1)*Math.sin(φ2));
+  return [toDeg(φ2), toDeg(λ2)];
+}
+function greatCircle(a, b, n=48){
+  const out=[], d=haversine(a,b), brg=bearing(a,b);
+  for(let i=0;i<=n;i++) out.push(destPoint(a, brg, d*i/n));
+  return out;
+}
+const fmt = (n, d=0) => n.toLocaleString('id-ID', {minimumFractionDigits:d, maximumFractionDigits:d});
+function fmtCoord(ll){
+  const lat = `${Math.abs(ll[0]).toFixed(4)}° ${ll[0]>=0?'LU':'LS'}`;
+  const lng = `${Math.abs(ll[1]).toFixed(4)}° ${ll[1]>=0?'BT':'BB'}`;
+  return `${lat}, ${lng}`;
+}
+const stripTags = s => s.replace(/<[^>]+>/g,'');
+const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+
+/* =====================================================================
+   4. STATE
+   ===================================================================== */
+const state = { order:'chrono', phase:'all', query:'', activeId:null, base:'topo', mode:'sabab', tempat:'all' };
+let byId = {};
+
+/* =====================================================================
+   5. MAP SETUP
+   ===================================================================== */
+const HIJAZ_BOUNDS = L.latLngBounds([20.6, 37.6], [25.3, 41.2]);
+const map = L.map('map', { zoomControl:false, attributionControl:true, minZoom:4, maxZoom:17, worldCopyJump:false, zoomSnap:0.25 });
+map.fitBounds(HIJAZ_BOUNDS);
+
+const BASES = {
+  topo: L.tileLayer('https://{s}.tile.opentopomap.org/{z}/{x}/{y}.png', {
+    subdomains:'abc', maxZoom:17, maxNativeZoom:17,
+    attribution:'Peta: &copy; <a href="https://opentopomap.org">OpenTopoMap</a> (CC-BY-SA) · Data &copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>, SRTM'
+  }),
+  terrain: L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Shaded_Relief/MapServer/tile/{z}/{y}/{x}', {
+    maxZoom:17, maxNativeZoom:13, attribution:'Relief &copy; Esri, USGS, NOAA'
+  }),
+  sat: L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}', {
+    maxZoom:17, attribution:'Citra &copy; Esri, Maxar, Earthstar Geographics'
+  }),
+};
+BASES.topo.addTo(map);
+
+const layerSites   = L.layerGroup().addTo(map);
+const layerRoutes  = L.layerGroup();
+const layerTribes  = L.layerGroup();
+const layerEvent   = L.layerGroup().addTo(map);
+const layerJourney = L.layerGroup().addTo(map);
+
+/* arrowheads (tanpa plugin) */
+function arrowIcon(angleDeg, color){
+  return L.divIcon({
+    className:'arrow-icon', iconSize:[16,16], iconAnchor:[8,8],
+    html:`<svg width="16" height="16" viewBox="-8 -8 16 16" style="transform:rotate(${angleDeg}deg)"><path d="M-5,-5 L6,0 L-5,5 L-2,0 Z" fill="${color}" stroke="#FBF7EE" stroke-width="1.2" stroke-linejoin="round"/></svg>`
+  });
+}
+function addArrows(latlngs, color, group, every=1){
+  for(let i=0;i<latlngs.length-1;i+=every){
+    const a=latlngs[i], b=latlngs[i+1];
+    const pa=map.project(a, 8), pb=map.project(b, 8);
+    if (pa.distanceTo(pb) < 6) continue;
+    const ang = Math.atan2(pb.y-pa.y, pb.x-pa.x)*180/Math.PI;
+    const mid = [(a[0]+b[0])/2, (a[1]+b[1])/2];
+    L.marker(mid, {icon:arrowIcon(ang,color), interactive:false, keyboard:false}).addTo(group);
+  }
+}
+function drawRoute(r, group){
+  const latlngs = r.geodesic ? greatCircle(r.pts[0], r.pts[1]) : r.pts;
+  const line = L.polyline(latlngs, {
+    color:r.color||'#0F4C3A', weight:r.weight||2.5, opacity:.92, dashArray:r.dash||null, lineCap:'round', lineJoin:'round'
+  }).addTo(group);
+  if (r.label) line.bindTooltip(r.label, {sticky:true, className:'geo-label'});
+  if (r.arrows !== false){
+    if (r.geodesic){ addArrows([latlngs[16],latlngs[17]], r.color, group); addArrows([latlngs[34],latlngs[35]], r.color, group); }
+    else addArrows(r.pts, r.color, group);
+  }
+  return line;
+}
+
+/* ---- Rute Hijrah (rekonstruksi umum jalur pesisir) ---- */
+const HIJRAH_PTS = [P.haram, P.tsur, [21.52,39.42], [21.80,39.12], [22.30,39.08], [22.80,39.03], [23.30,38.98], [23.75,39.10], [24.10,39.35], [24.32,39.52], P.quba, P.nabawi];
+/* ---- Layer 1: Jalur dagang & Hijrah ---- */
+(function buildRoutesLayer(){
+  drawRoute({pts:[P.haram,[20.6,40.6],[19.0,42.4],P.najran,[16.4,44.2],P.sanaa], color:'#B8893A', weight:3, dash:'8 7', label:'Riḥlat al-Syitāʾ — Makkah ⇄ Yaman (musim dingin)'}, layerRoutes);
+  drawRoute({pts:[P.haram,P.usfan,[22.8,39.05],P.badar,P.yanbu,[25.3,37.7],P.ula,P.tabuk,P.maan,P.bushra], color:'#B8893A', weight:3, dash:'8 7', label:'Riḥlat al-Ṣaif — Makkah ⇄ Syam (musim panas)'}, layerRoutes);
+  drawRoute({pts:[P.maan,P.gaza], color:'#B8893A', weight:2, dash:'4 6', label:'Cabang ke Gaza (pasar Romawi)'}, layerRoutes);
+  drawRoute({pts:HIJRAH_PTS, color:'#0F4C3A', weight:3.5, label:'Rute Hijrah Nabi 1 H / 622 M (rekonstruksi, via pesisir)'}, layerRoutes);
+  [['Ṣanʿāʾ',P.sanaa],['Najrān',P.najran],['Buṣrā',P.bushra],['Gaza',P.gaza],['Maʿān',P.maan],['Tabuk',P.tabuk],['al-ʿUlā (Dedan)',P.ula],['Yanbuʿ',P.yanbu]]
+    .forEach(([n,ll]) => L.circleMarker(ll,{radius:4,color:'#7A6443',weight:1.5,fillColor:'#FBF7EE',fillOpacity:1}).bindTooltip(n,{className:'geo-label',direction:'right'}).addTo(layerRoutes));
+})();
+
+/* ---- Layer 2: Wilayah kabilah ---- */
+(function buildTribesLayer(){
+  const T = [
+    {n:'Quraisy',               ll:P.haram,           r:28000, c:'#B8893A', note:'Penguasa Makkah & penjaga Ka\'bah; konfederasi klan (Hāsyim, Umayyah, Makhzūm, dll.).'},
+    {n:'Aus & Khazraj',         ll:[24.47,39.60],     r:9000,  c:'#0F4C3A', note:'Dua kabilah Arab Azd (asal Yaman) di Yatsrib; kelak Anṣār.'},
+    {n:'Tsaqīf',                ll:P.taif,            r:22000, c:'#7A6443', note:'Penguasa oasis berbenteng Ta\'if; pusat kultus al-Lāt.'},
+    {n:'Hawāzin',               ll:[21.75,40.65],     r:45000, c:'#933F21', note:'Konfederasi badui di dataran tinggi timur Ta\'if (Hunain, Auṭās).'},
+    {n:'Bani Naḍīr',            ll:[24.435,39.645],   r:1800,  c:'#5E4C33', note:'Klan Yahudi di ʿĀliyah (tenggara); terusir 4 H ke Khaibar.'},
+    {n:'Bani Quraiẓah',         ll:[24.425,39.630],   r:1600,  c:'#5E4C33', note:'Klan Yahudi di tenggara Madinah; peristiwa 5 H.'},
+    {n:'Bani Qainuqāʿ',         ll:[24.462,39.598],   r:1200,  c:'#5E4C33', note:'Klan Yahudi pengrajin logam & pasar; terusir 2 H.'},
+    {n:'Ghaṭafān',              ll:[25.2,41.2],       r:70000, c:'#933F21', note:'Konfederasi Najd; sekutu Aḥzāb 5 H.'},
+  ];
+  T.forEach(t => {
+    L.circle(t.ll, {radius:t.r, color:t.c, weight:1.5, fillColor:t.c, fillOpacity:.13, dashArray:'3 4'})
+      .bindPopup(`<b>${t.n}</b><br>${t.note}`).addTo(layerTribes);
+    L.tooltip({permanent:true, direction:'center', className:'tribe-label'}).setLatLng(t.ll).setContent(t.n).addTo(layerTribes);
+  });
+  const ghassan = [[34.0,35.6],[34.0,38.6],[31.6,39.0],[29.6,37.4],[29.4,34.9],[31.3,34.3],[32.9,35.1]];
+  L.polygon(ghassan, {color:'#6B4C8A', weight:1.6, fillColor:'#6B4C8A', fillOpacity:.10, dashArray:'6 5'})
+    .bindPopup('<b>Ghassān / pengaruh Romawi (Bizantium)</b><br>Kabilah Arab Kristen Monofisit, sekutu Bizantium di Syam (Jābiyah, Buṣrā). Front utara Hijaz: Muʾtah (8 H) & Tabuk (9 H).').addTo(layerTribes);
+  L.tooltip({permanent:true, direction:'center', className:'tribe-label'}).setLatLng([31.9,36.6]).setContent('Ghassān · Romawi').addTo(layerTribes);
+  const persiaYemen = [[17.8,42.6],[17.8,45.6],[13.0,45.6],[12.7,43.3],[15.5,42.7]];
+  L.polygon(persiaYemen, {color:'#8A6A2C', weight:1.4, fillColor:'#8A6A2C', fillOpacity:.08, dashArray:'6 5'})
+    .bindPopup('<b>Yaman di bawah Sasaniyah (Persia)</b><br>Sejak ±570-an M diperintah satrap Persia (abnāʾ); Bādzān masuk Islam ±6–7 H.').addTo(layerTribes);
+  L.tooltip({permanent:true, direction:'center', className:'tribe-label'}).setLatLng([15.4,44.3]).setContent('Persia · Yaman').addTo(layerTribes);
+})();
+
+/* ---- Penanda semua peristiwa ---- */
+function buildSiteMarkers(){
+  layerSites.clearLayers();
+  EVENTS.forEach(e => {
+    const isMk = e.status === 'Makkiyah';
+    const m = L.marker(e.ll, {
+      icon:L.divIcon({className:'', html:`<div class="site-dot ${isMk?'mk':''}"></div>`, iconSize:[12,12], iconAnchor:[6,6]}),
+      title:`QS ${e.surah}:${e.ayat} — ${e.title}`, riseOnHover:true, keyboard:false
+    }).on('click', () => selectEvent(e.id, {fromMap:true}));
+    m.bindTooltip(`<b>QS ${e.surah}:${e.ayat}</b> · ${esc(e.title)}`, {className:'geo-label', direction:'top', offset:[0,-6]});
+    m.addTo(layerSites);
+  });
+}
+
+/* ---- Overlay khusus peristiwa ---- */
+function pulseIcon(){
+  return L.divIcon({className:'', iconSize:[22,22], iconAnchor:[11,11],
+    html:'<div class="pulse-wrap"><span class="pulse-ring"></span><span class="pulse-ring r2"></span><span class="pulse-core"></span></div>'});
+}
+function renderEventOverlay(e){
+  layerEvent.clearLayers();
+  const bounds = L.latLngBounds([e.ll]);
+  let routes = e.routes;
+  if (routes === 'HIJRAH'){
+    routes = [{pts:HIJRAH_PTS, color:'#0F4C3A', weight:3.5, label:'Rute Hijrah: Makkah → Tsur (3 malam) → pesisir → Quba → Madinah'},
+              {pts:[P.haram, P.tsur], color:'#B5532E', weight:2, dash:'4 5', label:'Pengejar Quraisy menyisir selatan'}];
+    e.points = [{ll:P.quba,label:'Quba (tiba 12 Rabīʿ al-Awwal)'},{ll:P.nabawi,label:'Yatsrib / Madinah'}];
+  }
+  if (routes === 'QIBLA'){
+    const o = e.ll, bJ = bearing(o, P.aqsa), bK = bearing(o, P.haram);
+    routes = [
+      {pts:[o, P.aqsa], geodesic:true, color:'#3B5B8C', weight:3, dash:'7 6', label:`Kiblat awal → Baitul Maqdis · ${bJ.toFixed(1)}° (${compass(bJ)}) · ${fmt(haversine(o,P.aqsa))} km`},
+      {pts:[o, P.haram], geodesic:true, color:'#B8893A', weight:4, label:`Kiblat baru → Ka'bah · ${bK.toFixed(1)}° (${compass(bK)}) · ${fmt(haversine(o,P.haram))} km`},
+    ];
+    e.points = [{ll:P.aqsa,label:`Baitul Maqdis (${bJ.toFixed(0)}°)`},{ll:P.haram,label:`Ka'bah (${bK.toFixed(0)}°)`}];
+    e._qibla = {bJ, bK, delta: Math.abs(((bK - bJ + 540) % 360) - 180)};
+  }
+  (routes||[]).forEach(r => {
+    drawRoute(r, layerEvent);
+    (r.geodesic ? greatCircle(r.pts[0], r.pts[1], 16) : r.pts).forEach(p => bounds.extend(p));
+  });
+  (e.points||[]).forEach(pt => {
+    L.marker(pt.ll, {icon:L.divIcon({className:'', html:'<div class="wp-dot"></div>', iconSize:[9,9], iconAnchor:[4.5,4.5]}), keyboard:false})
+      .bindTooltip(pt.label, {permanent:true, direction:'right', offset:[6,0], className:'geo-label'}).addTo(layerEvent);
+    bounds.extend(pt.ll);
+  });
+  L.marker(e.ll, {icon:pulseIcon(), zIndexOffset:1000, keyboard:false})
+    .bindTooltip(`<b>${esc(e.place)}</b>`, {direction:'top', offset:[0,-10], className:'geo-label'}).addTo(layerEvent);
+  return (routes && routes.length) || (e.points && e.points.length) ? bounds : null;
+}
+let lastFocus = null;
+function focusEvent(e, animate=true){
+  const b = e._bounds;
+  const opts = {duration: animate ? 1.6 : 0, easeLinearity:.2};
+  if (!isMapVisible()){ lastFocus = e; return; }
+  if (b && b.isValid() && !(b.getNorthEast().equals(b.getSouthWest()))){
+    map.flyToBounds(b, Object.assign({padding:[40,40], paddingBottomRight:[20, geoCardPad()], maxZoom:Math.max(e.zoom, 12)}, opts));
+  } else {
+    map.flyTo(e.ll, e.zoom, opts);
+  }
+}
+function geoCardPad(){ const gc=document.getElementById('geoCard'); return gc ? Math.min(gc.offsetHeight+20, 240) : 40; }
+function isMapVisible(){ return document.getElementById('panel-map').offsetWidth > 0; }
+
+/* =====================================================================
+   6. RENDER: LIST
+   ===================================================================== */
+const listEl = document.getElementById('eventList');
+function filteredEvents(){
+  const q = state.query.trim().toLowerCase();
+  let arr = EVENTS.filter(e => state.phase === 'all' || e.phase === state.phase);
+  if (q){
+    arr = arr.filter(e => [e.surahName, e.surahAr, `qs ${e.surah}`, `${e.surah}:${e.ayat}`, e.title, e.place, e.classic, e.modern, e.year, ...(e.themes||[])]
+      .join(' ').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').includes(q.normalize('NFD').replace(/[̀-ͯ]/g,'')));
+  }
+  arr.sort(state.order === 'chrono' ? (a,b) => a.t - b.t : (a,b) => (a.surah - b.surah) || (a.a1 - b.a1));
+  return arr;
+}
+function renderList(){
+  if (state.mode === 'surah'){ renderSurahList(); return; }
+  const arr = filteredEvents();
+  document.getElementById('listMeta').textContent = `${arr.length} dari ${EVENTS.length} peristiwa · ${state.order === 'chrono' ? 'kronologis' : 'mushaf'}`;
+  if (!arr.length){
+    listEl.innerHTML = `<li class="text-center text-sand-600 text-[13px] py-10">Tidak ada peristiwa yang cocok.<br><button class="mt-2 underline text-emer-700" id="resetFilter">Reset filter</button></li>`;
+    document.getElementById('resetFilter').onclick = () => { state.query=''; state.phase='all'; document.getElementById('search').value=''; syncPills(); renderList(); };
+    return;
+  }
+  let lastPhase = null;
+  listEl.innerHTML = arr.map((e, i) => {
+    const ph = PHASES[e.phase];
+    let divider = '';
+    if (state.order === 'chrono' && e.phase !== lastPhase){
+      divider = `<li class="pt-${i?'2':'0'} pb-0.5 flex items-center gap-2" aria-hidden="true"><span class="kicker" style="color:${ph.color}">${ph.label}</span><span class="flex-1 border-t hairline"></span></li>`;
+      lastPhase = e.phase;
+    }
+    return divider + `
+    <li>
+      <button class="ev-card w-full text-left rounded-xl border hairline bg-white/60 p-3 ${e.id===state.activeId?'active':''}" data-id="${e.id}" aria-current="${e.id===state.activeId}">
+        <div class="flex items-start gap-2.5">
+          <span class="ev-code shrink-0 font-mono text-[11px] font-semibold px-1.5 py-1 rounded-md bg-parch-200 text-sand-800 leading-none mt-0.5">${e.surah}:${e.ayat.replace(/\s/g,'')}</span>
+          <div class="min-w-0 flex-1">
+            <div class="flex items-baseline justify-between gap-2">
+              <div class="text-[11px] font-semibold text-sand-600 truncate">QS ${esc(e.surahName)}</div>
+              <div class="font-arabic text-[15px] text-sand-700 leading-none shrink-0" dir="rtl" lang="ar">${e.surahAr}</div>
+            </div>
+            <div class="font-bold text-[13.5px] leading-snug text-sand-900 mt-0.5">${esc(e.title)}</div>
+            <div class="flex items-center gap-1 text-[11.5px] text-sand-600 mt-1">
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="shrink-0"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+              <span class="truncate">${esc(e.place)}</span>
+            </div>
+            <div class="flex flex-wrap items-center gap-1.5 mt-2">
+              <span class="font-mono text-[10.5px] font-semibold px-1.5 py-0.5 rounded bg-parch-100 border hairline text-sand-800">${esc(e.year.split(' · ')[0])}</span>
+              <span class="text-[10.5px] font-bold px-1.5 py-0.5 rounded" style="color:${ph.color}; background:${ph.color}14">${e.status}</span>
+            </div>
+          </div>
+        </div>
+      </button>
+    </li>`;
+  }).join('');
+}
+listEl.addEventListener('click', ev => {
+  const btn = ev.target.closest('.ev-card'); if (!btn) return;
+  selectEvent(btn.dataset.id);
+});
+listEl.addEventListener('keydown', ev => {
+  if (!['ArrowDown','ArrowUp'].includes(ev.key)) return;
+  const cards = [...listEl.querySelectorAll('.ev-card')];
+  const i = cards.indexOf(document.activeElement); if (i < 0) return;
+  ev.preventDefault();
+  const n = cards[Math.max(0, Math.min(cards.length-1, i + (ev.key==='ArrowDown'?1:-1)))];
+  n.focus();
+});
+
+/* =====================================================================
+   7. RENDER: GEO CARD & TAFSIR PANEL
+   ===================================================================== */
+function renderGeoCard(e){
+  const dH = haversine(e.ll, P.haram), dN = haversine(e.ll, P.nabawi);
+  document.getElementById('mapChip').textContent = `QS ${e.surah}:${e.ayat} · ${e.place}`;
+  let qibla = '';
+  if (e._qibla){
+    qibla = `<div class="mt-1.5 rounded-lg bg-white/70 border hairline p-2">
+      <div class="kicker text-sand-600 mb-1">Vektor Kiblat dari lokasi ini</div>
+      <div class="flex justify-between"><span><span class="inline-block w-3 border-t-2 border-dashed align-middle mr-1" style="border-color:#3B5B8C"></span>Baitul Maqdis</span><span class="font-mono">${e._qibla.bJ.toFixed(1)}° ${compass(e._qibla.bJ)}</span></div>
+      <div class="flex justify-between"><span><span class="inline-block w-3 border-t-[3px] align-middle mr-1" style="border-color:#B8893A"></span>Ka'bah</span><span class="font-mono">${e._qibla.bK.toFixed(1)}° ${compass(e._qibla.bK)}</span></div>
+      <div class="flex justify-between font-semibold text-emer-700"><span>Sudut perubahan</span><span class="font-mono">${e._qibla.delta.toFixed(1)}°</span></div>
+    </div>`;
+  }
+  document.getElementById('geoBody').innerHTML = `
+    <div class="font-bold text-[13px] text-sand-900 leading-snug">${esc(e.place)}</div>
+    <div class="font-mono text-[11px] text-emer-700">${fmtCoord(e.ll)}</div>
+    <div class="grid grid-cols-[auto_1fr] gap-x-2 gap-y-0.5 text-[11.5px]">
+      <span class="text-sand-600">Klasik</span><span class="font-semibold">${e.classic}</span>
+      <span class="text-sand-600">Modern</span><span>${e.modern}</span>
+    </div>
+    <div class="grid grid-cols-2 gap-1.5 pt-0.5">
+      <div class="rounded-lg bg-white/70 border hairline px-2 py-1.5"><div class="kicker text-sand-600 !text-[9px]">↔ Masjidil Haram</div><div class="font-mono font-semibold text-[12.5px]">${dH < 1 ? fmt(dH*1000)+' m' : fmt(dH, dH<20?1:0)+' km'}</div></div>
+      <div class="rounded-lg bg-white/70 border hairline px-2 py-1.5"><div class="kicker text-sand-600 !text-[9px]">↔ Masjid Nabawi</div><div class="font-mono font-semibold text-[12.5px]">${dN < 1 ? fmt(dN*1000)+' m' : fmt(dN, dN<20?1:0)+' km'}</div></div>
+    </div>
+    <details class="group" open>
+      <summary class="kicker text-sand-600 flex items-center gap-1 pt-1">Kondisi Topografi <span class="group-open:rotate-90 transition-transform">›</span></summary>
+      <p class="text-[11.5px] leading-snug text-sand-800 mt-1">${e.topo}</p>
+    </details>
+    ${qibla}`;
+}
+
+/* ---- Tadarruj & Mufassir helpers ---- */
+function getTadarruj(e){
+  if (e.tadarruj && e.tadarruj.length) return e.tadarruj;
+  const th = (e.themes||[]).map(normTxt).filter(t => t !== 'tadarruj' && t !== 'hukum bertahap' && t !== 'maqasid');
+  if (!th.length) return null;
+  const o = EVENTS.find(x => x !== e && x.tadarruj && (x.themes||[]).some(t => th.includes(normTxt(t))));
+  return o ? o.tadarruj : null;
+}
+function tadarrujHtml(e){
+  const td = getTadarruj(e); if (!td) return '';
+  const cur = Math.max(0, td.findIndex(t => t.surah === e.surah && e.a1 >= t.a1 && e.a1 <= t.a2));
+  return `<div id="tdBox" class="mt-3 rounded-xl border hairline bg-parch-100/70 p-3" data-ev="${esc(e.id)}">
+    <div class="kicker text-gold-600 mb-2">Tadarruj · Evolusi Syariat</div>
+    <ol class="flex items-start" role="tablist" aria-label="Tahap evolusi hukum">
+      ${td.map((t,i) => `<li class="flex-1 min-w-0 flex flex-col items-center relative">
+        ${i ? '<span class="absolute top-3 right-1/2 w-full border-t-2 border-gold-500/50" aria-hidden="true"></span>' : ''}
+        <button class="td-step relative z-10 w-6 h-6 rounded-full border-2 border-gold-500 bg-parch-50 text-[11px] font-bold text-gold-600 aria-[pressed=true]:bg-emer-700 aria-[pressed=true]:text-parch-50 aria-[pressed=true]:border-emer-700" data-i="${i}" aria-pressed="${i===cur}" aria-label="Tahap ${t.tahap}: ${esc(t.ref)}">${t.tahap}</button>
+        <span class="mt-1 text-[10px] leading-tight text-center text-sand-700 px-0.5">${esc(t.ref)}</span>
+      </li>`).join('')}
+    </ol>
+    <div id="tdDetail" class="mt-3" aria-live="polite">${tadarrujDetail(td[cur], e)}</div>
+  </div>`;
+}
+function tadarrujDetail(t, e){
+  const mk = t.tempat === 'Makkiyah', c = mk ? '#A06A2C' : '#0F4C3A';
+  return `<div class="flex flex-wrap items-center gap-1.5">
+      <span class="text-[11.5px] font-bold text-sand-900">Tahap ${t.tahap} · ${esc(t.ref)}</span>
+      <span class="text-[10.5px] font-bold px-1.5 py-0.5 rounded" style="color:${c}; background:${c}14">${esc(t.tempat)}</span>
+    </div>
+    <p class="text-[12.5px] leading-snug text-sand-800 mt-1">${t.ringkas}</p>
+    <button class="td-fetch mt-2 text-[11.5px] font-semibold px-2 py-1 rounded-full border hairline bg-white/80 text-emer-700 hover:border-gold-500" data-surah="${t.surah}" data-a1="${t.a1}" data-a2="${t.a2}">Tampilkan teks Arab (equran.id)</button>
+    <div class="td-arab mt-2"></div>`;
+}
+document.getElementById('ayahHeader').addEventListener('click', async ev => {
+  const box = ev.target.closest('#tdBox'); if (!box) return;
+  const st = ev.target.closest('.td-step');
+  if (st){
+    const e = byId[box.dataset.ev], td = e && getTadarruj(e); if (!td) return;
+    box.querySelectorAll('.td-step').forEach(b => b.setAttribute('aria-pressed', b === st));
+    box.querySelector('#tdDetail').innerHTML = tadarrujDetail(td[+st.dataset.i], e);
+    return;
+  }
+  const f = ev.target.closest('.td-fetch'); if (!f) return;
+  const out = f.parentElement.querySelector('.td-arab');
+  f.disabled = true; out.textContent = 'Memuat…';
+  try {
+    const d = await loadSurah(+f.dataset.surah), a1 = +f.dataset.a1, a2 = +f.dataset.a2;
+    out.innerHTML = `<p class="ayah text-right" dir="rtl" lang="ar">${d.ayat.filter(x => x.nomorAyat >= a1 && x.nomorAyat <= a2)
+      .map(x => `${x.teksArab} <span class="num">﴿${toArabicNum(x.nomorAyat)}﴾</span>`).join(' ')}</p>`;
+  } catch (err){ console.error(err); out.textContent = ''; toast('Gagal memuat teks Arab dari equran.id.'); }
+  f.disabled = false;
+});
+function getMufassir(e){
+  const m = e.mufassir || {};
+  return {
+    auto: !(m.klasik && m.kontemporer),
+    klasik: m.klasik || e.micro.narrative,
+    kontemporer: m.kontemporer || e.macro
+  };
+}
+const MUFASSIR_REFS = {
+  klasik: ['thabari','ibnkatsir'],
+  kontemporer: [`M. Quraish Shihab, <i>Tafsir al-Mishbah: Pesan, Kesan, dan Keserasian al-Qur'an</i> (Jakarta: Lentera Hati)`,
+                `Fazlur Rahman, <i>Islam and Modernity: Transformation of an Intellectual Tradition</i> (Chicago: University of Chicago Press, 1982) — metode <i>double movement</i>`]
+};
+function renderMufassir(e){
+  const m = getMufassir(e);
+  const refK = MUFASSIR_REFS.klasik.map(k => BOOKS[k]);
+  document.getElementById('tp-mufassir').innerHTML = `
+    <div class="kicker text-sand-600 mb-3">Komparasi Mufassir · Dua Corak Penafsiran untuk QS ${esc(e.surahName)} [${e.surah}]: ${e.ayat}</div>
+    <div class="space-y-4">
+      <section class="rounded-xl border hairline bg-white/70 p-3">
+        <div class="text-[12.5px] font-bold text-emer-800">Corak Klasik <span class="term">Bi al-Maʾtsūr / Taḥlīlī</span></div>
+        <div class="text-[11px] text-sand-600 mb-2">Pendekatan riwayat dan kebahasaan; rujukan: al-Ṭabarī, Ibn Katsīr.</div>
+        <div class="prose-iat text-[13px] text-sand-900">${m.klasik}</div>
+        <ul class="mt-2 text-[11.5px] list-disc pl-5 text-sand-700">${refK.map(r => `<li>${r}</li>`).join('')}</ul>
+      </section>
+      <section class="rounded-xl border hairline bg-white/70 p-3">
+        <div class="text-[12.5px] font-bold text-emer-800">Corak Kontemporer <span class="term">Adabī Ijtimāʿī / Kontekstual</span></div>
+        <div class="text-[11px] text-sand-600 mb-2">Pembacaan sosio-historis dan maqāṣidī; rujukan: M. Quraish Shihab, Fazlur Rahman.</div>
+        <div class="prose-iat text-[13px] text-sand-900">${m.kontemporer}</div>
+        <ul class="mt-2 text-[11.5px] list-disc pl-5 text-sand-700">${MUFASSIR_REFS.kontemporer.map(r => `<li>${r}</li>`).join('')}</ul>
+      </section>
+    </div>
+    ${m.auto ? '<p class="text-[10.5px] text-sand-600 mt-3">Catatan: ringkasan ini disintesis otomatis dari Konteks Mikro (kolom klasik) dan Konteks Makro (kolom kontemporer), bukan kutipan langsung para mufassir. Verifikasi pada kitab aslinya.</p>' : ''}`;
+}
+
+function renderTafsir(e){
+  const ph = PHASES[e.phase];
+  const ayahHtml = e.arabic.map(([n,t]) => `${t} <span class="num">﴿${toArabicNum(n)}﴾</span>`).join(' ');
+  document.getElementById('ayahHeader').innerHTML = `
+    <div class="flex items-start justify-between gap-3">
+      <div>
+        <div class="kicker text-gold-600">Bedah Ayat · ${state.order==='chrono'?'Kronologis':'Mushaf'}</div>
+        <h2 class="text-[18px] font-extrabold text-emer-800 leading-tight mt-0.5">QS ${esc(e.surahName)} [${e.surah}]: ${e.ayat}</h2>
+        <div class="text-[12.5px] text-sand-700 font-semibold mt-0.5">${esc(e.title)}</div>
+      </div>
+      <div class="font-arabic text-[26px] leading-none text-emer-700 shrink-0" dir="rtl" lang="ar">${e.surahAr}</div>
+    </div>
+    <div class="flex flex-wrap gap-1.5 mt-3">
+      <span class="text-[11px] font-bold px-2 py-0.5 rounded-full text-parch-50" style="background:${ph.color}">${e.status}</span>
+      ${ph.label !== e.status ? `<span class="text-[11px] font-semibold px-2 py-0.5 rounded-full border hairline bg-white/70">${ph.label}</span>` : ''}
+      <span class="text-[11px] font-mono font-semibold px-2 py-0.5 rounded-full border hairline bg-white/70" title="Urutan nuzul surah menurut daftar Mushaf Standar Mesir (al-Azhar)">Tartīb Nuzūl ${e.nuzulOrder ? 'ke-'+e.nuzulOrder+'/114' : 'tidak dirinci'}</span>
+      <span class="text-[11px] font-mono font-semibold px-2 py-0.5 rounded-full border hairline bg-white/70">${esc(e.year)}</span>
+    </div>
+    ${e.keyNote?`<div class="text-[11px] text-sand-600 mt-2 font-mono">${e.keyNote} — teks 142–143 lihat mushaf.</div>`:''}
+    <div class="mt-3 rounded-xl bg-white/75 border hairline px-4 py-2">
+      <p class="ayah text-right" dir="rtl" lang="ar">${ayahHtml}</p>
+    </div>
+    <p class="mt-3 text-[13px] leading-relaxed text-sand-800"><span class="kicker text-sand-600 block mb-0.5">Terjemahan</span>${e.tr}</p>
+    <div class="mt-2 text-[10.5px] text-sand-600">Teks: Rasm ʿUtsmānī (Tanzil). Terjemahan: adaptasi berdasarkan Terjemahan Kemenag RI.</div>
+    ${String(e.id).startsWith('sr-') ? '<div id="asbabBadges" class="mt-3 flex flex-wrap gap-1.5"></div>' : ''}
+    ${tadarrujHtml(e)}`;
+
+  const st = e.micro.status;
+  document.getElementById('tp-micro').innerHTML = `
+    <div class="flex flex-wrap items-center gap-2 mb-2">
+      <span class="kicker text-sand-600">Sabab al-Nuzūl</span>
+      <span class="badge-status px-2 py-0.5 rounded-full border ${STATUS_STYLE[st]}">${st.toUpperCase()}</span>
+    </div>
+    <div class="text-[11.5px] text-sand-600 mb-2"><b>Tipe nuzul:</b> ${e.nuzulType}. <span class="block">${e.micro.statusNote}</span></div>
+    <div class="prose-iat text-[13px] text-sand-900">${e.micro.narrative}</div>
+    <div class="mt-4">
+      <div class="kicker text-sand-600 mb-1.5">Tokoh yang Terlibat</div>
+      <div class="flex flex-wrap gap-1.5">${e.micro.actors.map(a => `<span class="text-[11.5px] px-2 py-1 rounded-lg bg-parch-100 border hairline">${a}</span>`).join('')}</div>
+    </div>
+    <div class="mt-4">
+      <div class="kicker text-sand-600 mb-1.5">Rujukan Kitab Induk</div>
+      <ol class="space-y-1.5 text-[12px] leading-snug list-decimal pl-5 marker:text-gold-600 marker:font-mono">
+        ${e.micro.sources.map(([k,ref]) => `<li>${BOOKS[k]}, ${ref}.</li>`).join('')}
+      </ol>
+      <p class="text-[10.5px] text-sand-600 mt-2">Penomoran hadis mengikuti edisi Fuʾād ʿAbd al-Bāqī/Dār Ṭauq al-Najāh. Untuk karya akademik, cocokkan jilid dan halaman dengan edisi yang Anda gunakan.</p>
+    </div>
+    <div id="asbabBox" class="mt-5"></div>`;
+
+  document.getElementById('tp-macro').innerHTML = `
+    <div class="kicker text-sand-600 mb-2">Al-Siyāq al-Tārīkhī · Analisis Sosio-Antropologis &amp; Geopolitik</div>
+    <div class="prose-iat text-[13px] text-sand-900">${e.macro}</div>`;
+
+  document.getElementById('tp-muna').innerHTML = `
+    <div class="kicker text-sand-600 mb-3">Munāsabah al-Āyāt wa al-Suwar · Evolusi Makna</div>
+    <ol class="relative border-l-2 border-gold-400/60 ml-2 space-y-4">
+      ${[['Hubungan dengan yang sebelum','before','↑'],['Hubungan dengan yang sesudah','after','↓'],['Korelasi tematik lintas surah','cross','⇄']].map(([lbl,key,ic]) => `
+      <li class="ml-4">
+        <span class="absolute -left-[9px] mt-0.5 w-4 h-4 rounded-full bg-parch-50 border-2 border-gold-500 grid place-items-center text-[9px] font-bold text-gold-600">${ic}</span>
+        <div class="text-[11.5px] font-bold text-emer-700">${lbl}</div>
+        <p class="text-[13px] leading-relaxed text-sand-900 mt-0.5">${e.muna[key]}</p>
+      </li>`).join('')}
+    </ol>`;
+
+  renderMufassir(e);
+  renderCitePreview(e);
+  fillAsbab(e);
+}
+function toArabicNum(n){ return String(n).replace(/\d/g, d => '٠١٢٣٤٥٦٧٨٩'[d]); }
+
+/* =====================================================================
+   8. SITASI (Chicago/Turabian — catatan kaki)
+   ===================================================================== */
+function citation(e, html=false){
+  const q = `Al-Qurʾān, ${e.surahName} [${e.surah}]: ${e.ayat.replace(/\s*&\s*/,', ')}`;
+  const refs = e.micro.sources.map(([k,ref]) => `${BOOKS[k]}, ${ref}`);
+  const s = refs.length ? `${q}. Tentang konteks nuzulnya lihat ${refs.join('; ')}.` : `${q}. Teks dan terjemahan: EQuran.id (Kemenag RI).`;
+  return html ? s : stripTags(s);
+}
+function renderCitePreview(e){
+  document.getElementById('citePreview').innerHTML = `<div class="kicker text-sand-600 mb-1">Format Catatan Kaki · Chicago/Turabian (17th ed.)</div><p class="font-serif">¹ ${citation(e, true)}</p>`;
+}
+function htmlToMd(h){
+  return String(h)
+    .replace(/<\/?(b|strong)>/gi,'**').replace(/<\/?(i|em)>/gi,'*')
+    .replace(/<li[^>]*>/gi,'\n- ').replace(/<br\s*\/?>/gi,'\n')
+    .replace(/<\/(p|div|ul|ol|h\d)>/gi,'\n\n')
+    .replace(/<[^>]+>/g,'')
+    .replace(/&amp;/g,'&').replace(/&lt;/g,'<').replace(/&gt;/g,'>').replace(/&quot;/g,'"').replace(/&nbsp;/g,' ')
+    .replace(/[ \t]+\n/g,'\n').replace(/\n{3,}/g,'\n\n').trim();
+}
+function mdMufassirTadarruj(e){
+  const m = getMufassir(e), td = getTadarruj(e);
+  let out = `## Komparasi Mufassir
+### Corak Klasik (Bi al-Maʾtsūr / Taḥlīlī)
+${htmlToMd(m.klasik)}
+
+Rujukan: ${MUFASSIR_REFS.klasik.map(k => stripTags(BOOKS[k])).join('; ')}.
+
+### Corak Kontemporer (Adabī Ijtimāʿī / Kontekstual)
+${htmlToMd(m.kontemporer)}
+
+Rujukan: ${MUFASSIR_REFS.kontemporer.map(stripTags).join('; ')}.
+${m.auto ? '\n_Catatan: ringkasan disintesis otomatis dari Konteks Mikro dan Makro, bukan kutipan langsung para mufassir._\n' : ''}`;
+  if (td) out += `\n## Tadarruj (Evolusi Syariat)\n` + td.map(t => `${t.tahap}. **${t.ref}** (${t.tempat}) — ${htmlToMd(t.ringkas)}`).join('\n') + '\n';
+  return out;
+}
+function buildResearchMd(e){
+  const ph = PHASES[e.phase];
+  const arab = e.arabic.map(([n,t]) => `${t} ﴿${toArabicNum(n)}﴾`).join(' ');
+  return `# ${e.title}
+
+**QS ${e.surahName} [${e.surah}]: ${e.ayat}**
+
+## Metadata
+- Fase: ${ph.label}${ph.label !== e.status ? ` (${e.status})` : ''}
+- Tahun: ${e.year}
+- Tartīb Nuzūl: ${e.nuzulOrder ? 'ke-'+e.nuzulOrder+'/114' : 'tidak dirinci'}
+- Lokasi: ${e.place}
+- Koordinat: ${fmtCoord(e.ll)} (${e.ll[0]}, ${e.ll[1]})
+
+## Teks Arab
+${arab}
+
+## Terjemahan
+${htmlToMd(e.tr)}
+
+## Konteks Mikro (Sabab al-Nuzūl)
+Status riwayat: ${e.micro.status.toUpperCase()} — ${htmlToMd(e.micro.statusNote)}
+
+${htmlToMd(e.micro.narrative)}
+
+Tokoh: ${e.micro.actors.map(htmlToMd).join(', ')}
+
+Rujukan kitab induk:
+${e.micro.sources.map(([k,ref],i) => `${i+1}. ${stripTags(BOOKS[k])}, ${ref}.`).join('\n')}
+
+## Konteks Makro
+${htmlToMd(e.macro)}
+
+## Munāsabah
+- **Dengan yang sebelum:** ${htmlToMd(e.muna.before)}
+- **Dengan yang sesudah:** ${htmlToMd(e.muna.after)}
+- **Korelasi tematik lintas surah:** ${htmlToMd(e.muna.cross)}
+
+${mdMufassirTadarruj(e)}
+## Catatan Kaki (Chicago/Turabian, 17th ed.)
+1. ${citation(e)}
+`;
+}
+function downloadResearchMd(){
+  const e = byId[state.activeId]; if (!e) return;
+  const ayat = String(e.ayat).replace(/\s*&\s*/g,'-').replace(/[^\w-]+/g,'-').replace(/^-+|-+$/g,'');
+  const blob = new Blob([buildResearchMd(e)], {type:'text/markdown;charset=utf-8'});
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a'); a.href = url; a.download = `riset-qs-${e.surah}-${ayat}.md`;
+  document.body.appendChild(a); a.click(); a.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
+  toast('Riset diunduh: ' + a.download);
+}
+async function copyCitation(){
+  const e = byId[state.activeId]; if (!e) return;
+  const text = citation(e);
+  let ok = false;
+  try { if (navigator.clipboard && window.isSecureContext){ await navigator.clipboard.writeText(text); ok = true; } } catch(_){}
+  if (!ok){
+    const ta = document.createElement('textarea'); ta.value = text; ta.setAttribute('readonly','');
+    ta.style.position='fixed'; ta.style.opacity='0'; document.body.appendChild(ta); ta.select();
+    try { ok = document.execCommand('copy'); } catch(_){ ok = false; }
+    ta.remove();
+  }
+  toast(ok ? 'Sitasi akademik tersalin ke clipboard.' : 'Gagal menyalin — buka Pratinjau dan salin manual.');
+}
+
+/* =====================================================================
+   9. SELEKSI EVENT
+   ===================================================================== */
+function selectEvent(id, opts={}){
+  const e = byId[id]; if (!e) return;
+  state.activeId = id;
+  e._bounds = renderEventOverlay(e);
+  renderGeoCard(e);
+  renderTafsir(e);
+  listEl.querySelectorAll('.ev-card').forEach(c => { const on = c.dataset.id === id; c.classList.toggle('active', on); c.setAttribute('aria-current', on); });
+  document.getElementById('tafsirScroll').scrollTop = 0;
+  if (history.replaceState) history.replaceState(null, '', '#' + id);
+  if (opts.fromMap && isMobile()) { showPanel('tafsir'); }
+  focusEvent(e, opts.animate !== false);
+}
+
+/* =====================================================================
+   9b. MODE JELAJAH 114 SURAH (equran.id) — memakai selectEvent() yang sama
+   ===================================================================== */
+const EQ_API = 'https://equran.id/api/v2/surat';
+const SURAH_COORD = { Mekah:[21.4225, 39.8262], Madinah:[24.4672, 39.6111] };
+let SURAH_LIST = null, surahListP = null;
+const SURAH_CACHE = {};
+const normTxt = s => String(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');
+function loadSurahList(){
+  if (SURAH_LIST) return Promise.resolve(SURAH_LIST);
+  if (!surahListP) surahListP = fetch(EQ_API).then(r => { if (!r.ok) throw new Error('HTTP '+r.status); return r.json(); })
+    .then(j => (SURAH_LIST = j.data)).catch(err => { surahListP = null; throw err; });
+  return surahListP;
+}
+async function loadSurah(no){
+  if (SURAH_CACHE[no]) return SURAH_CACHE[no];
+  const r = await fetch(`${EQ_API}/${no}`); if (!r.ok) throw new Error('HTTP '+r.status);
+  return (SURAH_CACHE[no] = (await r.json()).data);
+}
+function parseAyatRange(max){
+  const raw = document.getElementById('ayatRange').value.trim().replace(/[–—]/g,'-');
+  const m = raw.match(/^(\d+)\s*(?:-\s*(\d+))?$/);
+  let a = 1, b = Math.min(5, max);
+  if (m){ a = +m[1]; b = m[2] ? +m[2] : a; if (a > b) [a,b] = [b,a]; }
+  else if (raw) toast('Rentang tidak valid — memakai 1–5.');
+  a = Math.max(1, Math.min(a, max)); b = Math.max(a, Math.min(b, max));
+  document.getElementById('ayatRange').value = a === b ? String(a) : `${a}-${b}`;
+  return [a, b];
+}
+function buildSurahEvent(d, a, b){
+  const mk = d.tempatTurun === 'Mekah';
+  const ayat = d.ayat.filter(x => x.nomorAyat >= a && x.nomorAyat <= b);
+  const place = mk ? 'Makkah (default koordinat Makkiyah)' : 'Madinah (default koordinat Madaniyah)';
+  const prev = d.suratSebelumnya, next = d.suratSelanjutnya;
+  return {
+    id:`sr-${d.nomor}`, surah:d.nomor, surahName:d.namaLatin, surahAr:d.nama,
+    ayat: a === b ? String(a) : `${a}–${b}`, a1:a, title:`Surah ${d.namaLatin} — ${d.arti}`,
+    place, classic: mk ? 'Makkah' : 'Madīnah', modern: mk ? 'Makkah, Arab Saudi' : 'Madinah, Arab Saudi',
+    ll: SURAH_COORD[d.tempatTurun] || SURAH_COORD.Mekah, zoom:11,
+    phase: mk ? 'umum-makkiyah' : 'umum-madaniyah', status: mk ? 'Makkiyah' : 'Madaniyah',
+    nuzulOrder:null, year:'Tidak dirinci', t:0,
+    nuzulType:'Tidak dirinci (belum ada riwayat sabab spesifik di dataset)', themes:[],
+    arabic: ayat.map(x => [x.nomorAyat, x.teksArab]),
+    tr: ayat.map(x => `<b>(${x.nomorAyat})</b> ${esc(x.teksIndonesia)}`).join(' '),
+    topo:'Belum dirinci. Titik peta adalah koordinat default berdasarkan klasifikasi Makkiyah/Madaniyah, bukan lokasi turun spesifik.',
+    routes:[],
+    micro:{
+      status:'No-Riwayat Spesifik',
+      statusNote:'Belum ada riwayat sabab al-nuzūl spesifik yang dikurasi untuk ayat ini di dataset. Koordinat peta hanyalah default klasifikasi.',
+      narrative:`<p>Surah <b>${esc(d.namaLatin)}</b> (${d.jumlahAyat} ayat) diklasifikasikan <b>${mk?'Makkiyah':'Madaniyah'}</b> oleh sumber data EQuran.id. Belum ada riwayat sabab spesifik yang dikurasi di sini; lihat kitab asbāb al-nuzūl untuk verifikasi.</p>`,
+      actors:[], sources:[]
+    },
+    macro:`<p>${d.deskripsi || ''}</p>`,
+    muna:{
+      before: prev ? `Surah sebelumnya: <b>${esc(prev.namaLatin)}</b> [${prev.nomor}].` : 'Ini surah pertama mushaf.',
+      after: next ? `Surah sesudahnya: <b>${esc(next.namaLatin)}</b> [${next.nomor}].` : 'Ini surah terakhir mushaf.',
+      cross:'Korelasi tematik lintas surah belum dikurasi untuk surah ini.'
+    }
+  };
+}
+function syncSrActive(){
+  listEl.querySelectorAll('.sr-card').forEach(c => { const on = c.dataset.id === state.activeId; c.classList.toggle('active', on); c.setAttribute('aria-current', on); });
+}
+let openSeq = 0;
+async function openSurah(no){
+  const my = ++openSeq;
+  let d;
+  try { d = await loadSurah(no); } catch (err){ console.error(err); toast('Gagal memuat surah dari equran.id.'); return; }
+  if (my !== openSeq) return;   // klik yang lebih baru sudah berjalan
+  const [a, b] = parseAyatRange(d.jumlahAyat);
+  const e = buildSurahEvent(d, a, b);
+  byId[e.id] = e;
+  selectEvent(e.id);
+  syncSrActive();
+}
+async function renderSurahList(){
+  if (!SURAH_LIST){
+    listEl.innerHTML = '<li class="text-center text-sand-600 text-[13px] py-10">Memuat 114 surah…</li>';
+    try { await loadSurahList(); }
+    catch (err){
+      console.error(err);
+      if (state.mode === 'surah') listEl.innerHTML = '<li class="text-center text-sand-600 text-[13px] py-10">Gagal memuat daftar surah dari equran.id.<br><button class="mt-2 underline text-emer-700" id="retrySurah">Coba lagi</button></li>';
+      const rb = document.getElementById('retrySurah'); if (rb) rb.onclick = renderSurahList;
+      return;
+    }
+    if (state.mode !== 'surah') return;
+  }
+  const q = normTxt(state.query.trim());
+  const arr = SURAH_LIST.filter(s => (state.tempat === 'all' || s.tempatTurun === state.tempat)
+    && (!q || normTxt(`${s.nomor} ${s.namaLatin} ${s.arti} ${s.nama}`).includes(q)));
+  document.getElementById('listMeta').textContent = `${arr.length} dari ${SURAH_LIST.length} surah · mushaf`;
+  if (!arr.length){ listEl.innerHTML = '<li class="text-center text-sand-600 text-[13px] py-10">Tidak ada surah yang cocok.</li>'; return; }
+  listEl.innerHTML = arr.map(s => {
+    const mk = s.tempatTurun === 'Mekah', on = state.activeId === `sr-${s.nomor}`;
+    const evs = EVENTS.filter(e => e.surah === s.nomor);
+    return `<li>
+      <div class="sr-card rounded-xl border hairline bg-white/60 p-3 ${on?'active':''}" data-id="sr-${s.nomor}" aria-current="${on}">
+        <button class="sr-open w-full text-left" data-no="${s.nomor}">
+          <div class="flex items-start gap-2.5">
+            <span class="shrink-0 font-mono text-[11px] font-semibold px-1.5 py-1 rounded-md bg-parch-200 text-sand-800 leading-none mt-0.5">${s.nomor}</span>
+            <div class="min-w-0 flex-1">
+              <div class="flex items-baseline justify-between gap-2">
+                <div class="font-bold text-[13.5px] text-sand-900 truncate">${esc(s.namaLatin)}</div>
+                <div class="font-arabic text-[15px] text-sand-700 leading-none shrink-0" dir="rtl" lang="ar">${s.nama}</div>
+              </div>
+              <div class="text-[11.5px] text-sand-600 mt-0.5">${esc(s.arti)} · ${s.jumlahAyat} ayat</div>
+              <span class="inline-block mt-1.5 text-[10.5px] font-bold px-1.5 py-0.5 rounded" style="color:${mk?'#A06A2C':'#0F4C3A'}; background:${mk?'#A06A2C':'#0F4C3A'}14">${mk?'Makkiyah':'Madaniyah'}</span>${asbabSurahBadge(s.nomor)}
+            </div>
+          </div>
+        </button>
+        ${evs.map(e => `<button class="sr-sabab mt-2 mr-1.5 text-[11px] font-semibold px-2 py-0.5 rounded-full border hairline bg-parch-100 hover:border-gold-500 text-emer-700" data-id="${e.id}">Lihat titik sabab spesifik · ${esc(e.ayat)}</button>`).join('')}
+      </div>
+    </li>`;
+  }).join('');
+}
+listEl.addEventListener('click', ev => {
+  const sab = ev.target.closest('.sr-sabab');
+  if (sab){ selectEvent(sab.dataset.id); syncSrActive(); if (isMobile()) showPanel('map'); return; }
+  const op = ev.target.closest('.sr-open');
+  if (op){ openSurah(+op.dataset.no); if (isMobile()) showPanel('map'); }
+});
+function setMode(m){
+  if (state.mode === m) return;
+  state.mode = m;
+  if (m === 'surah') loadAsbabBooks().then(d => { if (d && state.mode === 'surah') renderSurahList(); });
+  document.querySelectorAll('#modeToggle .pill').forEach(p => p.setAttribute('aria-pressed', p.dataset.mode === m));
+  const sr = m === 'surah';
+  document.getElementById('surahTools').hidden = !sr;
+  document.getElementById('phasePills').style.display = sr ? 'none' : '';
+  document.getElementById('phaseInfoBtn').hidden = sr;
+  if (sr) document.getElementById('phaseInfo').hidden = true;
+  document.getElementById('search').placeholder = sr ? 'Cari nama atau nomor surah…' : 'Cari surah, tema, atau lokasi…';
+  renderList();
+}
+document.getElementById('modeToggle').addEventListener('click', ev => { const b = ev.target.closest('.pill'); if (b) setMode(b.dataset.mode); });
+document.getElementById('surahFilter').addEventListener('click', ev => {
+  const b = ev.target.closest('.pill'); if (!b) return;
+  state.tempat = b.dataset.tempat;
+  document.querySelectorAll('#surahFilter .pill').forEach(p => p.setAttribute('aria-pressed', p === b));
+  renderList();
+});
+document.getElementById('ayatRange').addEventListener('change', () => {
+  if (/^sr-\d+$/.test(state.activeId || '')) openSurah(+state.activeId.slice(3));
+  else parseAyatRange(286);
+});
+document.getElementById('ayatRange').addEventListener('keydown', ev => { if (ev.key === 'Enter'){ ev.preventDefault(); ev.target.dispatchEvent(new Event('change')); } });
+
+/* =====================================================================
+   9c. TEKS PRIMER KITAB ASBĀB AL-NUZŪL (data/asbab_books.json, lazy-load)
+   Teks Arab (arabic_html) dirender utuh; tidak pernah diubah/diringkas.
+   ===================================================================== */
+const ASBAB = { data:null, idx:new Map(), byId:new Map(), bySurah:new Map(), promise:null };
+const ASBAB_LABEL = {
+  2919:{ short:'al-Wāḥidī', sub:'al-Wāḥidī, Asbāb Nuzūl al-Qurʾān — riwayat klasik' },
+  460: { short:'al-Muzaynī', sub:'al-Muzaynī, al-Muḥarrar fī Asbāb Nuzūl al-Qurʾān — kajian takhrīj dan kritik sanad' }
+};
+const ASBAB_ORDER = [2919, 460], ASBAB_CAP = 8, ASBAB_BADGE_CAP = 30;
+
+function loadAsbabBooks(){
+  if (ASBAB.promise) return ASBAB.promise;
+  ASBAB.promise = fetch('data/asbab_books.json')
+    .then(r => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+    .then(d => {
+      d.entries.forEach(en => {
+        ASBAB.byId.set(en.id, en);
+        en.ayat_list.forEach(([sn, a]) => {
+          const k = sn + ':' + a;
+          if (!ASBAB.idx.has(k)) ASBAB.idx.set(k, []);
+          ASBAB.idx.get(k).push(en);
+          if (!ASBAB.bySurah.has(sn)) ASBAB.bySurah.set(sn, new Set());
+          ASBAB.bySurah.get(sn).add(a);
+        });
+      });
+      ASBAB.data = d;
+      return d;
+    })
+    .catch(err => { console.error('Gagal memuat data/asbab_books.json', err); ASBAB.promise = null; return null; });
+  return ASBAB.promise;
+}
+function ayatNumsOf(e){
+  const out = new Set();
+  String(e.ayat).split(/[&,]/).forEach(p => {
+    const m = p.match(/(\d+)\s*[–-]\s*(\d+)/);
+    if (m){ for (let i = +m[1]; i <= Math.min(+m[2], +m[1] + 400); i++) out.add(i); }
+    else { const n = p.match(/\d+/); if (n) out.add(+n[0]); }
+  });
+  return [...out];
+}
+function asbabFor(surah, nums){
+  const seen = new Set(), out = { 2919:[], 460:[] };
+  nums.forEach(a => (ASBAB.idx.get(surah + ':' + a) || []).forEach(en => {
+    if (seen.has(en.id)) return; seen.add(en.id); out[en.book_id].push(en);
+  }));
+  return out;
+}
+const asbabRange = en => en.ayat_from === en.ayat_to ? String(en.ayat_from) : `${en.ayat_from}–${en.ayat_to}`;
+function chicagoAsbab(en){
+  const c = ASBAB.data.books[en.book_id].citation;
+  const ed = c.editor ? `, ed. ${c.editor}` : '';
+  const edn = c.edition ? ', 1st ed.' : '';   // dataset 460: "Cetakan pertama"
+  const vol = c.volumes && c.volumes > 1 ? `, vol. ${en.part}` : '';
+  return `${c.author}, ${c.title}${ed}${edn}${vol} (${c.place}: ${c.publisher}, ${c.year_hijri} H/${c.year_ce} M), ${en.page}, pada QS ${en.surah}:${asbabRange(en)}. Penomoran juz (${en.part}) dan halaman mengikuti edisi digital Quranpedia.net (dump ${ASBAB.data.source.dump_version}).`;
+}
+async function copyText(text){
+  let ok = false;
+  try { if (navigator.clipboard && window.isSecureContext){ await navigator.clipboard.writeText(text); ok = true; } } catch(_){}
+  if (!ok){
+    const ta = document.createElement('textarea'); ta.value = text; ta.setAttribute('readonly','');
+    ta.style.cssText = 'position:fixed;opacity:0'; document.body.appendChild(ta); ta.select();
+    try { ok = document.execCommand('copy'); } catch(_){ ok = false; }
+    ta.remove();
+  }
+  return ok;
+}
+function asbabEntryHtml(en){
+  return `<article class="asb-entry rounded-xl border hairline bg-white/70 p-3">
+    <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+      <div class="text-[11px] font-mono text-sand-600">Juz ${esc(en.part)} · hlm. ${esc(en.page)} <span class="text-sand-600/80">(edisi digital Quranpedia.net)</span> · QS ${en.surah}:${asbabRange(en)}</div>
+      <button class="asb-copy text-[11px] font-semibold px-2 py-1 rounded-full border hairline bg-white/80 text-emer-700 hover:border-gold-500" data-id="${en.id}">Salin Sitasi (Chicago 16th)</button>
+    </div>
+    <div class="asbab-ar" dir="rtl" lang="ar">${en.arabic_html}</div>
+  </article>`;
+}
+function asbabPanelHtml(g){
+  const first = ASBAB_ORDER.find(i => g[i].length);
+  const tabs = ASBAB_ORDER.map(i => `<button class="asb-tab pill px-2.5 py-1 rounded-full border hairline text-[11.5px] font-semibold bg-white/70 ${g[i].length?'':'opacity-50'}" data-b="${i}" aria-pressed="${i===first}">${ASBAB_LABEL[i].short} (${g[i].length})</button>`).join('');
+  const blocks = ASBAB_ORDER.map(i => {
+    const list = g[i];
+    return `<div class="asb-block space-y-2" data-b="${i}" ${i===first?'':'hidden'}>
+      <div class="text-[11px] text-sand-600">${ASBAB_LABEL[i].sub}</div>
+      ${list.length ? list.slice(0, ASBAB_CAP).map(asbabEntryHtml).join('') : '<p class="text-[12px] text-sand-600">Tidak ada entri untuk ayat ini pada kitab ini.</p>'}
+      ${list.length > ASBAB_CAP ? `<p class="text-[11px] text-sand-600">${list.length - ASBAB_CAP} entri lain tidak ditampilkan; persempit rentang ayat.</p>` : ''}
+    </div>`;
+  }).join('');
+  return `<div class="asb-box"><div class="flex flex-wrap gap-1.5 mb-2" role="group" aria-label="Pilih kitab">${tabs}</div>${blocks}</div>`;
+}
+function asbabBooksOfAyat(surah, a){
+  return ASBAB_ORDER.filter(b => (ASBAB.idx.get(surah + ':' + a) || []).some(en => en.book_id === b)).map(b => ASBAB_LABEL[b].short).join(' / ');
+}
+function asbabSurahBadge(n){
+  const set = ASBAB.bySurah.get(n); if (!set) return '';
+  return `<span class="inline-block mt-1.5 ml-1.5 text-[10.5px] font-semibold px-1.5 py-0.5 rounded border hairline bg-parch-100 text-gold-600" title="Asbāb al-Nuzūl: al-Wāḥidī / al-Muzaynī">Asbāb al-Nuzūl · ${set.size} ayat</span>`;
+}
+async function fillAsbab(e){
+  const isSr = String(e.id).startsWith('sr-');
+  const box0 = document.getElementById('asbabBox');
+  if (box0 && !isSr) box0.innerHTML = '<p class="text-[11px] text-sand-600">Memuat teks primer kitab…</p>';
+  const d = await loadAsbabBooks();
+  if (state.activeId !== e.id) return;
+  const box = document.getElementById('asbabBox'), bad = document.getElementById('asbabBadges');
+  if (!d){
+    if (box && !isSr) box.innerHTML = '<p class="text-[11px] text-sand-600">Teks primer kitab tidak tersedia (data/asbab_books.json gagal dimuat; jalankan lewat server lokal).</p>';
+    return;
+  }
+  const nums = ayatNumsOf(e);
+  if (isSr){
+    if (!bad) return;
+    const have = nums.filter(a => ASBAB.idx.has(e.surah + ':' + a));
+    bad.innerHTML = have.length
+      ? '<span class="text-[11px] text-sand-600 self-center">Asbāb al-Nuzūl pada ayat:</span>' +
+        have.slice(0, ASBAB_BADGE_CAP).map(a => `<button class="asb-badge text-[11px] font-semibold px-2 py-0.5 rounded-full border hairline bg-parch-100 text-gold-600 hover:border-gold-500" data-s="${e.surah}" data-a="${a}">${a} · Asbāb al-Nuzūl: ${asbabBooksOfAyat(e.surah, a)}</button>`).join('') +
+        (have.length > ASBAB_BADGE_CAP ? `<span class="text-[11px] text-sand-600 self-center">+${have.length - ASBAB_BADGE_CAP} ayat lain</span>` : '')
+      : '';
+    return;
+  }
+  if (!box) return;
+  const g = asbabFor(e.surah, nums);
+  if (!g[2919].length && !g[460].length){ box.innerHTML = ''; return; }
+  box.innerHTML = '<div class="kicker text-sand-600 mb-1.5">Teks Primer Kitab (Asbāb al-Nuzūl)</div>' + asbabPanelHtml(g) +
+    '<p class="text-[10.5px] text-sand-600 mt-2">Teks Arab ditampilkan utuh dari dataset Quranpedia.net (dump ' + esc(d.source.dump_version) + '). Penomoran juz dan halaman mengikuti edisi digital tersebut.</p>';
+}
+function openAsbabModal(sn, a){
+  let m = document.getElementById('asbabModal');
+  if (!m){ m = document.createElement('div'); m.id = 'asbabModal'; m.className = 'fixed inset-0 z-[2000] hidden'; m.style.zIndex = '2000'; document.body.appendChild(m); }
+  m.innerHTML = `<div class="modal-backdrop absolute inset-0" data-asb-close></div>
+    <div role="dialog" aria-modal="true" aria-label="Asbāb al-Nuzūl QS ${sn}:${a}" class="absolute inset-x-3 top-8 bottom-8 sm:inset-x-auto sm:left-1/2 sm:-translate-x-1/2 sm:w-[640px] rounded-2xl paper border hairline shadow-2xl flex flex-col">
+      <div class="flex items-center justify-between p-4 border-b hairline"><h3 class="font-extrabold text-emer-800 text-[15px]">Asbāb al-Nuzūl · QS ${sn}:${a}</h3><button class="text-sand-600 text-[22px] leading-none px-2" data-asb-close aria-label="Tutup">×</button></div>
+      <div class="p-4 overflow-y-auto scroll-thin">${asbabPanelHtml(asbabFor(sn, [a]))}</div>
+    </div>`;
+  m.classList.remove('hidden');
+}
+function closeAsbabModal(){ const m = document.getElementById('asbabModal'); if (m) m.classList.add('hidden'); }
+document.addEventListener('keydown', ev => { if (ev.key === 'Escape') closeAsbabModal(); });
+document.addEventListener('click', ev => {
+  const t = ev.target.closest('.asb-tab');
+  if (t){
+    const box = t.closest('.asb-box');
+    box.querySelectorAll('.asb-tab').forEach(x => x.setAttribute('aria-pressed', x === t));
+    box.querySelectorAll('.asb-block').forEach(b => { b.hidden = b.dataset.b !== t.dataset.b; });
+    return;
+  }
+  const c = ev.target.closest('.asb-copy');
+  if (c){
+    const en = ASBAB.byId.get(c.dataset.id);
+    if (en) copyText(chicagoAsbab(en)).then(ok => toast(ok ? 'Sitasi Chicago 16th tersalin.' : 'Gagal menyalin sitasi.'));
+    return;
+  }
+  const bd = ev.target.closest('.asb-badge');
+  if (bd){ openAsbabModal(+bd.dataset.s, +bd.dataset.a); return; }
+  if (ev.target.closest('[data-asb-close]')) closeAsbabModal();
+});
+
+/* =====================================================================
+   10. UI WIRING
+   ===================================================================== */
+// order toggle
+document.querySelectorAll('[data-order]').forEach(b => b.addEventListener('click', () => {
+  state.order = b.dataset.order;
+  document.querySelectorAll('[data-order]').forEach(x => x.setAttribute('aria-pressed', x.dataset.order === state.order));
+  renderList();
+  const e = byId[state.activeId]; if (e) document.querySelector('#ayahHeader .kicker').textContent = `Bedah Ayat · ${state.order==='chrono'?'Kronologis':'Mushaf'}`;
+  toast(state.order === 'chrono' ? 'Urutan: Kronologis Nuzul (13 SH → 10 H)' : 'Urutan: Mushaf (Surah 1 → 114)');
+}));
+// phase pills
+function syncPills(){ document.querySelectorAll('#phasePills .pill').forEach(p => p.setAttribute('aria-pressed', p.dataset.phase === state.phase)); }
+document.getElementById('phasePills').addEventListener('click', ev => {
+  const p = ev.target.closest('.pill'); if (!p) return;
+  state.phase = p.dataset.phase; syncPills(); renderList();
+});
+// search
+let sT; document.getElementById('search').addEventListener('input', ev => { clearTimeout(sT); sT = setTimeout(() => { state.query = ev.target.value; renderList(); }, 120); });
+document.getElementById('phaseInfoBtn').addEventListener('click', () => { const el = document.getElementById('phaseInfo'); el.hidden = !el.hidden; });
+
+// tabs
+const tabs = [...document.querySelectorAll('[role="tab"]')];
+function activateTab(t){
+  tabs.forEach(x => { const on = x === t; x.setAttribute('aria-selected', on); x.tabIndex = on ? 0 : -1; document.getElementById(x.getAttribute('aria-controls')).hidden = !on; });
+}
+tabs.forEach((t,i) => {
+  t.addEventListener('click', () => activateTab(t));
+  t.addEventListener('keydown', ev => {
+    if (ev.key === 'ArrowRight' || ev.key === 'ArrowLeft'){ const n = tabs[(i + (ev.key==='ArrowRight'?1:-1) + tabs.length) % tabs.length]; n.focus(); activateTab(n); }
+  });
+});
+activateTab(tabs[0]);
+
+// layers menu
+const layersBtn = document.getElementById('layersBtn'), layersMenu = document.getElementById('layersMenu');
+function setMenu(open){ layersMenu.hidden = !open; layersBtn.setAttribute('aria-expanded', open); }
+layersBtn.addEventListener('click', ev => { ev.stopPropagation(); setMenu(layersMenu.hidden); });
+document.addEventListener('click', ev => { if (!layersMenu.hidden && !layersMenu.contains(ev.target)) setMenu(false); });
+document.addEventListener('keydown', ev => { if (ev.key === 'Escape'){ setMenu(false); closeJourney(); } });
+function bindLayer(id, layer){
+  const cb = document.getElementById(id);
+  const apply = () => cb.checked ? layer.addTo(map) : map.removeLayer(layer);
+  cb.addEventListener('change', () => { apply(); layerEvent.eachLayer(l => l.bringToFront && l.bringToFront()); });
+  apply();
+}
+bindLayer('lyrRoutes', layerRoutes);
+bindLayer('lyrTribes', layerTribes);
+bindLayer('lyrSites', layerSites);
+document.querySelectorAll('.base-btn').forEach(b => b.addEventListener('click', () => {
+  if (state.base === b.dataset.base) return;
+  map.removeLayer(BASES[state.base]); state.base = b.dataset.base; BASES[state.base].addTo(map).bringToBack();
+  document.querySelectorAll('.base-btn').forEach(x => { const on = x.dataset.base === state.base; x.setAttribute('aria-checked', on); x.classList.toggle('bg-emer-700', on); x.classList.toggle('text-parch-50', on); });
+}));
+document.querySelector('.base-btn[data-base="topo"]').classList.add('bg-emer-700','text-parch-50');
+
+// custom zoom
+document.getElementById('zIn').onclick = () => map.zoomIn();
+document.getElementById('zOut').onclick = () => map.zoomOut();
+document.getElementById('zHijaz').onclick = () => map.flyToBounds(HIJAZ_BOUNDS, {duration:1.2});
+document.getElementById('zEvent').onclick = () => { const e = byId[state.activeId]; if (e) focusEvent(e); };
+
+// geo card collapse
+document.getElementById('geoToggle').addEventListener('click', ev => {
+  const body = document.getElementById('geoBody'), open = body.hidden;
+  body.hidden = !open; ev.currentTarget.setAttribute('aria-expanded', open);
+  document.getElementById('geoChevron').style.transform = open ? '' : 'rotate(180deg)';
+});
+
+// citation
+document.getElementById('citeBtn').addEventListener('click', copyCitation);
+document.getElementById('mdDownloadBtn').addEventListener('click', downloadResearchMd);
+document.getElementById('citePreviewBtn').addEventListener('click', ev => {
+  const p = document.getElementById('citePreview'); p.hidden = !p.hidden; ev.currentTarget.setAttribute('aria-expanded', !p.hidden);
+});
+
+// toast
+let tT; function toast(msg){ const t = document.getElementById('toast'); t.textContent = msg; t.classList.remove('hide'); clearTimeout(tT); tT = setTimeout(() => t.classList.add('hide'), 2400); }
+
+/* ---- Mobile panels ---- */
+const mq = window.matchMedia('(max-width: 1023px)');
+const isMobile = () => mq.matches;
+let currentPanel = 'list';
+function showPanel(name){
+  currentPanel = name;
+  document.querySelectorAll('.panel').forEach(p => p.classList.toggle('is-active', p.dataset.panel === name));
+  document.querySelectorAll('.mtab').forEach(b => b.dataset.target === name ? b.setAttribute('aria-current','page') : b.removeAttribute('aria-current'));
+  if (name === 'map') requestAnimationFrame(() => {
+    map.invalidateSize();
+    if (lastFocus){ const e = lastFocus; lastFocus = null; focusEvent(e, false); }
+  });
+}
+document.querySelectorAll('.mtab').forEach(b => b.addEventListener('click', () => showPanel(b.dataset.target)));
+mq.addEventListener('change', () => { showPanel(currentPanel); setTimeout(() => map.invalidateSize(), 50); });
+showPanel('list');
+listEl.addEventListener('click', ev => { if (ev.target.closest('.ev-card') && isMobile()) showPanel('map'); });
+window.addEventListener('resize', () => map.invalidateSize());
+
+/* =====================================================================
+   11. JOURNEY SIMULATOR
+   ===================================================================== */
+let PLACES = [], PRESETS = [];
+function buildPlaces(){
+  const base = [
+    ['Masjidil Haram, Makkah', P.haram], ['Masjid Nabawi, Madinah', P.nabawi], ['Ta\'if', P.taif], ['Tabuk', P.tabuk],
+    ['Baitul Maqdis (Yerusalem)', P.aqsa], ['Khaibar', P.khaibar], ['Buṣrā (Syam)', P.bushra], ['Ṣanʿāʾ (Yaman)', P.sanaa],
+    ['Dzū al-Ḥulaifah (mīqāt)', P.dzulhulaifah], ['ʿUsfān', P.usfan], ['al-Jiʿrānah', P.jiranah], ['Minā', P.mina],
+  ];
+  const ev = EVENTS.map(e => [`${e.place} — QS ${e.surah}:${e.ayat}`, e.ll]);
+  const seen = new Set(); const out = [];
+  [...base, ...ev].forEach(([n,ll]) => { const k = ll.join(','); if (!seen.has(k)){ seen.add(k); out.push({n, ll}); } });
+  PLACES = out;
+  [jFrom, jTo].forEach(sel => sel.innerHTML = PLACES.map((p,i) => `<option value="${i}">${esc(p.n)}</option>`).join(''));
+  jFrom.value = '0'; jTo.value = '1';
+  const badarKey = P.badar.join(',');
+  PRESETS = [
+  ['Makkah → Madinah (rute Hijrah)', 0, 1],
+  ['Madinah → Lembah Badar', 1, PLACES.findIndex(p => p.ll.join(',') === badarKey)],
+  ['Madinah → Tabuk', 1, 3],
+  ['Makkah → Ta\'if', 0, 2],
+  ['Makkah → Baitul Maqdis', 0, 4],
+  ];
+  buildPresets();
+}
+const jFrom = document.getElementById('jFrom'), jTo = document.getElementById('jTo');
+function computeJourney(){
+  const a = PLACES[+jFrom.value], b = PLACES[+jTo.value];
+  const tort = +document.getElementById('jTort').value, hrs = +document.getElementById('jHours').value;
+  document.getElementById('jTortVal').textContent = tort.toFixed(2) + '×';
+  document.getElementById('jHoursVal').textContent = hrs + ' j';
+  const air = haversine(a.ll, b.ll), land = air * tort, brg = bearing(a.ll, b.ll);
+  const walkH = land / 4, walkD = land / (4 * hrs), camelMin = land / 45, camelMax = land / 35;
+  const same = +jFrom.value === +jTo.value;
+  const dayStr = d => d < 1 ? `${fmt(d*24,1)} jam` : `${fmt(d, d < 10 ? 1 : 0)} hari`;
+  document.getElementById('jResult').innerHTML = same ? `<p class="text-sand-600 text-[13px]">Pilih dua titik yang berbeda.</p>` : `
+    <div class="grid grid-cols-2 gap-3">
+      <div><div class="kicker text-sand-600">Jarak udara</div><div class="text-[22px] font-extrabold text-emer-800 font-mono leading-tight">${fmt(air, air<50?1:0)} <span class="text-[13px]">km</span></div></div>
+      <div><div class="kicker text-sand-600">Estimasi rute darat</div><div class="text-[22px] font-extrabold text-sand-800 font-mono leading-tight">≈ ${fmt(land, land<50?1:0)} <span class="text-[13px]">km</span></div></div>
+    </div>
+    <div class="text-[11.5px] text-sand-600 mt-1 font-mono">Arah awal ${brg.toFixed(1)}° (${compass(brg)})</div>
+    <div class="grid sm:grid-cols-2 gap-2 mt-3">
+      <div class="rounded-lg bg-parch-100 border hairline p-2.5">
+        <div class="flex items-center gap-1.5 font-bold text-[12.5px]">🚶 Berjalan kaki <span class="font-mono text-[10.5px] text-sand-600">4 km/j</span></div>
+        <div class="font-mono text-[15px] font-semibold mt-0.5">${fmt(walkH, 1)} jam bersih</div>
+        <div class="text-[11.5px] text-sand-700">≈ ${dayStr(walkD)} @ ${hrs} jam/hari</div>
+      </div>
+      <div class="rounded-lg bg-parch-100 border hairline p-2.5">
+        <div class="flex items-center gap-1.5 font-bold text-[12.5px]">🐪 Kafilah unta <span class="font-mono text-[10.5px] text-sand-600">35–45 km/hari</span></div>
+        <div class="font-mono text-[15px] font-semibold mt-0.5">${dayStr(camelMin)} – ${dayStr(camelMax)}</div>
+        <div class="text-[11.5px] text-sand-700">sekitar ${fmt(Math.ceil(camelMin))}–${fmt(Math.ceil(camelMax))} kali bermalam</div>
+      </div>
+    </div>`;
+  return {a, b, air};
+}
+function buildPresets(){
+  const old = document.getElementById('jPresets'); if (old) old.remove();
+  const wrap = document.createElement('div');
+  wrap.id = 'jPresets';
+  wrap.className = 'flex flex-wrap gap-1.5';
+  wrap.innerHTML = `<span class="kicker text-sand-600 w-full">Preset historis</span>` + PRESETS.map(([n,f,t]) => `<button data-f="${f}" data-t="${t}" class="text-[11.5px] font-semibold px-2 py-1 rounded-full border hairline bg-white hover:bg-parch-100">${n}</button>`).join('');
+  wrap.addEventListener('click', ev => { const b = ev.target.closest('button'); if (!b) return; jFrom.value = b.dataset.f; jTo.value = b.dataset.t; computeJourney(); });
+  document.querySelector('#journeyModal .p-5').prepend(wrap);
+}
+['change','input'].forEach(evn => { [jFrom, jTo, document.getElementById('jTort'), document.getElementById('jHours')].forEach(el => el.addEventListener(evn, computeJourney)); });
+document.getElementById('jSwap').onclick = () => { const v = jFrom.value; jFrom.value = jTo.value; jTo.value = v; computeJourney(); };
+document.getElementById('jShow').onclick = () => {
+  const {a, b, air} = computeJourney(); if (a === b) return;
+  layerJourney.clearLayers();
+  const pts = greatCircle(a.ll, b.ll, 32);
+  L.polyline(pts, {color:'#933F21', weight:3, dashArray:'2 7', lineCap:'round'}).addTo(layerJourney)
+    .bindTooltip(`${fmt(air, air<50?1:0)} km (garis udara)`, {sticky:true, className:'geo-label'});
+  addArrows([pts[15], pts[16]], '#933F21', layerJourney);
+  [a,b].forEach((p,i) => L.circleMarker(p.ll, {radius:6, color:'#FBF7EE', weight:2, fillColor:'#933F21', fillOpacity:1})
+    .bindTooltip((i?'Tujuan: ':'Asal: ') + p.n.split(' — ')[0], {permanent:true, direction:'right', offset:[8,0], className:'geo-label'}).addTo(layerJourney));
+  closeJourney();
+  if (isMobile()) showPanel('map');
+  setTimeout(() => map.flyToBounds(L.latLngBounds(pts), {padding:[50,50], duration:1.4}), 60);
+};
+document.getElementById('jClear').onclick = () => { layerJourney.clearLayers(); toast('Garis simulasi dihapus.'); };
+const jModal = document.getElementById('journeyModal');
+let jPrevFocus = null;
+function openJourney(){ jPrevFocus = document.activeElement; jModal.classList.remove('hidden'); computeJourney(); setTimeout(() => jFrom.focus(), 30); }
+function closeJourney(){ if (jModal.classList.contains('hidden')) return; jModal.classList.add('hidden'); if (jPrevFocus) jPrevFocus.focus(); }
+document.getElementById('journeyBtn').addEventListener('click', openJourney);
+jModal.addEventListener('click', ev => { if (ev.target.closest('[data-close]')) closeJourney(); });
+
+/* =====================================================================
+   12. INIT
+   ===================================================================== */
+(async function init(){
+  try {
+    const res = await fetch('events.json');
+    if (!res.ok) throw new Error('HTTP ' + res.status);
+    EVENTS = await res.json();
+  } catch (err) {
+    console.error('Gagal memuat events.json', err);
+    listEl.innerHTML = '<li class="text-center text-sand-600 text-[13px] py-10">Gagal memuat events.json.<br>Jalankan lewat server lokal (bukan file://).</li>';
+    return;
+  }
+  byId = Object.fromEntries(EVENTS.map(e => [e.id, e]));
+  renderList();
+  buildSiteMarkers();
+  buildPlaces();
+  if (isMobile() || window.innerHeight < 700) document.getElementById('geoToggle').click();
+  const initId = (location.hash || '').slice(1);
+  selectEvent(byId[initId] ? initId : 'alaq', {animate:false});
+})();
+</script>
+</body>
+</html>

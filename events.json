@@ -1,0 +1,2702 @@
+[
+  {
+    "id": "alaq",
+    "surah": 96,
+    "surahName": "Al-ʿAlaq",
+    "surahAr": "العلق",
+    "ayat": "1–5",
+    "a1": 1,
+    "title": "Wahyu Pertama di Gua Hira",
+    "place": "Gua Hira, Jabal Nur, Makkah",
+    "classic": "Ghār Ḥirāʾ, Jabal Ḥirāʾ",
+    "modern": "Gua Hira, Jabal an-Nūr, distrik Ḥirāʾ, Makkah",
+    "ll": [
+      21.4576,
+      39.8613
+    ],
+    "zoom": 14,
+    "phase": "makkiyah-awal",
+    "status": "Makkiyah",
+    "nuzulOrder": 1,
+    "year": "13 SH / 610 M",
+    "t": 610.6,
+    "nuzulType": "Ibtidāʾī (turun tanpa didahului kasus/pertanyaan)",
+    "themes": [
+      "wahyu pertama",
+      "iqra",
+      "literasi",
+      "pena",
+      "penciptaan manusia",
+      "tahannuts"
+    ],
+    "arabic": [
+      [
+        1,
+        "ٱقْرَأْ بِٱسْمِ رَبِّكَ ٱلَّذِى خَلَقَ"
+      ],
+      [
+        2,
+        "خَلَقَ ٱلْإِنسَٰنَ مِنْ عَلَقٍ"
+      ],
+      [
+        3,
+        "ٱقْرَأْ وَرَبُّكَ ٱلْأَكْرَمُ"
+      ],
+      [
+        4,
+        "ٱلَّذِى عَلَّمَ بِٱلْقَلَمِ"
+      ],
+      [
+        5,
+        "عَلَّمَ ٱلْإِنسَٰنَ مَا لَمْ يَعْلَمْ"
+      ]
+    ],
+    "tr": "Bacalah dengan (menyebut) nama Tuhanmu yang menciptakan. Dia telah menciptakan manusia dari segumpal darah. Bacalah, dan Tuhanmulah Yang Mahamulia, yang mengajar (manusia) dengan pena. Dia mengajarkan manusia apa yang tidak diketahuinya.",
+    "topo": "Celah batu granit dekat puncak Jabal an-Nūr (±640 mdpl), ±4 km timur laut Masjidil Haram. Lereng terjal berbatu tanpa vegetasi; mulut gua menghadap lembah Makkah — <i>wādin ghairi dzī zarʿ</i> (QS 14:37).",
+    "routes": [],
+    "micro": {
+      "narrative": "<p>Riwayat ʿĀʾisyah r.a.: permulaan wahyu berupa <span class=\"term\">al-ruʾyā al-ṣādiqah</span>; kemudian Nabi gemar menyendiri (<span class=\"term\">taḥannuts</span>) di Gua Hira beberapa malam. Malaikat datang dan berkata, <i>\"Iqraʾ!\"</i>; Nabi menjawab <i>\"mā ana bi-qāriʾ\"</i> hingga tiga kali sambil dirangkul kuat, lalu dibacakan QS 96:1–5.</p><p>Nabi pulang gemetar kepada Khadījah (<i>\"zammilūnī, zammilūnī\"</i>), yang kemudian membawanya kepada Waraqah ibn Naufal; Waraqah mengenali peristiwa itu sebagai <i>al-nāmūs</i> yang dahulu turun kepada Musa.</p><p><b>Catatan metodologis:</b> ayat ini tidak memiliki <span class=\"term\">sabab</span> dalam pengertian teknis (kasus/pertanyaan yang mendahului). Ia termasuk <span class=\"term\">waqāʾiʿ al-nuzūl</span> — riwayat tentang <em>kapan dan di mana</em> wahyu turun — yang dibahas al-Suyūṭī dalam <i>al-Itqān</i>, <i>nauʿ</i> 7 (<span class=\"term\">awwal mā nazal</span>).</p>",
+      "actors": [
+        "Nabi Muhammad ﷺ",
+        "Jibrīl a.s.",
+        "Khadījah binti Khuwailid",
+        "Waraqah ibn Naufal"
+      ],
+      "sources": [
+        [
+          "bukhari",
+          "Kitāb Badʾ al-Waḥy, no. 3"
+        ],
+        [
+          "muslim",
+          "Kitāb al-Īmān, no. 160"
+        ],
+        [
+          "itqan",
+          "nauʿ 7: Maʿrifat Awwal mā Nazal"
+        ],
+        [
+          "wahidi",
+          "pembahasan pendahuluan tentang awal yang turun"
+        ]
+      ],
+      "status": "Sahih",
+      "statusNote": "Muttafaq ʿalaih (al-Bukhārī & Muslim)."
+    },
+    "macro": "<p><strong>Makkah sebagai simpul dagang-ziarah.</strong> Pada awal abad ke-7, Makkah adalah pusat ritus Ka'bah dan perantara kafilah Yaman–Syam yang dikelola klan-klan Quraisy. Kekayaan terkonsentrasi pada elite dagang (Bani ʿAbd Syams, Makhzūm), sementara kelompok budak dan <span class=\"term\">mawālī</span> berada di pinggiran struktur kabilah.</p><p><strong>Budaya lisan.</strong> Masyarakat Hijaz digambarkan sebagai <span class=\"term\">ummiyyūn</span>: otoritas pengetahuan berada pada penyair, <span class=\"term\">kāhin</span>, dan juru silsilah (<span class=\"term\">nassāb</span>). Literasi tulis terbatas pada pencatatan utang-piutang dan perjanjian dagang. Perintah <i>iqraʾ</i> yang disertai <i>al-qalam</i> menandai pergeseran epistemik: sumber pengetahuan dipindahkan dari genealogi dan kekuatan klan kepada Rabb Yang Mencipta.</p><p><strong>Tradisi taḥannuts.</strong> Praktik menyendiri di Hira dikenal di kalangan sebagian Quraisy (riwayat sirah menyebut ʿAbd al-Muṭṭalib), beririsan dengan kecenderungan <span class=\"term\">ḥanīfiyyah</span> (mis. Zaid ibn ʿAmr ibn Nufail) yang menolak penyembahan berhala.</p>",
+    "muna": {
+      "before": "<b>QS al-Tīn [95]</b> menutup dengan penciptaan manusia <i>fī aḥsani taqwīm</i> dan pertanyaan <i>alaisa Allāhu bi-aḥkam al-ḥākimīn</i>; al-ʿAlaq melanjutkan tema asal-usul manusia (<i>min ʿalaq</i>) dan sumber pengetahuannya.",
+      "after": "Ayat 6–19 (turun kemudian, terkait sikap Abū Jahl yang melarang Nabi salat di Ka'bah) memperlihatkan kontras: manusia yang telah diajari justru <i>yaṭghā</i> (melampaui batas) ketika merasa cukup.",
+      "cross": "Korelasi tematik: QS al-Qalam [68]: 1 (<i>nūn wa al-qalam</i>), QS al-Raḥmān [55]: 1–4 (<i>ʿallama al-Qurʾān … ʿallamahu al-bayān</i>), dan QS al-Muddatstsir [74]: 1–7 sebagai fase lanjutan dari <span class=\"term\">nubuwwah</span> ke <span class=\"term\">risālah</span>."
+    }
+  },
+  {
+    "id": "muddatstsir",
+    "surah": 74,
+    "surahName": "Al-Muddatstsir",
+    "surahAr": "المدثر",
+    "ayat": "1–7",
+    "a1": 1,
+    "title": "Perintah Bangkit dan Memberi Peringatan",
+    "place": "Makkah — perjalanan pulang & rumah Nabi",
+    "classic": "Baṭn Makkah, Dār Khadījah",
+    "modern": "Kawasan Masjidil Haram (sisi Marwah), Makkah",
+    "ll": [
+      21.4236,
+      39.8279
+    ],
+    "zoom": 15,
+    "phase": "makkiyah-awal",
+    "status": "Makkiyah",
+    "nuzulOrder": 4,
+    "year": "13–12 SH / 610–611 M",
+    "t": 610.9,
+    "nuzulType": "Sababī (respons atas keadaan Nabi pasca-fatrah)",
+    "themes": [
+      "fatrah al-wahy",
+      "indzar",
+      "dakwah",
+      "risalah",
+      "muddatstsir",
+      "berselimut"
+    ],
+    "arabic": [
+      [
+        1,
+        "يَٰٓأَيُّهَا ٱلْمُدَّثِّرُ"
+      ],
+      [
+        2,
+        "قُمْ فَأَنذِرْ"
+      ],
+      [
+        3,
+        "وَرَبَّكَ فَكَبِّرْ"
+      ],
+      [
+        4,
+        "وَثِيَابَكَ فَطَهِّرْ"
+      ],
+      [
+        5,
+        "وَٱلرُّجْزَ فَٱهْجُرْ"
+      ],
+      [
+        6,
+        "وَلَا تَمْنُن تَسْتَكْثِرُ"
+      ],
+      [
+        7,
+        "وَلِرَبِّكَ فَٱصْبِرْ"
+      ]
+    ],
+    "tr": "Wahai orang yang berselimut! Bangunlah, lalu berilah peringatan! Agungkanlah Tuhanmu, bersihkanlah pakaianmu, tinggalkanlah segala (perbuatan) yang keji, dan janganlah engkau memberi (dengan maksud) memperoleh (balasan) yang lebih banyak. Dan karena Tuhanmu, bersabarlah.",
+    "topo": "Dasar lembah (<i>baṭn</i>) Makkah antara Shafa–Marwah: wadi sempit yang diapit Jabal Abū Qubais (timur) dan Jabal Quʿaiqiʿān (barat). Permukiman bata-lumpur padat di sekitar Ka'bah, rawan banjir bandang (<i>sail</i>) musiman.",
+    "routes": [
+      {
+        "pts": [
+          [
+            21.4576,
+            39.8613
+          ],
+          [
+            21.44,
+            39.845
+          ],
+          [
+            21.4236,
+            39.8279
+          ]
+        ],
+        "color": "#5E4C33",
+        "dash": "4 6",
+        "label": "Jalur Jabal Nur → lembah Makkah"
+      }
+    ],
+    "micro": {
+      "narrative": "<p>Riwayat Jābir ibn ʿAbdillāh: Nabi menceritakan masa terputusnya wahyu (<span class=\"term\">fatrat al-waḥy</span>). Ketika berjalan, beliau mendengar suara dari langit dan melihat malaikat yang dahulu datang di Hira duduk di atas kursi antara langit dan bumi. Beliau ketakutan, pulang dan berkata, <i>\"daththirūnī\"</i> (selimuti aku), lalu turun QS 74:1–5.</p><p><b>Ikhtilaf awwal mā nazal:</b> Jābir berpendapat al-Muddatstsir adalah yang pertama turun; jumhur mengompromikannya: al-ʿAlaq adalah yang pertama secara mutlak, sedangkan al-Muddatstsir yang pertama setelah <i>fatrah</i> sekaligus perintah <span class=\"term\">tablīgh</span> pertama.</p>",
+      "actors": [
+        "Nabi Muhammad ﷺ",
+        "Jibrīl a.s.",
+        "Jābir ibn ʿAbdillāh (perawi)",
+        "Khadījah binti Khuwailid"
+      ],
+      "sources": [
+        [
+          "bukhari",
+          "Kitāb Badʾ al-Waḥy, no. 4; Kitāb al-Tafsīr, no. 4922–4926"
+        ],
+        [
+          "muslim",
+          "Kitāb al-Īmān, no. 161"
+        ],
+        [
+          "wahidi",
+          "s.v. Sūrat al-Muddatstsir"
+        ],
+        [
+          "lubab",
+          "s.v. Sūrat al-Muddatstsir"
+        ]
+      ],
+      "status": "Sahih",
+      "statusNote": "Muttafaq ʿalaih."
+    },
+    "macro": "<p><strong>Dari nubuwwah ke risālah.</strong> Perintah <i>qum fa-andzir</i> mengubah pengalaman spiritual privat menjadi misi publik dalam masyarakat yang tatanan sosialnya ditopang ikatan darah (<span class=\"term\">ʿaṣabiyyah</span>).</p><p><strong>Kritik etos pemberian berbalas.</strong> <i>Wa lā tamnun tastaktsir</i> mengoreksi ekonomi gengsi kabilah: pemberian (<i>hibah</i>, jamuan) lazim dipakai untuk menumpuk utang budi dan prestise (<span class=\"term\">murūʾah</span>). <i>Al-rujz</i> ditafsirkan Mujāhid dan Qatādah sebagai berhala (<i>al-autsān</i>) — inti ekonomi ritual Ka'bah.</p><p><strong>Kesucian lahir-batin.</strong> <i>Tsiyābaka fa-ṭahhir</i> dibaca secara literal (kebersihan pakaian) dan metaforis (kesucian jiwa dan amal) oleh para mufassir; keduanya relevan bagi juru dakwah di tengah aristokrasi yang menjunjung penampilan.</p>",
+    "muna": {
+      "before": "<b>QS al-Muzzammil [73]</b> dibuka dengan seruan serupa (<i>yā ayyuhā al-muzzammil</i>) dan menekankan persiapan spiritual (qiyām al-lail). Al-Muddatstsir melanjutkan ke aksi publik — pola <span class=\"term\">tazkiyah</span> sebelum <span class=\"term\">daʿwah</span>.",
+      "after": "Ayat 8–10 tentang hari kiamat, lalu ayat 11–25 menyorot al-Walīd ibn al-Mughīrah (<i>dzarnī wa man khalaqtu waḥīdā</i>) — reaksi elite Quraisy terhadap peringatan itu.",
+      "cross": "QS al-Syuʿarāʾ [26]: 214 (<i>wa andzir ʿasyīrataka al-aqrabīn</i>) dan QS al-Ḥijr [15]: 94 (<i>fa-ṣdaʿ bi-mā tuʾmar</i>) memetakan eskalasi dari dakwah tertutup ke terbuka."
+    }
+  },
+  {
+    "id": "masad",
+    "surah": 111,
+    "surahName": "Al-Masad",
+    "surahAr": "المسد",
+    "ayat": "1–5",
+    "a1": 1,
+    "title": "Penolakan Abu Lahab di Bukit Shafa",
+    "place": "Bukit Shafa, Makkah",
+    "classic": "Jabal al-Ṣafā",
+    "modern": "Masʿā, kompleks Masjidil Haram, Makkah",
+    "ll": [
+      21.4222,
+      39.8274
+    ],
+    "zoom": 16,
+    "phase": "makkiyah-awal",
+    "status": "Makkiyah",
+    "nuzulOrder": 6,
+    "year": "10 SH / 613 M",
+    "t": 613.2,
+    "nuzulType": "Sababī (respons atas ucapan Abū Lahab)",
+    "themes": [
+      "abu lahab",
+      "dakwah terbuka",
+      "shafa",
+      "kekerabatan",
+      "harta",
+      "ummu jamil"
+    ],
+    "arabic": [
+      [
+        1,
+        "تَبَّتْ يَدَآ أَبِى لَهَبٍ وَتَبَّ"
+      ],
+      [
+        2,
+        "مَآ أَغْنَىٰ عَنْهُ مَالُهُۥ وَمَا كَسَبَ"
+      ],
+      [
+        3,
+        "سَيَصْلَىٰ نَارًا ذَاتَ لَهَبٍ"
+      ],
+      [
+        4,
+        "وَٱمْرَأَتُهُۥ حَمَّالَةَ ٱلْحَطَبِ"
+      ],
+      [
+        5,
+        "فِى جِيدِهَا حَبْلٌ مِّن مَّسَدٍۭ"
+      ]
+    ],
+    "tr": "Binasalah kedua tangan Abu Lahab dan benar-benar binasa dia! Tidaklah berguna baginya hartanya dan apa yang dia usahakan. Kelak dia akan masuk ke dalam api yang bergejolak, dan (begitu pula) istrinya, pembawa kayu bakar (penyebar fitnah). Di lehernya ada tali dari sabut yang dipintal.",
+    "topo": "Punggung bukit batu rendah di kaki Jabal Abū Qubais, ±130 m dari Ka'bah. Ketinggiannya cukup untuk berseru ke arah lembah dan pemukiman klan-klan Quraisy di sekitarnya — fungsi alami sebagai mimbar publik.",
+    "routes": [],
+    "micro": {
+      "narrative": "<p>Riwayat Ibn ʿAbbās: setelah turun <i>wa andzir ʿasyīrataka al-aqrabīn</i> (QS 26:214), Nabi naik ke Shafa dan berseru <i>\"Yā ṣabāḥāh!\"</i> — seruan tanda bahaya serangan pagi. Klan-klan Quraisy berkumpul. Nabi bertanya: \"Bila aku kabarkan ada pasukan berkuda di balik lembah ini hendak menyerang, apakah kalian percaya?\" Mereka menjawab: \"Kami tidak pernah mendapatimu berdusta.\" Beliau bersabda: \"Aku pemberi peringatan bagi kalian di hadapan azab yang pedih.\"</p><p>Abū Lahab menjawab: <i>\"Tabban laka! A-li-hādzā jamaʿtanā?\"</i> (Celaka engkau! Untuk inikah engkau mengumpulkan kami?). Maka turunlah surah ini.</p>",
+      "actors": [
+        "Nabi Muhammad ﷺ",
+        "Abū Lahab (ʿAbd al-ʿUzzā ibn ʿAbd al-Muṭṭalib)",
+        "Ummu Jamīl (Arwā binti Ḥarb)",
+        "Klan-klan Quraisy"
+      ],
+      "sources": [
+        [
+          "bukhari",
+          "Kitāb al-Tafsīr, no. 4770, 4971"
+        ],
+        [
+          "muslim",
+          "Kitāb al-Īmān, no. 208"
+        ],
+        [
+          "wahidi",
+          "s.v. Sūrat Tabbat"
+        ],
+        [
+          "lubab",
+          "s.v. Sūrat al-Masad"
+        ]
+      ],
+      "status": "Sahih",
+      "statusNote": "Muttafaq ʿalaih dari Ibn ʿAbbās."
+    },
+    "macro": "<p><strong>Shafa sebagai forum publik.</strong> Seruan <i>yā ṣabāḥāh</i> adalah konvensi alarm kabilah; menggunakannya berarti memakai protokol keamanan kolektif untuk menyampaikan pesan teologis.</p><p><strong>Krisis ʿaṣabiyyah.</strong> Abū Lahab adalah paman Nabi dan tokoh Bani Hāsyim. Penolakannya secara terbuka adalah pelanggaran norma perlindungan kerabat. Setelah wafatnya Abū Ṭālib, Abū Lahab memimpin Bani Hāsyim dan mencabut perlindungan (<span class=\"term\">jiwār</span>) bagi Nabi — salah satu pemicu perjalanan ke Ta'if.</p><p><strong>Aliansi politik.</strong> Ummu Jamīl adalah saudari Abū Sufyān (Bani Umayyah). Pernikahan ini mengikat Hāsyim dan ʿAbd Syams; ayat 4–5 mengkritik aristokrasi yang memakai prestise dan harta (<i>mā aghnā ʿanhu māluhu</i>) sebagai benteng sosial.</p>",
+    "muna": {
+      "before": "<b>QS al-Naṣr [110]</b> berbicara tentang kemenangan dan masuknya manusia ke dalam agama Allah; al-Masad menampilkan nasib penentangnya — kontras <i>naṣr</i> dan <i>tabāb</i> yang dicatat dalam kajian <span class=\"term\">tanāsub al-suwar</span>.",
+      "after": "<b>QS al-Ikhlāṣ [112]</b> menegaskan tauhid murni (<i>lam yalid wa lam yūlad</i>): paradigma nasab dan kekerabatan yang dibanggakan Abū Lahab digantikan oleh relasi tauhid.",
+      "cross": "QS al-Syuʿarāʾ [26]: 214 (pemicu dakwah kerabat); QS al-Humazah [104] dan QS al-Qalam [68]: 10–16 tentang kritik terhadap elite yang bersandar pada harta."
+    }
+  },
+  {
+    "id": "rum",
+    "surah": 30,
+    "surahName": "Ar-Rūm",
+    "surahAr": "الروم",
+    "ayat": "1–5",
+    "a1": 1,
+    "title": "Kekalahan Romawi & Nubuat Kemenangannya",
+    "place": "Makkah (nuzul) — medan peristiwa: Adnā al-Arḍ, Syam",
+    "classic": "Makkah; Adnā al-Arḍ (Adzriʿāt–Buṣrā / lembah Laut Mati)",
+    "modern": "Makkah; Daraa (Suriah) & lembah Yordan",
+    "ll": [
+      21.4225,
+      39.8262
+    ],
+    "zoom": 5,
+    "phase": "makkiyah-pertengahan",
+    "status": "Makkiyah",
+    "nuzulOrder": 84,
+    "year": "± 7 SH / 614–615 M",
+    "t": 614.8,
+    "nuzulType": "Sababī (respons atas kabar geopolitik & reaksi Quraisy)",
+    "themes": [
+      "romawi",
+      "persia",
+      "geopolitik",
+      "nubuat",
+      "abu bakar",
+      "bizantium",
+      "sasaniyah"
+    ],
+    "arabic": [
+      [
+        1,
+        "الٓمٓ"
+      ],
+      [
+        2,
+        "غُلِبَتِ ٱلرُّومُ"
+      ],
+      [
+        3,
+        "فِىٓ أَدْنَى ٱلْأَرْضِ وَهُم مِّنۢ بَعْدِ غَلَبِهِمْ سَيَغْلِبُونَ"
+      ],
+      [
+        4,
+        "فِى بِضْعِ سِنِينَ لِلَّهِ ٱلْأَمْرُ مِن قَبْلُ وَمِنۢ بَعْدُ وَيَوْمَئِذٍ يَفْرَحُ ٱلْمُؤْمِنُونَ"
+      ],
+      [
+        5,
+        "بِنَصْرِ ٱللَّهِ يَنصُرُ مَن يَشَآءُ وَهُوَ ٱلْعَزِيزُ ٱلرَّحِيمُ"
+      ]
+    ],
+    "tr": "Alif Lām Mīm. Bangsa Romawi telah dikalahkan, di negeri yang terdekat; dan mereka setelah kekalahannya itu akan menang, dalam beberapa tahun (lagi). Milik Allah-lah urusan sebelum dan setelah (mereka menang). Pada hari itu bergembiralah orang-orang yang beriman, karena pertolongan Allah. Dia menolong siapa yang Dia kehendaki. Dia Mahaperkasa, Maha Penyayang.",
+    "topo": "Nuzul di lembah Makkah. Medan peristiwa (<i>adnā al-arḍ</i>) ditafsirkan sebagai wilayah Adzriʿāt–Buṣrā (Ḥaurān) — \"terdekat\" ke Hijaz. Sebagian pembaca modern mengaitkannya juga dengan lembah Laut Mati, daratan terendah di bumi (±430 m di bawah permukaan laut); ini pembacaan tambahan, bukan tafsir klasik.",
+    "routes": [
+      {
+        "pts": [
+          [
+            21.4225,
+            39.8262
+          ],
+          [
+            22.6,
+            39.2
+          ],
+          [
+            23.7792,
+            38.7906
+          ],
+          [
+            24.6,
+            38.6
+          ],
+          [
+            26.6085,
+            37.9232
+          ],
+          [
+            28.3838,
+            36.5662
+          ],
+          [
+            30.1962,
+            35.7341
+          ],
+          [
+            32.6189,
+            36.1021
+          ]
+        ],
+        "color": "#B8893A",
+        "dash": "7 7",
+        "label": "Jalur kabar dari Syam (rute kafilah)"
+      }
+    ],
+    "points": [
+      {
+        "ll": [
+          32.6189,
+          36.1021
+        ],
+        "label": "Adnā al-Arḍ (Adzriʿāt)"
+      },
+      {
+        "ll": [
+          31.7761,
+          35.2358
+        ],
+        "label": "Iliyāʾ (Yerusalem) — jatuh ke Persia 614 M"
+      }
+    ],
+    "micro": {
+      "narrative": "<p>Riwayat Ibn ʿAbbās (Sunan al-Tirmidzī): kaum musyrik Makkah senang bila Persia mengalahkan Romawi karena sama-sama bukan Ahli Kitab; kaum Muslim senang bila Romawi menang karena mereka Ahli Kitab. Ketika kabar kekalahan Romawi sampai, turun ayat 1–5.</p><p>Abū Bakar memasang taruhan (<i>rihān</i>) dengan tokoh Quraisy — riwayat lain menyebut Ubay ibn Khalaf — atas kebenaran nubuat itu dalam tenggat <i>biḍʿ sinīn</i> (3–9 tahun). Peristiwa ini terjadi sebelum pengharaman judi. Nubuat terbukti melalui kemenangan Heraklius (kampanye 622–628 M). Sebagian riwayat menyebut kabar kemenangan itu tiba bertepatan dengan Badar.</p><p><b>Catatan kronologi:</b> daftar <span class=\"term\">tartīb al-nuzūl</span> versi Mushaf Mesir menempatkan al-Rūm pada urutan 84 (Makkiyah akhir), sedangkan kronologi peristiwa (jatuhnya Yerusalem 614 M) menunjuk pertengahan periode Makkah.</p>",
+      "actors": [
+        "Abū Bakar al-Ṣiddīq",
+        "Ubay ibn Khalaf (dalam sebagian riwayat)",
+        "Kaum musyrik Quraisy",
+        "Heraklius (Bizantium)",
+        "Khusrau II (Sasaniyah)"
+      ],
+      "sources": [
+        [
+          "tirmidzi",
+          "Abwāb Tafsīr al-Qurʾān, no. 3193–3194 (ḥasan ṣaḥīḥ gharīb)"
+        ],
+        [
+          "wahidi",
+          "s.v. Sūrat al-Rūm"
+        ],
+        [
+          "lubab",
+          "s.v. Sūrat al-Rūm"
+        ],
+        [
+          "thabari",
+          "tafsir QS 30:1–5"
+        ]
+      ],
+      "status": "Hasan",
+      "statusNote": "Dinilai ḥasan ṣaḥīḥ gharīb oleh al-Tirmidzī."
+    },
+    "macro": "<p><strong>Hijaz di antara dua adidaya.</strong> Perang Bizantium–Sasaniyah (602–628 M) membentuk lingkungan geopolitik Arabia. Persia menguasai Yaman sejak dekade 570-an dan merebut Damaskus (613) serta Yerusalem (614). Bizantium berpengaruh di utara melalui sekutu Ghassān. Kedua pengaruh ini ditampilkan dalam Layer 2.</p><p><strong>Ketergantungan dagang Quraisy.</strong> Perjalanan musim panas (<span class=\"term\">riḥlat al-ṣaif</span>) ke Syam bergantung pada stabilitas wilayah Bizantium. Karena itu kabar perang di Ḥaurān berdampak langsung pada pasar Makkah.</p><p><strong>Politik identitas teologis.</strong> Pembelahan simpati — musyrik dengan Persia, Muslim dengan Romawi — memperlihatkan bahwa komunitas Muslim awal memosisikan diri dalam peta agama monoteis global, bukan sekadar konflik lokal.</p>",
+    "muna": {
+      "before": "<b>QS al-ʿAnkabūt [29]</b> ditutup dengan <i>wa alladzīna jāhadū fīnā la-nahdiyannahum subulanā</i>: setelah rangkaian ujian, al-Rūm dibuka dengan janji kemenangan.",
+      "after": "Ayat 6 (<i>waʿda Allāh, lā yukhlifu Allāhu waʿdah</i>) mengunci nubuat sebagai janji Ilahi, lalu ayat 7 mengkritik pengetahuan yang hanya menyentuh lahiriah dunia (<i>ẓāhiran min al-ḥayāt al-dunyā</i>).",
+      "cross": "<i>Yauma-idzin yafraḥu al-muʾminūn</i> dikaitkan dengan kemenangan Badar (riwayat Abū Saʿīd al-Khudrī dalam al-Tirmidzī); bandingkan QS al-Anfāl [8] dan QS Quraisy [106] (<i>riḥlat al-syitāʾ wa al-ṣaif</i>)."
+    }
+  },
+  {
+    "id": "jin",
+    "surah": 72,
+    "surahName": "Al-Jinn",
+    "surahAr": "الجن",
+    "ayat": "1–2",
+    "a1": 1,
+    "title": "Jin Menyimak Al-Qur'an di Lembah Nakhlah",
+    "place": "Lembah Nakhlah, antara Makkah dan Ta'if",
+    "classic": "Baṭn Nakhlah",
+    "modern": "Wādī Nakhlah (al-Yamāniyah), timur Makkah",
+    "ll": [
+      21.43,
+      40.1
+    ],
+    "zoom": 10,
+    "phase": "makkiyah-akhir",
+    "status": "Makkiyah",
+    "nuzulOrder": 40,
+    "year": "3 SH / 619–620 M",
+    "t": 619.8,
+    "nuzulType": "Sababī (pemberitahuan atas peristiwa gaib)",
+    "themes": [
+      "jin",
+      "taif",
+      "am al-huzn",
+      "nakhlah",
+      "ukazh",
+      "tsaqif",
+      "kahin"
+    ],
+    "arabic": [
+      [
+        1,
+        "قُلْ أُوحِىَ إِلَىَّ أَنَّهُ ٱسْتَمَعَ نَفَرٌ مِّنَ ٱلْجِنِّ فَقَالُوٓا۟ إِنَّا سَمِعْنَا قُرْءَانًا عَجَبًا"
+      ],
+      [
+        2,
+        "يَهْدِىٓ إِلَى ٱلرُّشْدِ فَـَٔامَنَّا بِهِۦ وَلَن نُّشْرِكَ بِرَبِّنَآ أَحَدًا"
+      ]
+    ],
+    "tr": "Katakanlah (Muhammad), \"Telah diwahyukan kepadaku bahwa sekumpulan jin telah mendengarkan (bacaan),\" lalu mereka berkata, \"Kami telah mendengarkan bacaan yang menakjubkan (Al-Qur'an), yang memberi petunjuk ke jalan yang benar, lalu kami beriman kepadanya. Kami sekali-kali tidak akan mempersekutukan sesuatu pun dengan Tuhan kami.\"",
+    "topo": "Wadi panjang berpasir-kerikil yang membelah perbukitan granit Sarawāt antara Makkah dan Ta'if, dengan kebun kurma (<i>nakhl</i>) di titik-titik air tanah. Jalur ini naik dari dataran Tihāmah ke plato Ta'if (±1.700 mdpl) yang lebih sejuk.",
+    "routes": [
+      {
+        "pts": [
+          [
+            21.4225,
+            39.8262
+          ],
+          [
+            21.43,
+            39.98
+          ],
+          [
+            21.43,
+            40.1
+          ],
+          [
+            21.33,
+            40.29
+          ],
+          [
+            21.2703,
+            40.4158
+          ]
+        ],
+        "color": "#5E4C33",
+        "dash": "6 6",
+        "label": "Makkah → Ta'if (berangkat)"
+      },
+      {
+        "pts": [
+          [
+            21.2703,
+            40.4158
+          ],
+          [
+            21.36,
+            40.24
+          ],
+          [
+            21.43,
+            40.1
+          ],
+          [
+            21.42,
+            39.95
+          ],
+          [
+            21.4225,
+            39.8262
+          ]
+        ],
+        "color": "#B5532E",
+        "label": "Ta'if → Nakhlah → Makkah (pulang, riwayat sirah)"
+      }
+    ],
+    "points": [
+      {
+        "ll": [
+          21.2703,
+          40.4158
+        ],
+        "label": "Ta'if (Tsaqīf)"
+      }
+    ],
+    "micro": {
+      "narrative": "<p><b>Riwayat Ibn ʿAbbās (al-Bukhārī & Muslim):</b> Nabi bersama sekelompok sahabat berangkat ke Pasar ʿUkāẓ. Para setan terhalang dari berita langit dan dilempari <i>syuhub</i>. Mereka menelusuri penyebabnya hingga ke Tihāmah dan mendapati Nabi sedang salat Subuh di Nakhlah. Mereka menyimak Al-Qur'an, lalu kembali kepada kaumnya. Allah menurunkan <i>qul ūḥiya ilayya</i>. Ibn ʿAbbās menegaskan Nabi tidak melihat mereka.</p><p><b>Riwayat sirah (Ibn Isḥāq/Ibn Hisyām):</b> jin menyimak bacaan Nabi ketika beliau singgah di Nakhlah sepulang dari Ta'if pada malam hari. Riwayat ini sering dikaitkan dengan QS al-Aḥqāf [46]: 29–31.</p><p><b>Analisis:</b> sebagian ulama memandang ada lebih dari satu peristiwa (<span class=\"term\">taʿaddud al-wāqiʿah</span>). Lokasi Nakhlah konsisten dalam kedua jalur riwayat.</p>",
+      "actors": [
+        "Nabi Muhammad ﷺ",
+        "Sekelompok jin (nafar)",
+        "Zaid ibn Ḥāritsah (pendamping ke Ta'if)",
+        "Tokoh Tsaqīf: ʿAbd Yālīl, Masʿūd, Ḥabīb",
+        "al-Muṭʿim ibn ʿAdī (pemberi jiwār)"
+      ],
+      "sources": [
+        [
+          "bukhari",
+          "Kitāb al-Adzān, no. 773; Kitāb al-Tafsīr, no. 4921"
+        ],
+        [
+          "muslim",
+          "Kitāb al-Ṣalāh, no. 449"
+        ],
+        [
+          "ibnhisyam",
+          "bab perjalanan ke al-Ṭāʾif"
+        ],
+        [
+          "wahidi",
+          "s.v. Sūrat al-Jinn"
+        ]
+      ],
+      "status": "Sahih",
+      "statusNote": "Riwayat Ibn ʿAbbās muttafaq ʿalaih; pengaitan dengan Ta'if bersumber dari riwayat sirah (mursal)."
+    },
+    "macro": "<p><strong>ʿĀm al-Ḥuzn.</strong> Wafatnya Khadījah dan Abū Ṭālib (±619 M) meruntuhkan dua pilar dukungan: dukungan ekonomi-emosional dan perlindungan klan. Di bawah Abū Lahab, Bani Hāsyim tidak lagi efektif melindungi Nabi.</p><p><strong>Diplomasi ke Tsaqīf.</strong> Ta'if, kota oasis berbenteng dan pusat kultus al-Lāt, adalah rival sekaligus mitra dagang Quraisy (kebun anggur, kulit, lahan peristirahatan elite Makkah). Upaya mencari basis baru ditolak; Nabi dilempari batu dan harus masuk kembali ke Makkah di bawah <span class=\"term\">jiwār</span> al-Muṭʿim ibn ʿAdī, sebuah mekanisme hukum adat.</p><p><strong>Kosmologi jin pra-Islam.</strong> Masyarakat Arab meyakini jin sebagai sumber ilham penyair dan <span class=\"term\">kāhin</span>. Surah ini (ayat 8–9) mengoreksi epistemologi tersebut: langit kini dijaga, jalur \"kebocoran\" berita gaib ditutup, dan jin sendiri tunduk kepada wahyu.</p>",
+    "muna": {
+      "before": "<b>QS Nūḥ [71]</b> mengisahkan dakwah Nuh selama 950 tahun yang ditolak manusia; al-Jinn menampilkan makhluk non-manusia yang langsung beriman setelah sekali mendengar. Ini ironi tematik yang bersifat <span class=\"term\">tasliyah</span> (penghiburan) bagi Nabi pasca-Ta'if.",
+      "after": "Ayat 3–7 berisi pengakuan jin atas kekeliruan akidah mereka; ayat 8–10 menjelaskan langit yang dijaga ketat.",
+      "cross": "QS al-Aḥqāf [46]: 29–32 (jin menyimak dan menjadi <i>mundzir</i>); QS al-Raḥmān [55] (seruan kepada <i>al-tsaqalān</i>); QS al-Dzāriyāt [51]: 56."
+    }
+  },
+  {
+    "id": "isra",
+    "surah": 17,
+    "surahName": "Al-Isrāʾ",
+    "surahAr": "الإسراء",
+    "ayat": "1",
+    "a1": 1,
+    "title": "Isra' dari Masjidil Haram ke Masjidil Aqsa",
+    "place": "Masjidil Haram (Makkah) → Baitul Maqdis (Iliyā')",
+    "classic": "al-Masjid al-Ḥarām → al-Masjid al-Aqṣā, Īliyāʾ",
+    "modern": "Makkah → Kompleks al-Aqsa, Yerusalem",
+    "ll": [
+      21.4225,
+      39.8262
+    ],
+    "zoom": 5,
+    "phase": "makkiyah-akhir",
+    "status": "Makkiyah",
+    "nuzulOrder": 50,
+    "year": "± 1 SH / 621 M (diperselisihkan)",
+    "t": 621.3,
+    "nuzulType": "Ibtidāʾī–ikhbārī (merekam peristiwa, bukan menjawab kasus)",
+    "themes": [
+      "isra mi'raj",
+      "masjidil aqsa",
+      "baitul maqdis",
+      "yerusalem",
+      "buraq",
+      "tasliyah"
+    ],
+    "arabic": [
+      [
+        1,
+        "سُبْحَٰنَ ٱلَّذِىٓ أَسْرَىٰ بِعَبْدِهِۦ لَيْلًا مِّنَ ٱلْمَسْجِدِ ٱلْحَرَامِ إِلَى ٱلْمَسْجِدِ ٱلْأَقْصَا ٱلَّذِى بَٰرَكْنَا حَوْلَهُۥ لِنُرِيَهُۥ مِنْ ءَايَٰتِنَآ إِنَّهُۥ هُوَ ٱلسَّمِيعُ ٱلْبَصِيرُ"
+      ]
+    ],
+    "tr": "Mahasuci (Allah) yang telah memperjalankan hamba-Nya (Muhammad) pada malam hari dari Masjidil Haram ke Masjidil Aqsa yang telah Kami berkahi sekelilingnya agar Kami perlihatkan kepadanya sebagian tanda-tanda (kebesaran) Kami. Sesungguhnya Dia Maha Mendengar, Maha Melihat.",
+    "topo": "Titik berangkat: dasar lembah Makkah (±277 mdpl). Titik tujuan: Bukit Moriah/Ḥaram al-Syarīf di pegunungan Yudea (±740 mdpl). Jarak udara ±1.230 km melintasi gurun Ḥismā dan plato Transyordania — bagi kafilah, sekitar satu bulan perjalanan sekali jalan.",
+    "routes": [
+      {
+        "pts": [
+          [
+            21.4225,
+            39.8262
+          ],
+          [
+            31.7761,
+            35.2358
+          ]
+        ],
+        "color": "#B8893A",
+        "weight": 3,
+        "dash": "2 8",
+        "geodesic": true,
+        "label": "Isrāʾ: Makkah → Baitul Maqdis (garis simbolik)"
+      },
+      {
+        "pts": [
+          [
+            21.4225,
+            39.8262
+          ],
+          [
+            23.7792,
+            38.7906
+          ],
+          [
+            26.6085,
+            37.9232
+          ],
+          [
+            28.3838,
+            36.5662
+          ],
+          [
+            30.1962,
+            35.7341
+          ],
+          [
+            31.7761,
+            35.2358
+          ]
+        ],
+        "color": "#5E4C33",
+        "dash": "5 7",
+        "label": "Jalur kafilah darat pembanding (±1 bulan)"
+      }
+    ],
+    "points": [
+      {
+        "ll": [
+          31.7761,
+          35.2358
+        ],
+        "label": "al-Masjid al-Aqṣā (Īliyāʾ)"
+      }
+    ],
+    "micro": {
+      "narrative": "<p>Peristiwa Isra' Mi'raj diriwayatkan secara luas (<span class=\"term\">mutawātir maʿnawī</span>): hadis Anas dari Mālik ibn Ṣaʿṣaʿah (Buraq, perjalanan ke langit, kewajiban salat), hadis Anas melalui Tsābit al-Bunānī dalam Ṣaḥīḥ Muslim, dan hadis Jābir: ketika Quraisy mendustakan, Allah menampakkan Baitul Maqdis kepada Nabi sehingga beliau dapat menjelaskan ciri-cirinya.</p><p><b>Status sabab:</b> tidak ada riwayat yang menyebut ayat ini turun sebagai jawaban atas kasus atau pertanyaan tertentu. Ayat ini <em>merekam</em> peristiwa itu sendiri, maka dikategorikan <span class=\"term\">No-Riwayat Spesifik</span> untuk <i>sabab al-nuzūl</i> dalam arti teknis.</p><p><b>Waktu:</b> diperselisihkan, antara 5 tahun hingga ±1 tahun sebelum Hijrah. Penetapan 27 Rajab populer tetapi tidak didukung riwayat yang kuat.</p>",
+      "actors": [
+        "Nabi Muhammad ﷺ",
+        "Jibrīl a.s.",
+        "Abū Bakar (pembenar — gelar al-Ṣiddīq)",
+        "Ummu Hāniʾ binti Abī Ṭālib (riwayat sirah)",
+        "Quraisy penguji"
+      ],
+      "sources": [
+        [
+          "bukhari",
+          "Kitāb Badʾ al-Khalq, no. 3207; Kitāb Manāqib al-Anṣār, no. 3886–3887"
+        ],
+        [
+          "muslim",
+          "Kitāb al-Īmān, no. 162"
+        ],
+        [
+          "ibnkatsir",
+          "tafsir QS 17:1 (kompilasi riwayat Isrāʾ)"
+        ],
+        [
+          "ibnhisyam",
+          "bab al-Isrāʾ wa al-Miʿrāj"
+        ]
+      ],
+      "status": "No-Riwayat Spesifik",
+      "statusNote": "Peristiwanya sahih; tidak ada riwayat sabab khusus bagi ayat."
+    },
+    "macro": "<p><strong>Tasliyah pasca-krisis.</strong> Isra' terjadi setelah ʿĀm al-Ḥuzn dan penolakan Ta'if, sehingga berfungsi sebagai peneguhan dan legitimasi kenabian ketika basis sosial di Makkah menyempit.</p><p><strong>Geopolitik Īliyāʾ.</strong> Sekitar 614–629 M, Yerusalem berada di bawah pendudukan Sasaniyah. Ayat yang menautkan Makkah dengan pusat tradisi kenabian Bani Israil, justru ketika kota itu di tangan Persia, menegaskan klaim kesinambungan risalah Ibrahimiyah melampaui realitas politik.</p><p><strong>Uji empiris Quraisy.</strong> Para pedagang Quraisy mengenal jalur Syam. Karena itu mereka menguji Nabi dengan pertanyaan tentang ciri Baitul Maqdis dan kafilah yang sedang dalam perjalanan. Klaim perjalanan semalam bertabrakan dengan pengalaman empiris \"sebulan pergi, sebulan pulang\".</p>",
+    "muna": {
+      "before": "<b>QS al-Naḥl [16]</b> ditutup dengan perintah sabar dan <i>inna Allāha maʿa alladzīna ittaqau</i> (16:127–128). Al-Isrāʾ dibuka dengan <i>tasbīḥ</i> atas perjalanan yang meneguhkan kesabaran itu.",
+      "after": "Ayat 2–8 langsung beralih kepada Musa, Taurat, dan dua kali kerusakan Bani Israil di bumi — isyarat peralihan kepemimpinan spiritual (<span class=\"term\">intiqāl al-qiyādah</span>) yang dikaitkan dengan Masjidil Aqsa.",
+      "cross": "QS al-Najm [53]: 13–18 (Sidrat al-Muntahā); QS al-Baqarah [2]: 142–144 (dua masjid ini kembali dipertautkan dalam isu kiblat); QS Āli ʿImrān [3]: 96."
+    }
+  },
+  {
+    "id": "tsur",
+    "surah": 9,
+    "surahName": "At-Taubah",
+    "surahAr": "التوبة",
+    "ayat": "40",
+    "a1": 40,
+    "title": "Tsāniya Itsnain: Persembunyian di Gua Tsur",
+    "place": "Gua Tsur, Jabal Tsur, selatan Makkah",
+    "classic": "Ghār Tsaur",
+    "modern": "Jabal Tsaur, distrik al-ʿAzīziyyah, Makkah",
+    "ll": [
+      21.3772,
+      39.8497
+    ],
+    "zoom": 13,
+    "phase": "madaniyah",
+    "status": "Madaniyah",
+    "nuzulOrder": 113,
+    "year": "1 H / 622 M (peristiwa) · ayat turun ± 9 H",
+    "t": 622.7,
+    "nuzulType": "Tadzkīr (ayat Madaniyah yang mengenang peristiwa periode Makkah)",
+    "themes": [
+      "hijrah",
+      "gua tsur",
+      "abu bakar",
+      "sakinah",
+      "tabuk",
+      "junud lam tarawha"
+    ],
+    "arabic": [
+      [
+        40,
+        "إِلَّا تَنصُرُوهُ فَقَدْ نَصَرَهُ ٱللَّهُ إِذْ أَخْرَجَهُ ٱلَّذِينَ كَفَرُوا۟ ثَانِىَ ٱثْنَيْنِ إِذْ هُمَا فِى ٱلْغَارِ إِذْ يَقُولُ لِصَٰحِبِهِۦ لَا تَحْزَنْ إِنَّ ٱللَّهَ مَعَنَا فَأَنزَلَ ٱللَّهُ سَكِينَتَهُۥ عَلَيْهِ وَأَيَّدَهُۥ بِجُنُودٍ لَّمْ تَرَوْهَا وَجَعَلَ كَلِمَةَ ٱلَّذِينَ كَفَرُوا۟ ٱلسُّفْلَىٰ وَكَلِمَةُ ٱللَّهِ هِىَ ٱلْعُلْيَا وَٱللَّهُ عَزِيزٌ حَكِيمٌ"
+      ]
+    ],
+    "tr": "Jika kamu tidak menolongnya (Muhammad), sesungguhnya Allah telah menolongnya, (yaitu) ketika orang-orang kafir mengusirnya (dari Makkah), sedangkan dia salah satu dari dua orang, ketika keduanya berada dalam gua, ketika dia berkata kepada sahabatnya, \"Janganlah engkau bersedih, sesungguhnya Allah bersama kita.\" Maka Allah menurunkan ketenangan kepadanya dan membantunya dengan bala tentara yang tidak terlihat olehmu, dan Dia menjadikan seruan orang-orang kafir itu rendah. Firman Allah itulah yang tinggi. Allah Mahaperkasa, Mahabijaksana.",
+    "topo": "Jabal Tsaur (±760 mdpl): gunung granit terjal ±7 km selatan Masjidil Haram, berlawanan arah dengan Yatsrib di utara. Gua berupa celah batu sempit; pendakian ±1,5–2 jam. Medan berbatu tidak menyimpan jejak kaki, apalagi setelah jejak dihapus kawanan kambing ʿĀmir ibn Fuhairah.",
+    "routes": "HIJRAH",
+    "micro": {
+      "narrative": "<p>Riwayat Abū Bakar: \"Aku bersama Nabi di dalam gua. Aku melihat kaki-kaki kaum musyrik di atas kami, lalu aku berkata, 'Wahai Rasulullah, seandainya salah seorang dari mereka melihat ke bawah kakinya, niscaya ia melihat kita.' Beliau bersabda: <i>'Mā ẓannuka bi-itsnaini Allāhu tsālitsuhumā?'</i>\"</p><p><b>Konteks nuzul ayat:</b> ayat ini turun sekitar 9 H dalam rangkaian teguran kepada mereka yang enggan berangkat ke Tabuk (9:38–39). Peristiwa Hijrah dihadirkan sebagai argumen historis bahwa pertolongan Allah tidak bergantung pada jumlah pendukung.</p>",
+      "actors": [
+        "Nabi Muhammad ﷺ",
+        "Abū Bakar al-Ṣiddīq (ṣāḥibuhu)",
+        "ʿAbdullāh ibn Abī Bakr (pembawa kabar)",
+        "Asmāʾ binti Abī Bakr (Dzāt al-Niṭāqain)",
+        "ʿĀmir ibn Fuhairah (penghapus jejak)",
+        "ʿAbdullāh ibn Uraiqiṭ (penunjuk jalan)",
+        "Surāqah ibn Mālik (pengejar)"
+      ],
+      "sources": [
+        [
+          "bukhari",
+          "Kitāb Faḍāʾil al-Ṣaḥābah, no. 3653; Kitāb al-Tafsīr, no. 4663"
+        ],
+        [
+          "muslim",
+          "Kitāb Faḍāʾil al-Ṣaḥābah, no. 2381"
+        ],
+        [
+          "ibnhisyam",
+          "bab Hijrat al-Rasūl"
+        ],
+        [
+          "ibnkatsir",
+          "tafsir QS 9:40"
+        ]
+      ],
+      "status": "Sahih",
+      "statusNote": "Muttafaq ʿalaih (peristiwa di gua)."
+    },
+    "macro": "<p><strong>Dār al-Nadwah dan logika ṯaʾr.</strong> Para pemuka Quraisy bermufakat agar setiap klan menyumbang satu pemuda untuk membunuh Nabi sekaligus. Dengan begitu, darahnya tersebar ke seluruh kabilah dan Bani Hāsyim tidak mampu menuntut balas (<span class=\"term\">ṯaʾr</span>), hanya diyat. Ini rekayasa hukum adat untuk menetralkan sistem perlindungan klan (QS 8:30).</p><p><strong>Strategi kontra-intuitif.</strong> Bergerak ke selatan (Tsur) saat Yatsrib berada di utara, bersembunyi tiga malam, lalu menempuh jalur pesisir yang tidak lazim bersama penunjuk jalan profesional (<span class=\"term\">khirrīt</span>) yang masih musyrik. Ini menunjukkan perpaduan tawakal dan perencanaan rasional.</p><p><strong>Basis Yatsrib.</strong> Baiat ʿAqabah I–II dengan Aus dan Khazraj menyediakan basis politik yang tidak dimiliki Makkah. Sayembara 100 unta dari Quraisy menunjukkan nilai politik target ini.</p>",
+    "muna": {
+      "before": "Ayat 38–39 menegur: <i>mā lakum idzā qīla lakum infirū … itstsāqaltum ilā al-arḍ</i>. Ayat 40 menjawab dengan argumen sejarah bahwa Allah tidak membutuhkan mereka untuk menolong Rasul-Nya.",
+      "after": "Ayat 41: <i>infirū khifāfan wa tsiqālan</i> — perintah umum berangkat setelah argumen historis ditegakkan.",
+      "cross": "Frasa <i>junūd lam tarauhā</i> dan kata <i>sakīnah</i> berulang dalam QS 9:26 (Hunain), 33:9 (Ahzab), dan 48:4, 18, 26 (Hudaibiyah) — <span class=\"term\">munāsabah lafẓiyyah</span> yang menghubungkan krisis-krisis besar. Bandingkan <i>innā maʿanā</i> dengan ucapan Musa <i>inna maʿiya rabbī</i> (26:62)."
+    }
+  },
+  {
+    "id": "quba",
+    "surah": 9,
+    "surahName": "At-Taubah",
+    "surahAr": "التوبة",
+    "ayat": "108",
+    "a1": 108,
+    "title": "Masjid yang Didirikan atas Takwa",
+    "place": "Masjid Quba, pinggiran selatan Madinah",
+    "classic": "Qubāʾ, ʿĀliyat al-Madīnah (permukiman Banī ʿAmr ibn ʿAuf)",
+    "modern": "Masjid Quba, distrik Qubāʾ, Madinah",
+    "ll": [
+      24.4393,
+      39.6174
+    ],
+    "zoom": 14,
+    "phase": "madaniyah",
+    "status": "Madaniyah",
+    "nuzulOrder": 113,
+    "year": "1 H / 622 M (pembangunan) · ayat turun ± 9 H",
+    "t": 622.75,
+    "nuzulType": "Sababī (kasus Masjid Ḍirār)",
+    "themes": [
+      "masjid quba",
+      "taqwa",
+      "masjid dhirar",
+      "munafik",
+      "thaharah",
+      "tabuk",
+      "istinja"
+    ],
+    "arabic": [
+      [
+        108,
+        "لَا تَقُمْ فِيهِ أَبَدًا لَّمَسْجِدٌ أُسِّسَ عَلَى ٱلتَّقْوَىٰ مِنْ أَوَّلِ يَوْمٍ أَحَقُّ أَن تَقُومَ فِيهِ فِيهِ رِجَالٌ يُحِبُّونَ أَن يَتَطَهَّرُوا۟ وَٱللَّهُ يُحِبُّ ٱلْمُطَّهِّرِينَ"
+      ]
+    ],
+    "tr": "Janganlah engkau melaksanakan salat dalam masjid itu selama-lamanya. Sungguh, masjid yang didirikan atas dasar takwa sejak hari pertama lebih pantas engkau salat di dalamnya. Di dalamnya ada orang-orang yang ingin membersihkan diri. Allah menyukai orang-orang yang bersih.",
+    "topo": "Kawasan ʿAwālī (dataran tinggi selatan) Madinah: tanah vulkanik subur di tepi Ḥarrat Wāqim, kebun kurma dan sumur (mis. Biʾr Arīs). Elevasi sedikit lebih tinggi dari pusat kota; dialiri Wādī Ranūnāʾ.",
+    "routes": [
+      {
+        "pts": [
+          [
+            24.4393,
+            39.6174
+          ],
+          [
+            24.452,
+            39.615
+          ],
+          [
+            24.4672,
+            39.6111
+          ]
+        ],
+        "color": "#0F4C3A",
+        "weight": 3,
+        "label": "Quba → pusat Madinah (±3,5 km)"
+      }
+    ],
+    "micro": {
+      "narrative": "<p><b>Kasus Masjid Ḍirār:</b> sekelompok munafik yang terkait Abū ʿĀmir al-Rāhib membangun masjid tandingan di dekat Quba dan meminta Nabi salat di sana sebelum berangkat ke Tabuk. Sepulang dari Tabuk turun QS 9:107–108, lalu masjid itu dirobohkan.</p><p><b>Frasa <i>fīhi rijālun yuḥibbūna an yataṭahharū</i>:</b> Abū Hurairah meriwayatkan bahwa frasa ini turun tentang penduduk Quba yang bersuci (istinjāʾ) dengan air.</p><p><b>Ikhtilaf identitas \"masjid takwa\":</b> hadis Abū Saʿīd al-Khudrī dalam Ṣaḥīḥ Muslim menunjuk Masjid Nabawi; konteks ayat dan mayoritas mufassir menunjuk Quba. Ibn Ḥajar dan Ibn Katsīr mengompromikannya: keduanya didirikan atas takwa.</p>",
+      "actors": [
+        "Banī ʿAmr ibn ʿAuf (Aus) di Quba",
+        "Kultsūm ibn al-Hidm (tuan rumah Nabi)",
+        "Abū ʿĀmir al-Rāhib",
+        "Mālik ibn al-Dukhsyum & Maʿn ibn ʿAdī (perobohan Ḍirār)"
+      ],
+      "sources": [
+        [
+          "abudawud",
+          "Kitāb al-Ṭahārah, no. 44"
+        ],
+        [
+          "tirmidzi",
+          "Abwāb Tafsīr al-Qurʾān, no. 3100"
+        ],
+        [
+          "muslim",
+          "Kitāb al-Ḥajj, no. 1398 (hadis Abū Saʿīd)"
+        ],
+        [
+          "wahidi",
+          "s.v. Sūrat al-Taubah, ayat 107–108"
+        ],
+        [
+          "lubab",
+          "s.v. Sūrat al-Taubah"
+        ]
+      ],
+      "status": "Hasan",
+      "statusNote": "Riwayat Abū Hurairah tentang istinjāʾ: ḥasan (dengan penguat). Hadis Abū Saʿīd: sahih."
+    },
+    "macro": "<p><strong>Madinah polisentris.</strong> Yatsrib bukan kota tunggal, melainkan gugusan permukiman klan dengan benteng-benteng kecil (<span class=\"term\">uṭum/āṭām</span>), kebun, dan sumur. Masjid Quba, institusi publik pertama komunitas Muslim, menjadi titik temu lintas klan yang menandingi fungsi benteng klan.</p><p><strong>Masjid sebagai institusi politik.</strong> Masjid Ḍirār dirancang sebagai pusat oposisi (<i>tafrīqan baina al-muʾminīn wa irṣādan li-man ḥāraba Allāh</i>). Abū ʿĀmir al-Rāhib kemudian pergi ke wilayah Romawi — titik temu antara politik internal Madinah dan ancaman Bizantium yang memuncak dalam ekspedisi Tabuk.</p><p><strong>Budaya kebersihan.</strong> Pujian terhadap praktik bersuci dengan air di tengah kelangkaan air gurun merupakan pengakuan atas etika <span class=\"term\">ṭahārah</span> yang melampaui norma kebiasaan.</p>",
+    "muna": {
+      "before": "Ayat 107 mendefinisikan Masjid Ḍirār melalui empat motif: <i>ḍirāran, kufran, tafrīqan, irṣādan</i>. Ayat 108 menghadirkan antitesisnya: fondasi takwa sejak hari pertama.",
+      "after": "Ayat 109–110 memakai metafora topografis: bangunan di atas <i>syafā jurufin hār</i> — tepi jurang yang tergerus air — yang runtuh bersama penghuninya. Metafora ini dekat dengan pengalaman wadi Madinah.",
+      "cross": "QS al-Baqarah [2]: 222 (<i>yuḥibbu al-tawwābīna wa yuḥibbu al-mutaṭahhirīn</i>); QS al-Muddatstsir [74]: 4; QS al-Jumuʿah [62] tentang fungsi masjid dalam komunitas."
+    }
+  },
+  {
+    "id": "qiblat",
+    "surah": 2,
+    "surahName": "Al-Baqarah",
+    "surahAr": "البقرة",
+    "ayat": "142–144",
+    "a1": 144,
+    "keyNote": "Ayat kunci: 144",
+    "title": "Taḥwīl al-Qiblah: Perubahan Arah Kiblat",
+    "place": "Masjid Qiblatain (Bani Salimah), barat laut Madinah",
+    "classic": "Masjid Banī Salimah",
+    "modern": "Masjid al-Qiblatain, distrik Banī Salimah, Madinah",
+    "ll": [
+      24.4844,
+      39.579
+    ],
+    "zoom": 5,
+    "phase": "madaniyah",
+    "status": "Madaniyah",
+    "nuzulOrder": 87,
+    "year": "2 H / 624 M (Rajab/Syaʿbān)",
+    "t": 624.1,
+    "nuzulType": "Sababī (harapan Nabi & reaksi Ahli Kitab)",
+    "themes": [
+      "kiblat",
+      "qiblatain",
+      "baitul maqdis",
+      "ka'bah",
+      "ummatan wasathan",
+      "yahudi madinah"
+    ],
+    "arabic": [
+      [
+        144,
+        "قَدْ نَرَىٰ تَقَلُّبَ وَجْهِكَ فِى ٱلسَّمَآءِ فَلَنُوَلِّيَنَّكَ قِبْلَةً تَرْضَىٰهَا فَوَلِّ وَجْهَكَ شَطْرَ ٱلْمَسْجِدِ ٱلْحَرَامِ وَحَيْثُ مَا كُنتُمْ فَوَلُّوا۟ وُجُوهَكُمْ شَطْرَهُۥ وَإِنَّ ٱلَّذِينَ أُوتُوا۟ ٱلْكِتَٰبَ لَيَعْلَمُونَ أَنَّهُ ٱلْحَقُّ مِن رَّبِّهِمْ وَمَا ٱللَّهُ بِغَٰفِلٍ عَمَّا يَعْمَلُونَ"
+      ]
+    ],
+    "tr": "Kami melihat wajahmu (Muhammad) sering menengadah ke langit, maka akan Kami palingkan engkau ke kiblat yang engkau sukai. Hadapkanlah wajahmu ke arah Masjidil Haram. Di mana saja kamu berada, hadapkanlah wajahmu ke arah itu. Sesungguhnya orang-orang yang diberi Kitab mengetahui bahwa (pemindahan kiblat) itu adalah kebenaran dari Tuhan mereka. Allah tidak lengah terhadap apa yang mereka kerjakan.",
+    "topo": "Tepi barat laut Madinah dekat Wādī al-ʿAqīq dan batas Ḥarrat al-Wabrah (padang lava basaltik hitam di barat). Masjid berdiri di atas punggung tanah yang sedikit meninggi di permukiman Bani Salimah (Khazraj).",
+    "routes": "QIBLA",
+    "micro": {
+      "narrative": "<p>Riwayat al-Barāʾ ibn ʿĀzib: Nabi salat menghadap Baitul Maqdis selama 16 atau 17 bulan dan berharap kiblatnya diarahkan ke Ka'bah. Lalu turun QS 2:144. Salat pertama ke arah Ka'bah adalah Asar. Seorang sahabat yang ikut salat bersama Nabi melewati jamaah lain yang sedang rukuk, lalu mengabarkan perubahan itu; mereka pun berputar menghadap Ka'bah dalam keadaan salat.</p><p>Ibn ʿUmar: penduduk Quba menerima kabar ketika salat Subuh esok harinya. Tradisi bahwa peralihan itu terjadi di Masjid Bani Salimah — sehingga dinamai Qiblatain — bersumber dari riwayat sirah (Ibn Saʿd).</p><p><b>Struktur nuzul:</b> ayat 142 (<i>sayaqūlu al-sufahāʾ</i>) berbentuk <i>istiqbāl</i>; banyak mufassir memahaminya sebagai pemberitahuan dini atas reaksi yang akan terjadi. Ini contoh <span class=\"term\">taqdīm wa taʾkhīr</span> dalam susunan ayat.</p>",
+      "actors": [
+        "Nabi Muhammad ﷺ",
+        "al-Barāʾ ibn ʿĀzib (perawi)",
+        "Bani Salimah (Khazraj)",
+        "Penduduk Quba",
+        "al-Sufahāʾ: sebagian Yahudi & munafik Madinah"
+      ],
+      "sources": [
+        [
+          "bukhari",
+          "Kitāb al-Īmān, no. 40; Kitāb al-Ṣalāh, no. 399, 403; Kitāb al-Tafsīr, no. 4486"
+        ],
+        [
+          "muslim",
+          "Kitāb al-Masājid, no. 525–526"
+        ],
+        [
+          "wahidi",
+          "s.v. Sūrat al-Baqarah, ayat 142–144"
+        ],
+        [
+          "lubab",
+          "s.v. Sūrat al-Baqarah"
+        ]
+      ],
+      "status": "Sahih",
+      "statusNote": "Muttafaq ʿalaih; penamaan Qiblatain bersumber dari riwayat sirah."
+    },
+    "macro": "<p><strong>Demografi religius Madinah.</strong> Selain Aus dan Khazraj, Madinah dihuni tiga klan Yahudi utama (Qainuqāʿ, Naḍīr, Quraiẓah) yang menguasai sektor penting ekonomi kurma, persenjataan, dan perdagangan logam. Kiblat Baitul Maqdis pada masa awal menyiratkan kedekatan dengan tradisi Ahli Kitab.</p><p><strong>Konstruksi identitas.</strong> Perpindahan ke Ka'bah menandai lahirnya identitas komunal yang mandiri (<i>ummatan wasaṭan</i>, 2:143) dan merebut kembali warisan Ibrahimi-Arab. Ka'bah dibangun Ibrahim dan Ismail (2:127), tetapi sedang dikuasai Quraisy musyrik.</p><p><strong>Implikasi geopolitik.</strong> Kiblat ke Makkah menjadikan Masjidil Haram sebagai sasaran simbolik-politik umat. Sekitar satu bulan kemudian terjadi Badar, dan konfrontasi atas hak penjagaan Ka'bah semakin terbuka.</p>",
+    "muna": {
+      "before": "Ayat 124–141 berisi kisah Ibrahim, pembangunan Ka'bah (2:127), dan doa bagi <i>ummah muslimah</i>. Perubahan kiblat adalah konsekuensi logis dari narasi Ibrahimi itu.",
+      "after": "Ayat 145–150 menegaskan Ahli Kitab tidak akan mengikuti kiblatmu; ayat 150 menutup dengan <i>li-allā yakūna li al-nāsi ʿalaikum ḥujjah</i>.",
+      "cross": "QS Āli ʿImrān [3]: 96–97 (<i>inna awwala baitin wuḍiʿa li al-nās</i>); QS al-Ḥajj [22]: 26; QS al-Isrāʾ [17]: 1 (dua masjid yang dipertautkan)."
+    }
+  },
+  {
+    "id": "badar",
+    "surah": 8,
+    "surahName": "Al-Anfāl",
+    "surahAr": "الأنفال",
+    "ayat": "1 & 9",
+    "a1": 1,
+    "title": "Yaum al-Furqān: Perang Badar Kubra",
+    "place": "Lembah Badar, barat daya Madinah",
+    "classic": "Badr (Māʾ Badr), al-ʿUdwah al-Dunyā & al-Quṣwā",
+    "modern": "Kota Badr, Provinsi Madinah",
+    "ll": [
+      23.7792,
+      38.7906
+    ],
+    "zoom": 8,
+    "phase": "madaniyah",
+    "status": "Madaniyah",
+    "nuzulOrder": 88,
+    "year": "2 H / 624 M (17 Ramadhan)",
+    "t": 624.2,
+    "nuzulType": "Sababī (sengketa ghanimah & doa istighatsah)",
+    "themes": [
+      "badar",
+      "anfal",
+      "ghanimah",
+      "malaikat",
+      "istighatsah",
+      "kafilah abu sufyan",
+      "furqan"
+    ],
+    "arabic": [
+      [
+        1,
+        "يَسْـَٔلُونَكَ عَنِ ٱلْأَنفَالِ قُلِ ٱلْأَنفَالُ لِلَّهِ وَٱلرَّسُولِ فَٱتَّقُوا۟ ٱللَّهَ وَأَصْلِحُوا۟ ذَاتَ بَيْنِكُمْ وَأَطِيعُوا۟ ٱللَّهَ وَرَسُولَهُۥٓ إِن كُنتُم مُّؤْمِنِينَ"
+      ],
+      [
+        9,
+        "إِذْ تَسْتَغِيثُونَ رَبَّكُمْ فَٱسْتَجَابَ لَكُمْ أَنِّى مُمِدُّكُم بِأَلْفٍ مِّنَ ٱلْمَلَٰٓئِكَةِ مُرْدِفِينَ"
+      ]
+    ],
+    "tr": "(1) Mereka menanyakan kepadamu (Muhammad) tentang (pembagian) harta rampasan perang. Katakanlah, \"Harta rampasan perang itu milik Allah dan Rasul. Maka bertakwalah kepada Allah, perbaikilah hubungan di antara sesamamu, dan taatlah kepada Allah dan Rasul-Nya jika kamu orang-orang yang beriman.\" … (9) (Ingatlah) ketika kamu memohon pertolongan kepada Tuhanmu, lalu Dia mengabulkannya bagimu, \"Sungguh, Aku akan mendatangkan bala bantuan kepadamu dengan seribu malaikat yang datang berturut-turut.\"",
+    "topo": "Dataran pasir lunak yang dikelilingi perbukitan: <i>al-ʿUdwah al-Dunyā</i> (sisi dekat Madinah) dan <i>al-ʿUdwah al-Quṣwā</i> (sisi Makkah), sebagaimana istilah QS 8:42. Sumur-sumur (<i>qulub</i>) menjadi kunci logistik. Hujan malam sebelum perang memadatkan pasir di posisi kaum Muslim (8:11). Lokasinya ±30 km dari pantai Laut Merah.",
+    "routes": [
+      {
+        "pts": [
+          [
+            24.4672,
+            39.6111
+          ],
+          [
+            24.25,
+            39.35
+          ],
+          [
+            24,
+            39.05
+          ],
+          [
+            23.7792,
+            38.7906
+          ]
+        ],
+        "color": "#0F4C3A",
+        "weight": 3.5,
+        "label": "Pasukan Muslim (±313) dari Madinah"
+      },
+      {
+        "pts": [
+          [
+            21.4225,
+            39.8262
+          ],
+          [
+            21.919,
+            39.354
+          ],
+          [
+            22.4,
+            39.1
+          ],
+          [
+            23,
+            38.95
+          ],
+          [
+            23.5,
+            38.9
+          ],
+          [
+            23.7792,
+            38.7906
+          ]
+        ],
+        "color": "#B5532E",
+        "weight": 3,
+        "label": "Pasukan Quraisy (±1.000) dari Makkah"
+      },
+      {
+        "pts": [
+          [
+            26.2,
+            36.95
+          ],
+          [
+            25.2,
+            37.4
+          ],
+          [
+            24.4,
+            37.95
+          ],
+          [
+            23.75,
+            38.55
+          ],
+          [
+            23.2,
+            38.75
+          ],
+          [
+            22.4,
+            39
+          ],
+          [
+            21.4225,
+            39.8262
+          ]
+        ],
+        "color": "#B8893A",
+        "dash": "6 6",
+        "label": "Kafilah Abū Sufyān menyisir pesisir (menghindar)"
+      }
+    ],
+    "micro": {
+      "narrative": "<p><b>QS 8:1:</b> Saʿd ibn Abī Waqqāṣ mengambil sebilah pedang rampasan dan memintanya kepada Nabi, lalu turun ayat ini. Dalam riwayat ʿUbādah ibn al-Ṣāmit, sahabat terbagi tiga kelompok setelah perang: pengejar musuh, penjaga Nabi, dan pengumpul rampasan. Masing-masing merasa paling berhak, lalu Allah mencabut urusan itu dari mereka dan menyerahkannya kepada Rasul.</p><p><b>QS 8:9:</b> ʿUmar ibn al-Khaṭṭāb: Nabi melihat ±1.000 musyrik berhadapan dengan 319 sahabat. Beliau menghadap kiblat dan berdoa, <i>\"Allāhumma anjiz lī mā waʿadtanī … in tuhlik hādzihi al-ʿiṣābah lā tuʿbad fī al-arḍ\"</i>, hingga selendangnya terjatuh. Abū Bakar menenangkannya, lalu Allah menurunkan ayat 9.</p>",
+      "actors": [
+        "Saʿd ibn Abī Waqqāṣ",
+        "ʿUbādah ibn al-Ṣāmit",
+        "ʿUmar ibn al-Khaṭṭāb",
+        "Abū Bakar al-Ṣiddīq",
+        "al-Ḥubāb ibn al-Mundzir (strategi sumur)",
+        "Abū Jahl",
+        "Abū Sufyān (pemimpin kafilah)"
+      ],
+      "sources": [
+        [
+          "muslim",
+          "Kitāb al-Jihād, no. 1748 (Saʿd); no. 1763 (ʿUmar)"
+        ],
+        [
+          "abudawud",
+          "Kitāb al-Jihād, no. 2737–2740"
+        ],
+        [
+          "tirmidzi",
+          "Abwāb Tafsīr al-Qurʾān, no. 3079"
+        ],
+        [
+          "wahidi",
+          "s.v. Sūrat al-Anfāl"
+        ],
+        [
+          "lubab",
+          "s.v. Sūrat al-Anfāl"
+        ]
+      ],
+      "status": "Sahih",
+      "statusNote": "8:1 (Saʿd) dan 8:9 (ʿUmar) dalam Ṣaḥīḥ Muslim; riwayat ʿUbādah ḥasan."
+    },
+    "macro": "<p><strong>Urat nadi ekonomi Quraisy.</strong> Kafilah Abū Sufyān yang pulang dari Gaza/Syam (riwayat sirah menyebut ±1.000 unta) membawa modal kolektif hampir seluruh klan Makkah. Posisi Madinah di jalur Syam membuat komunitas Muslim mampu menekan arteri dagang tersebut.</p><p><strong>Reformasi hukum rampasan.</strong> Tradisi jahiliyah memberi pemimpin kabilah seperempat rampasan (<span class=\"term\">mirbāʿ</span>) dan membiarkan penjarahan individual. QS 8:1 memindahkan otoritas kepada Allah dan Rasul, lalu 8:41 merinci <span class=\"term\">khumus</span>. Dengan itu, harta rampasan menjadi urusan publik, bukan klaim klan.</p><p><strong>Badr sebagai simpul.</strong> Badr adalah mata air dan lokasi pasar musiman di jalur pesisir. Saran al-Ḥubāb untuk menguasai sumur terdekat dan menutup sumur lainnya adalah keputusan topografis-logistik yang menentukan.</p>",
+    "muna": {
+      "before": "<b>QS al-Aʿrāf [7]</b> ditutup dengan perintah mendengarkan Al-Qur'an dan zikir; al-Anfāl langsung masuk ke etika komunitas pasca-kemenangan: <i>aṣliḥū dzāta bainikum</i>.",
+      "after": "Ayat 2–4 menggambarkan sifat mukmin sejati; ayat 5–8 mengakui keengganan sebagian sahabat berperang; ayat 41 merinci khumus. Sebagian ulama (Mujāhid, ʿIkrimah) memandang 8:41 me-<i>nasakh</i> 8:1, sedangkan yang lain memandangnya sebagai <span class=\"term\">tafṣīl</span>.",
+      "cross": "QS Āli ʿImrān [3]: 123–127 (Badar dikenang setelah Uhud: <i>wa antum adzillah</i>); QS al-Qamar [54]: 45; QS al-Rūm [30]: 4–5."
+    }
+  },
+  {
+    "id": "uhud",
+    "surah": 3,
+    "surahName": "Āli ʿImrān",
+    "surahAr": "آل عمران",
+    "ayat": "121–122 & 152",
+    "a1": 121,
+    "title": "Uhud: Pemanah, Disiplin, dan Evaluasi",
+    "place": "Bukit Uhud & Jabal ʿAinain, utara Madinah",
+    "classic": "Jabal Uḥud; Jabal ʿAinain (Jabal al-Rumāh)",
+    "modern": "Kawasan Syuhada Uhud, Madinah",
+    "ll": [
+      24.5005,
+      39.6118
+    ],
+    "zoom": 14,
+    "phase": "madaniyah",
+    "status": "Madaniyah",
+    "nuzulOrder": 89,
+    "year": "3 H / 625 M (Syawwal)",
+    "t": 625.25,
+    "nuzulType": "Sababī (dinamika pasukan & evaluasi kekalahan)",
+    "themes": [
+      "uhud",
+      "pemanah",
+      "abdullah bin jubair",
+      "khalid bin walid",
+      "munafik",
+      "evaluasi",
+      "bani salimah"
+    ],
+    "arabic": [
+      [
+        121,
+        "وَإِذْ غَدَوْتَ مِنْ أَهْلِكَ تُبَوِّئُ ٱلْمُؤْمِنِينَ مَقَٰعِدَ لِلْقِتَالِ وَٱللَّهُ سَمِيعٌ عَلِيمٌ"
+      ],
+      [
+        122,
+        "إِذْ هَمَّت طَّآئِفَتَانِ مِنكُمْ أَن تَفْشَلَا وَٱللَّهُ وَلِيُّهُمَا وَعَلَى ٱللَّهِ فَلْيَتَوَكَّلِ ٱلْمُؤْمِنُونَ"
+      ]
+    ],
+    "tr": "(121) Dan (ingatlah) ketika engkau (Muhammad) berangkat pada pagi hari meninggalkan keluargamu untuk menempatkan orang-orang beriman pada pos-pos pertempuran. Allah Maha Mendengar, Maha Mengetahui. (122) Ketika dua golongan dari pihak kamu hampir mundur karena takut, padahal Allah adalah penolong mereka. Karena itu, hendaklah kepada Allah saja orang-orang mukmin bertawakal.",
+    "topo": "Massif granit merah Jabal Uḥud (±1.077 mdpl, memanjang ±7 km barat–timur) di utara Madinah. Di depannya ada Jabal ʿAinain/al-Rumāh, bukit kecil tempat 50 pemanah ditempatkan, serta Wādī Qanāt. Celah di antara keduanya menjadi jalur manuver kavaleri Khālid ibn al-Walīd.",
+    "routes": [
+      {
+        "pts": [
+          [
+            24.4672,
+            39.6111
+          ],
+          [
+            24.48,
+            39.612
+          ],
+          [
+            24.4985,
+            39.611
+          ]
+        ],
+        "color": "#0F4C3A",
+        "weight": 3.5,
+        "label": "Pasukan Muslim (±700) dari Masjid Nabawi"
+      },
+      {
+        "pts": [
+          [
+            21.4225,
+            39.8262
+          ],
+          [
+            21.919,
+            39.354
+          ],
+          [
+            22.8,
+            39.05
+          ],
+          [
+            23.7792,
+            38.7906
+          ],
+          [
+            24.2,
+            39.2
+          ],
+          [
+            24.52,
+            39.52
+          ],
+          [
+            24.512,
+            39.585
+          ],
+          [
+            24.503,
+            39.603
+          ]
+        ],
+        "color": "#B5532E",
+        "weight": 3,
+        "label": "Pasukan Quraisy (±3.000) via pesisir"
+      },
+      {
+        "pts": [
+          [
+            24.5065,
+            39.6
+          ],
+          [
+            24.4935,
+            39.6025
+          ],
+          [
+            24.495,
+            39.613
+          ],
+          [
+            24.499,
+            39.6135
+          ]
+        ],
+        "color": "#933F21",
+        "weight": 2.5,
+        "dash": "5 5",
+        "label": "Manuver kavaleri Khālid (memutar ke belakang)"
+      }
+    ],
+    "points": [
+      {
+        "ll": [
+          24.4983,
+          39.6108
+        ],
+        "label": "Jabal ʿAinain — 50 pemanah"
+      },
+      {
+        "ll": [
+          24.511,
+          39.615
+        ],
+        "label": "Jabal Uḥud"
+      }
+    ],
+    "micro": {
+      "narrative": "<p><b>QS 3:121–122:</b> Jābir ibn ʿAbdillāh berkata, \"Ayat ini turun tentang kami, Bani Salimah dan Bani Ḥāritsah. Kami tidak suka seandainya ayat itu tidak turun, karena Allah berfirman <i>wallāhu waliyyuhumā</i>.\" Kegoyahan dua kabilah itu dipicu oleh mundurnya ±⅓ pasukan bersama ʿAbdullāh ibn Ubay di al-Syauṭ.</p><p><b>QS 3:152:</b> Riwayat al-Barāʾ: Nabi menempatkan 50 pemanah di bawah ʿAbdullāh ibn Jubair dengan perintah tegas agar tidak meninggalkan posisi apa pun yang terjadi. Ketika musuh kocar-kacir, sebagian besar pemanah turun mengambil rampasan. Khālid ibn al-Walīd lalu memutar dari belakang bukit dan membalik keadaan.</p>",
+      "actors": [
+        "ʿAbdullāh ibn Jubair (komandan pemanah)",
+        "ʿAbdullāh ibn Ubay",
+        "Khālid ibn al-Walīd",
+        "Ḥamzah ibn ʿAbd al-Muṭṭalib (syahid)",
+        "Muṣʿab ibn ʿUmair",
+        "Bani Salimah (Khazraj) & Bani Ḥāritsah (Aus)"
+      ],
+      "sources": [
+        [
+          "bukhari",
+          "Kitāb al-Maghāzī, no. 4043, 4051; Kitāb al-Jihād, no. 3039; Kitāb al-Tafsīr, no. 4558"
+        ],
+        [
+          "muslim",
+          "Kitāb Faḍāʾil al-Ṣaḥābah, no. 2505"
+        ],
+        [
+          "wahidi",
+          "s.v. Sūrat Āli ʿImrān"
+        ],
+        [
+          "lubab",
+          "s.v. Sūrat Āli ʿImrān"
+        ]
+      ],
+      "status": "Sahih",
+      "statusNote": "Muttafaq ʿalaih (riwayat Jābir & al-Barāʾ)."
+    },
+    "macro": "<p><strong>Logika balas dendam.</strong> Quraisy membiayai ekspedisi Uhud dari laba kafilah yang selamat dari Badar (QS 8:36). Mereka membawa ±3.000 pasukan dan ±200 kuda. Bagi masyarakat kabilah, kekalahan Badar adalah luka kehormatan yang menuntut <span class=\"term\">ṯaʾr</span>.</p><p><strong>Politik internal Madinah.</strong> Ambisi ʿAbdullāh ibn Ubay untuk menjadi raja Yatsrib terhenti oleh kedatangan Nabi. Penarikan pasukannya menjelang pertempuran adalah manuver politik yang memperlihatkan kelompok <span class=\"term\">munāfiqūn</span> sebagai faksi nyata. Musyawarah sebelumnya mempertemukan opsi bertahan di kota dan opsi keluar menyongsong musuh.</p><p><strong>Budaya kehormatan.</strong> Kehadiran perempuan Quraisy (Hindun) yang membakar semangat dengan syair, serta mutilasi jenazah Ḥamzah, menunjukkan perang sebagai ritus kehormatan kabilah. QS 3:152 mengalihkan narasi dari rasa malu menjadi evaluasi moral: <i>minkum man yurīdu al-dunyā</i>.</p>",
+    "muna": {
+      "before": "Ayat 118–120 memperingatkan tentang <i>biṭānah</i> (orang dalam) yang tidak tulus — relevan dengan penarikan Ibn Ubay sebelum Uhud.",
+      "after": "Ayat 123 mengenang Badar (<i>wa antum adzillah</i>) sebagai kontras; ayat 139–144 (<i>wa mā Muḥammadun illā rasūl</i>) merespons rumor wafatnya Nabi; ayat 152–155 mengevaluasi sebab kekalahan.",
+      "cross": "QS al-Anfāl [8] (Badar); QS al-Aḥzāb [33]: 23 (<i>rijālun ṣadaqū</i>); QS al-Ḥasyr [59] tentang konsekuensi pengkhianatan sekutu."
+    }
+  },
+  {
+    "id": "khandaq",
+    "surah": 33,
+    "surahName": "Al-Aḥzāb",
+    "surahAr": "الأحزاب",
+    "ayat": "9–10",
+    "a1": 9,
+    "title": "Al-Aḥzāb: Pengepungan dan Parit",
+    "place": "Parit Khandaq, sisi utara Madinah (Jabal Salʿ)",
+    "classic": "al-Khandaq; Jabal Salʿ",
+    "modern": "Kawasan Masjid al-Fatḥ / al-Masājid al-Sabʿah, Madinah",
+    "ll": [
+      24.479,
+      39.596
+    ],
+    "zoom": 13,
+    "phase": "madaniyah",
+    "status": "Madaniyah",
+    "nuzulOrder": 90,
+    "year": "5 H / 627 M (Syawwal–Dzulqaʿdah)",
+    "t": 627.2,
+    "nuzulType": "Sababī (pengepungan koalisi Aḥzāb)",
+    "themes": [
+      "khandaq",
+      "ahzab",
+      "parit",
+      "salman al-farisi",
+      "quraizhah",
+      "ghatafan",
+      "angin"
+    ],
+    "arabic": [
+      [
+        9,
+        "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ ٱذْكُرُوا۟ نِعْمَةَ ٱللَّهِ عَلَيْكُمْ إِذْ جَآءَتْكُمْ جُنُودٌ فَأَرْسَلْنَا عَلَيْهِمْ رِيحًا وَجُنُودًا لَّمْ تَرَوْهَا وَكَانَ ٱللَّهُ بِمَا تَعْمَلُونَ بَصِيرًا"
+      ],
+      [
+        10,
+        "إِذْ جَآءُوكُم مِّن فَوْقِكُمْ وَمِنْ أَسْفَلَ مِنكُمْ وَإِذْ زَاغَتِ ٱلْأَبْصَٰرُ وَبَلَغَتِ ٱلْقُلُوبُ ٱلْحَنَاجِرَ وَتَظُنُّونَ بِٱللَّهِ ٱلظُّنُونَا۠"
+      ]
+    ],
+    "tr": "Wahai orang-orang yang beriman! Ingatlah nikmat Allah kepadamu ketika bala tentara datang kepadamu, lalu Kami kirimkan kepada mereka angin topan dan bala tentara yang tidak dapat terlihat olehmu. Allah Maha Melihat apa yang kamu kerjakan. (Yaitu) ketika mereka datang kepadamu dari atas dan dari bawahmu, ketika penglihatan(mu) terpana, hatimu naik sampai ke tenggorokan, dan kamu berprasangka macam-macam terhadap Allah.",
+    "topo": "Madinah terlindung secara alami oleh dua padang lava basaltik, Ḥarrat al-Wabrah (barat) dan Ḥarrat Wāqim (timur), serta kebun kurma rapat di selatan. Sisi utara yang terbuka, yaitu dataran antara Jabal Salʿ dan Uhud, menjadi satu-satunya koridor kavaleri. Di sanalah parit sepanjang ±5 km (estimasi sejarawan) digali.",
+    "routes": [
+      {
+        "pts": [
+          [
+            24.4705,
+            39.579
+          ],
+          [
+            24.4772,
+            39.588
+          ],
+          [
+            24.4805,
+            39.5975
+          ],
+          [
+            24.4822,
+            39.608
+          ],
+          [
+            24.48,
+            39.62
+          ],
+          [
+            24.476,
+            39.629
+          ]
+        ],
+        "color": "#5E4C33",
+        "weight": 6,
+        "label": "Parit (al-Khandaq) — rekonstruksi"
+      },
+      {
+        "pts": [
+          [
+            21.4225,
+            39.8262
+          ],
+          [
+            21.919,
+            39.354
+          ],
+          [
+            22.9,
+            39
+          ],
+          [
+            24,
+            39.15
+          ],
+          [
+            24.42,
+            39.45
+          ],
+          [
+            24.49,
+            39.56
+          ]
+        ],
+        "color": "#B5532E",
+        "weight": 3,
+        "label": "Quraisy & sekutu dari Tihāmah — \"min asfal minkum\""
+      },
+      {
+        "pts": [
+          [
+            25.4,
+            41.6
+          ],
+          [
+            25,
+            40.6
+          ],
+          [
+            24.7,
+            39.95
+          ],
+          [
+            24.53,
+            39.66
+          ]
+        ],
+        "color": "#933F21",
+        "weight": 3,
+        "label": "Ghaṭafān dari Najd — \"min fauqikum\""
+      }
+    ],
+    "points": [
+      {
+        "ll": [
+          24.43,
+          39.635
+        ],
+        "label": "Bani Quraiẓah (benteng tenggara)"
+      },
+      {
+        "ll": [
+          24.4745,
+          39.5935
+        ],
+        "label": "Jabal Salʿ — markas Nabi"
+      }
+    ],
+    "micro": {
+      "narrative": "<p>Riwayat ʿĀʾisyah tentang <i>idz jāʾūkum min fauqikum wa min asfala minkum wa idz zāghat al-abṣār…</i>: \"Itu terjadi pada hari Khandaq.\" Hudzaifah ibn al-Yamān diutus menyusup ke perkemahan musuh pada malam yang sangat dingin dan berangin, lalu menyaksikan kekacauan koalisi.</p><p>Usulan menggali parit dinisbatkan kepada Salmān al-Fārisī dalam riwayat sirah. Hadis sahih menggambarkan Nabi ikut menggali sambil bersenandung bersama sahabat: <i>Allāhumma lā ʿaisya illā ʿaisyu al-ākhirah…</i></p><p><b>Tafsir geografis:</b> <i>min fauqikum</i> ditafsirkan sebagai serangan dari dataran tinggi timur (Ghaṭafān/Najd, juga Quraiẓah), sedangkan <i>min asfala minkum</i> sebagai serangan dari dataran rendah barat (Quraisy dari Tihāmah). Penafsiran ini dinukil dari Mujāhid dan lainnya dalam tafsir al-Ṭabarī.</p>",
+      "actors": [
+        "Salmān al-Fārisī",
+        "Hudzaifah ibn al-Yamān",
+        "Nuʿaim ibn Masʿūd (pemecah koalisi)",
+        "Abū Sufyān (Quraisy)",
+        "ʿUyainah ibn Ḥiṣn (Ghaṭafān)",
+        "Ḥuyay ibn Akhṭab (Naḍīr)",
+        "Kaʿb ibn Asad (Quraiẓah)",
+        "Saʿd ibn Muʿādz"
+      ],
+      "sources": [
+        [
+          "bukhari",
+          "Kitāb al-Maghāzī, no. 4099–4106; Kitāb al-Tafsīr, no. 4103"
+        ],
+        [
+          "muslim",
+          "Kitāb al-Jihād, no. 1788 (Hudzaifah)"
+        ],
+        [
+          "thabari",
+          "tafsir QS 33:10"
+        ],
+        [
+          "wahidi",
+          "s.v. Sūrat al-Aḥzāb"
+        ]
+      ],
+      "status": "Sahih",
+      "statusNote": "Riwayat ʿĀʾisyah dalam Ṣaḥīḥ al-Bukhārī; usulan Salmān bersumber dari riwayat sirah."
+    },
+    "macro": "<p><strong>Politik koalisi.</strong> Pengepungan diorganisasi oleh tokoh Bani Naḍīr yang terusir ke Khaibar. Koalisi itu menghimpun Quraisy, Ghaṭafān (Fazārah, Murrah, Asyjaʿ), Sulaim, dan Asad: ±10.000 orang melawan ±3.000. Menurut sirah, Ghaṭafān direkrut dengan janji separuh panen kurma Khaibar. Ini adalah ekonomi aliansi khas Arabia.</p><p><strong>Inovasi teknologi perang.</strong> Parit, teknik yang dikenal di dunia Persia, tidak lazim dalam perang kavaleri Arab. Pengepungan pun berubah menjadi perang atrisi musim dingin yang tidak cocok bagi koalisi dengan logistik pendek.</p><p><strong>Krisis konstitusional.</strong> Pembatalan perjanjian oleh Bani Quraiẓah melanggar <span class=\"term\">Ṣaḥīfat al-Madīnah</span> dan membuka front selatan. Peristiwa ini menjadi dasar langkah hukum pascapengepungan (33:26–27).</p>",
+    "muna": {
+      "before": "Ayat 1–3 memerintahkan takwa dan larangan mengikuti orang kafir dan munafik; ayat 6–8 menegaskan perjanjian (<i>mītsāq</i>) para nabi. Ayat 9 menjadi studi kasus kesetiaan pada perjanjian.",
+      "after": "Ayat 12–20 menelanjangi dalih kaum munafik (<i>inna buyūtanā ʿaurah</i>); ayat 21 (<i>laqad kāna lakum fī rasūlillāhi uswatun ḥasanah</i>) turun dalam konteks Khandaq; ayat 25–27 menutup dengan nasib Aḥzāb dan Quraiẓah.",
+      "cross": "<i>Junūdan lam tarauhā</i> juga muncul pada 9:26 (Hunain) dan 9:40 (Tsur). Bandingkan pula motif angin sebagai tentara Allah dalam kisah ʿĀd (QS 69:6–7)."
+    }
+  },
+  {
+    "id": "hudaibiyah",
+    "surah": 48,
+    "surahName": "Al-Fatḥ",
+    "surahAr": "الفتح",
+    "ayat": "1–3",
+    "a1": 1,
+    "title": "Fatḥan Mubīnā: Perjanjian Hudaibiyah",
+    "place": "Hudaibiyah, batas Tanah Haram di jalur Makkah–Jeddah",
+    "classic": "al-Ḥudaibiyah",
+    "modern": "al-Syumaisī, jalan lama Makkah–Jeddah",
+    "ll": [
+      21.444,
+      39.62
+    ],
+    "zoom": 9,
+    "phase": "madaniyah",
+    "status": "Madaniyah",
+    "nuzulOrder": 111,
+    "year": "6 H / 628 M (Dzulqaʿdah)",
+    "t": 628.2,
+    "nuzulType": "Sababī (kegundahan sahabat atas isi perjanjian)",
+    "themes": [
+      "hudaibiyah",
+      "perjanjian damai",
+      "fath",
+      "bai'at ridwan",
+      "umrah",
+      "diplomasi",
+      "suhail bin amr"
+    ],
+    "arabic": [
+      [
+        1,
+        "إِنَّا فَتَحْنَا لَكَ فَتْحًا مُّبِينًا"
+      ],
+      [
+        2,
+        "لِّيَغْفِرَ لَكَ ٱللَّهُ مَا تَقَدَّمَ مِن ذَنۢبِكَ وَمَا تَأَخَّرَ وَيُتِمَّ نِعْمَتَهُۥ عَلَيْكَ وَيَهْدِيَكَ صِرَٰطًا مُّسْتَقِيمًا"
+      ],
+      [
+        3,
+        "وَيَنصُرَكَ ٱللَّهُ نَصْرًا عَزِيزًا"
+      ]
+    ],
+    "tr": "Sungguh, Kami telah memberikan kepadamu kemenangan yang nyata, agar Allah mengampuni dosamu yang telah lalu dan yang akan datang, menyempurnakan nikmat-Nya atasmu, dan menunjukimu ke jalan yang lurus, dan agar Allah menolongmu dengan pertolongan yang kuat.",
+    "topo": "Dataran rendah berpasir-kerikil di tepi barat batas Tanah Haram (±22 km dari Ka'bah), dikelilingi bukit granit gersang. Sumur kecil yang hampir kering menjadi titik krisis air bagi ±1.400 jamaah umrah. Ayat-ayat ini turun dalam perjalanan pulang, di sekitar Kurāʿ al-Ghamīm/Ḍajnān menurut riwayat.",
+    "routes": [
+      {
+        "pts": [
+          [
+            24.4672,
+            39.6111
+          ],
+          [
+            24.4136,
+            39.5428
+          ],
+          [
+            23.6,
+            39.2
+          ],
+          [
+            22.8,
+            39.1
+          ],
+          [
+            21.919,
+            39.354
+          ],
+          [
+            21.75,
+            39.45
+          ],
+          [
+            21.55,
+            39.58
+          ],
+          [
+            21.444,
+            39.62
+          ]
+        ],
+        "color": "#0F4C3A",
+        "weight": 3.5,
+        "label": "Rombongan umrah (±1.400) dari Madinah, ihram di Dzū al-Ḥulaifah"
+      },
+      {
+        "pts": [
+          [
+            21.444,
+            39.62
+          ],
+          [
+            21.62,
+            39.5
+          ],
+          [
+            21.8,
+            39.4
+          ]
+        ],
+        "color": "#B8893A",
+        "dash": "5 6",
+        "label": "Perjalanan pulang — lokasi nuzul (perkiraan)"
+      }
+    ],
+    "points": [
+      {
+        "ll": [
+          24.4136,
+          39.5428
+        ],
+        "label": "Dzū al-Ḥulaifah (mīqāt)"
+      },
+      {
+        "ll": [
+          21.8,
+          39.4
+        ],
+        "label": "Kurāʿ al-Ghamīm (perkiraan) — lokasi turun"
+      }
+    ],
+    "micro": {
+      "narrative": "<p>Anas ibn Mālik: <i>innā fataḥnā laka fatḥan mubīnā</i> adalah Hudaibiyah. Ayat ini turun ketika rombongan pulang dalam keadaan sedih karena terhalang berumrah dan sudah menyembelih hewan hadyu di Hudaibiyah.</p><p>ʿUmar ibn al-Khaṭṭāb bertanya tiga kali kepada Nabi dalam perjalanan malam dan tidak dijawab. Ia pun khawatir ada ayat yang turun tentang dirinya. Lalu Nabi bersabda, \"Telah turun kepadaku malam ini sebuah surah yang lebih aku cintai daripada apa yang disinari matahari,\" dan membaca <i>innā fataḥnā…</i>. Sebelumnya ʿUmar memprotes isi perjanjian: <i>\"A-lasnā ʿalā al-ḥaqq?\"</i></p>",
+      "actors": [
+        "ʿUmar ibn al-Khaṭṭāb",
+        "Abū Bakar al-Ṣiddīq",
+        "ʿUtsmān ibn ʿAffān (utusan; isu terbunuh → Baiat Riḍwān)",
+        "Suhail ibn ʿAmr (juru runding Quraisy)",
+        "Abū Jandal ibn Suhail",
+        "ʿUrwah ibn Masʿūd al-Tsaqafī",
+        "Ummu Salamah (saran mencukur)"
+      ],
+      "sources": [
+        [
+          "bukhari",
+          "Kitāb al-Maghāzī, no. 4172, 4177; Kitāb al-Jizyah, no. 3182"
+        ],
+        [
+          "muslim",
+          "Kitāb al-Jihād, no. 1786"
+        ],
+        [
+          "wahidi",
+          "s.v. Sūrat al-Fatḥ"
+        ],
+        [
+          "lubab",
+          "s.v. Sūrat al-Fatḥ"
+        ]
+      ],
+      "status": "Sahih",
+      "statusNote": "Muttafaq ʿalaih."
+    },
+    "macro": "<p><strong>Pengakuan politik.</strong> Butir-butir perjanjian meliputi gencatan senjata 10 tahun, umrah pada tahun berikutnya, ekstradisi asimetris, dan kebebasan kabilah untuk bersekutu: Khuzāʿah dengan Nabi, Bakr dengan Quraisy. Isi ini secara de facto mengakui Madinah sebagai entitas politik yang setara dengan Makkah.</p><p><strong>Norma tanah suci.</strong> Rombongan datang pada bulan haram dengan hewan hadyu berkalung (<i>qalāʾid</i>). Hal ini menempatkan Quraisy pada dilema legitimasi: menghalangi peziarah berarti melanggar norma penjagaan Ka'bah. Sekutu Aḥābīsy (Ḥulais ibn ʿAlqamah) menunjukkan keberatan.</p><p><strong>Efek domino.</strong> Gencatan senjata membuka jalan ke Khaibar (7 H), surat dakwah kepada para penguasa (Heraklius, Kisrā, Muqauqis), dan ledakan jumlah pemeluk Islam. Pelanggaran Bakr terhadap Khuzāʿah kemudian memicu Fatḥu Makkah (8 H).</p>",
+    "muna": {
+      "before": "<b>QS Muḥammad [47]: 35</b> melarang meminta damai dalam keadaan lemah (<i>fa-lā tahinū wa tadʿū ilā al-salm wa antum al-aʿlaun</i>); al-Fatḥ memperlihatkan damai yang diambil dari posisi kuat sebagai <i>fatḥ</i>. Kedua surah berpasangan secara tematik.",
+      "after": "Kata <i>sakīnah</i> diulang pada ayat 4, 18, dan 26; ayat 18 (<i>laqad raḍiya Allāhu ʿan al-muʾminīna idz yubāyiʿūnaka taḥta al-syajarah</i>) merekam Baiat Riḍwān; ayat 27 membenarkan mimpi Nabi memasuki Masjidil Haram.",
+      "cross": "QS al-Naṣr [110] (realisasi <i>fatḥ</i>); QS al-Baqarah [2]: 194–196 (bulan haram & hadyu); jejak <i>sakīnah</i> dalam QS 9:26 dan 9:40."
+    }
+  },
+  {
+    "id": "hunain",
+    "surah": 9,
+    "surahName": "At-Taubah",
+    "surahAr": "التوبة",
+    "ayat": "25–26",
+    "a1": 25,
+    "title": "Hunain: Ujian Jumlah yang Banyak",
+    "place": "Lembah Hunain, timur Makkah (arah Ta'if)",
+    "classic": "Wādī Ḥunain (dekat Dzū al-Majāz)",
+    "modern": "Kawasan al-Syarāʾiʿ, timur laut Makkah",
+    "ll": [
+      21.52,
+      40.05
+    ],
+    "zoom": 10,
+    "phase": "madaniyah",
+    "status": "Madaniyah",
+    "nuzulOrder": 113,
+    "year": "8 H / 630 M (Syawwal) · ayat turun ± 9 H",
+    "t": 630.1,
+    "nuzulType": "Tadzkīr (evaluasi pasca-peristiwa)",
+    "themes": [
+      "hunain",
+      "hawazin",
+      "tsaqif",
+      "ujub",
+      "sakinah",
+      "fathu makkah",
+      "ji'ranah"
+    ],
+    "arabic": [
+      [
+        25,
+        "لَقَدْ نَصَرَكُمُ ٱللَّهُ فِى مَوَاطِنَ كَثِيرَةٍ وَيَوْمَ حُنَيْنٍ إِذْ أَعْجَبَتْكُمْ كَثْرَتُكُمْ فَلَمْ تُغْنِ عَنكُمْ شَيْـًٔا وَضَاقَتْ عَلَيْكُمُ ٱلْأَرْضُ بِمَا رَحُبَتْ ثُمَّ وَلَّيْتُم مُّدْبِرِينَ"
+      ],
+      [
+        26,
+        "ثُمَّ أَنزَلَ ٱللَّهُ سَكِينَتَهُۥ عَلَىٰ رَسُولِهِۦ وَعَلَى ٱلْمُؤْمِنِينَ وَأَنزَلَ جُنُودًا لَّمْ تَرَوْهَا وَعَذَّبَ ٱلَّذِينَ كَفَرُوا۟ وَذَٰلِكَ جَزَآءُ ٱلْكَٰفِرِينَ"
+      ]
+    ],
+    "tr": "Sungguh, Allah telah menolong kamu di banyak medan perang, dan (ingatlah) Perang Hunain, ketika jumlahmu yang besar membanggakan kamu, tetapi (jumlah yang banyak itu) sama sekali tidak berguna bagimu, bumi yang luas terasa sempit bagimu, kemudian kamu berbalik ke belakang dan lari tunggang-langgang. Kemudian Allah menurunkan ketenangan kepada Rasul-Nya dan kepada orang-orang mukmin, menurunkan bala tentara yang tidak terlihat olehmu, dan menimpakan azab kepada orang-orang kafir. Itulah balasan bagi orang-orang kafir.",
+    "topo": "Lembah sempit berliku (<i>maḍīq</i>) di antara perbukitan granit dan basal di jalur Makkah–Ta'if. Lereng curam memberi posisi penyergapan bagi pemanah Hawāzin menjelang fajar; dasar wadi berpasir dan berkerikil. Frasa <i>ḍāqat ʿalaikum al-arḍu bimā raḥubat</i> menjadi kontras puitis bagi topografi ini.",
+    "routes": [
+      {
+        "pts": [
+          [
+            21.4225,
+            39.8262
+          ],
+          [
+            21.47,
+            39.9
+          ],
+          [
+            21.564,
+            39.959
+          ],
+          [
+            21.53,
+            40
+          ],
+          [
+            21.52,
+            40.05
+          ]
+        ],
+        "color": "#0F4C3A",
+        "weight": 3.5,
+        "label": "Pasukan Muslim (±12.000) dari Makkah"
+      },
+      {
+        "pts": [
+          [
+            21.52,
+            40.05
+          ],
+          [
+            21.4,
+            40.25
+          ],
+          [
+            21.2703,
+            40.4158
+          ]
+        ],
+        "color": "#5E4C33",
+        "dash": "6 6",
+        "label": "Lanjutan: pengepungan Ta'if"
+      },
+      {
+        "pts": [
+          [
+            21.2703,
+            40.4158
+          ],
+          [
+            21.36,
+            40.3
+          ],
+          [
+            21.48,
+            40.12
+          ],
+          [
+            21.52,
+            40.05
+          ]
+        ],
+        "color": "#B5532E",
+        "weight": 2.5,
+        "label": "Hawāzin–Tsaqīf (Mālik ibn ʿAuf) menyergap"
+      }
+    ],
+    "points": [
+      {
+        "ll": [
+          21.564,
+          39.959
+        ],
+        "label": "al-Jiʿrānah — pembagian ghanimah"
+      },
+      {
+        "ll": [
+          21.2703,
+          40.4158
+        ],
+        "label": "Ta'if (dikepung)"
+      }
+    ],
+    "micro": {
+      "narrative": "<p>Riwayat al-Barāʾ ibn ʿĀzib: pemanah Hawāzin menghujani pasukan dan banyak yang lari, tetapi Nabi tetap di atas bighal putihnya. Abū Sufyān ibn al-Ḥārits memegang tali kendali, dan beliau berseru, <i>\"Anā al-nabiyyu lā kadzib, anā ibnu ʿAbd al-Muṭṭalib.\"</i> Al-ʿAbbās memanggil <i>aṣḥāb al-samurah</i> (peserta Baiat Riḍwān), lalu barisan kembali tersusun.</p><p><b>Ucapan pemicu <i>iʿjāb</i>:</b> perkataan <i>\"lan nughlaba al-yauma min qillah\"</i> (hari ini kita tidak akan kalah karena sedikit) diriwayatkan oleh al-Baihaqī (<i>Dalāʾil</i>) dan sumber sirah; sanadnya diperbincangkan.</p><p><b>Waktu nuzul:</b> ayat ini bagian dari surah Barāʾah (±9 H) dan mengevaluasi peristiwa 8 H.</p>",
+      "actors": [
+        "Nabi Muhammad ﷺ",
+        "al-ʿAbbās ibn ʿAbd al-Muṭṭalib",
+        "Abū Sufyān ibn al-Ḥārits",
+        "Mālik ibn ʿAuf al-Naṣrī (panglima Hawāzin)",
+        "Duraid ibn al-Ṣimmah",
+        "al-Ṭulaqāʾ (muallaf Makkah)"
+      ],
+      "sources": [
+        [
+          "bukhari",
+          "Kitāb al-Jihād, no. 2864; Kitāb al-Maghāzī, no. 4315–4317"
+        ],
+        [
+          "muslim",
+          "Kitāb al-Jihād, no. 1775–1776"
+        ],
+        [
+          "wahidi",
+          "s.v. Sūrat al-Taubah, ayat 25"
+        ],
+        [
+          "ibnkatsir",
+          "tafsir QS 9:25–26"
+        ]
+      ],
+      "status": "Sahih",
+      "statusNote": "Peristiwa: muttafaq ʿalaih. Ucapan pemicu iʿjāb: riwayat sirah (diperbincangkan)."
+    },
+    "macro": "<p><strong>Konfederasi pagan terakhir.</strong> Hawāzin dan Tsaqīf adalah blok politik-militer besar terakhir di Hijaz yang menolak tatanan baru pasca-Fatḥu Makkah. Mālik ibn ʿAuf membawa keluarga dan ternak ke belakang barisan, taktik kabilah untuk mencegah pasukan melarikan diri, sekalipun ditentang Duraid ibn al-Ṣimmah.</p><p><strong>Sosiologi pasukan.</strong> Dari ±12.000 orang, sekitar 2.000 adalah <span class=\"term\">ṭulaqāʾ</span> yang baru masuk Islam. Kohesi ideologis yang longgar dan rasa percaya diri karena jumlah (<span class=\"term\">iʿjāb</span>) menjadi kerentanan.</p><p><strong>Ekonomi ghanimah.</strong> Rampasan terbesar dalam sirah dibagikan di al-Jiʿrānah dengan porsi besar untuk <span class=\"term\">al-muʾallafah qulūbuhum</span>, kebijakan integrasi elite Makkah. Kebijakan ini memicu kekecewaan Anṣār yang dijawab Nabi dengan pidato terkenal.</p>",
+    "muna": {
+      "before": "Ayat 23–24 menguji loyalitas melawan delapan ikatan duniawi (ayah, anak, saudara, pasangan, kerabat, harta, perniagaan, rumah). Ayat 25 menunjukkan bahwa sandaran material dan kuantitatif tidak menolong.",
+      "after": "Ayat 27 (<i>tsumma yatūbu Allāhu min baʿdi dzālika ʿalā man yasyāʾ</i>) membuka pintu taubat bagi Hawāzin, dan banyak di antara mereka kemudian masuk Islam.",
+      "cross": "Kontras dengan QS Āli ʿImrān [3]: 123 (Badar: <i>wa antum adzillah</i>) dan QS al-Baqarah [2]: 249 (<i>kam min fiʾatin qalīlah</i>); pola <i>sakīnah</i> + <i>junūd lam tarauhā</i> (9:40; 33:9; 48:4)."
+    }
+  },
+  {
+    "id": "arafah",
+    "surah": 5,
+    "surahName": "Al-Māʾidah",
+    "surahAr": "المائدة",
+    "ayat": "3",
+    "a1": 3,
+    "title": "Ikmāl al-Dīn: Haji Wada' di Padang Arafah",
+    "place": "Padang Arafah (Jabal al-Raḥmah), tenggara Makkah",
+    "classic": "ʿArafāt; Baṭn ʿUranah (Namirah)",
+    "modern": "Padang Arafah, Makkah",
+    "ll": [
+      21.3549,
+      39.9841
+    ],
+    "zoom": 12,
+    "phase": "madaniyah",
+    "status": "Madaniyah",
+    "nuzulOrder": 112,
+    "year": "10 H / 632 M (9 Dzulhijjah, hari Jumat)",
+    "t": 632.2,
+    "nuzulType": "Waqāʾiʿ al-nuzūl (waktu & tempat turun dicatat)",
+    "themes": [
+      "haji wada",
+      "arafah",
+      "ikmal al-din",
+      "makanan haram",
+      "azlam",
+      "akhir ma nazal",
+      "khutbah"
+    ],
+    "arabic": [
+      [
+        3,
+        "حُرِّمَتْ عَلَيْكُمُ ٱلْمَيْتَةُ وَٱلدَّمُ وَلَحْمُ ٱلْخِنزِيرِ وَمَآ أُهِلَّ لِغَيْرِ ٱللَّهِ بِهِۦ وَٱلْمُنْخَنِقَةُ وَٱلْمَوْقُوذَةُ وَٱلْمُتَرَدِّيَةُ وَٱلنَّطِيحَةُ وَمَآ أَكَلَ ٱلسَّبُعُ إِلَّا مَا ذَكَّيْتُمْ وَمَا ذُبِحَ عَلَى ٱلنُّصُبِ وَأَن تَسْتَقْسِمُوا۟ بِٱلْأَزْلَٰمِ ذَٰلِكُمْ فِسْقٌ ٱلْيَوْمَ يَئِسَ ٱلَّذِينَ كَفَرُوا۟ مِن دِينِكُمْ فَلَا تَخْشَوْهُمْ وَٱخْشَوْنِ ٱلْيَوْمَ أَكْمَلْتُ لَكُمْ دِينَكُمْ وَأَتْمَمْتُ عَلَيْكُمْ نِعْمَتِى وَرَضِيتُ لَكُمُ ٱلْإِسْلَٰمَ دِينًا فَمَنِ ٱضْطُرَّ فِى مَخْمَصَةٍ غَيْرَ مُتَجَانِفٍ لِّإِثْمٍ فَإِنَّ ٱللَّهَ غَفُورٌ رَّحِيمٌ"
+      ]
+    ],
+    "tr": "Diharamkan bagimu (memakan) bangkai, darah, daging babi, (daging hewan) yang disembelih bukan atas (nama) Allah, yang tercekik, yang dipukul, yang jatuh, yang ditanduk, dan yang diterkam binatang buas, kecuali yang sempat kamu sembelih, serta yang disembelih untuk berhala. (Diharamkan pula) mengundi nasib dengan azlam (anak panah); itu suatu perbuatan fasik. Pada hari ini orang-orang kafir telah putus asa untuk (mengalahkan) agamamu, maka janganlah kamu takut kepada mereka, tetapi takutlah kepada-Ku. <b>Pada hari ini telah Aku sempurnakan agamamu untukmu, telah Aku cukupkan nikmat-Ku bagimu, dan telah Aku ridai Islam sebagai agamamu.</b> Tetapi barang siapa terpaksa karena lapar, bukan karena ingin berbuat dosa, maka sungguh, Allah Maha Pengampun, Maha Penyayang.",
+    "topo": "Dataran pasir-kerikil luas yang dibatasi pegunungan berbentuk busur di sisi timur. Jabal al-Raḥmah adalah bukit granit kecil (±70 m dari dataran). Arafah berada <b>di luar</b> batas Tanah Haram — fakta ini menjelaskan sikap Ḥums Quraisy yang enggan wukuf di sana.",
+    "routes": [
+      {
+        "pts": [
+          [
+            24.4672,
+            39.6111
+          ],
+          [
+            24.4136,
+            39.5428
+          ],
+          [
+            23.6,
+            39.2
+          ],
+          [
+            22.8,
+            39.1
+          ],
+          [
+            21.919,
+            39.354
+          ],
+          [
+            21.62,
+            39.6
+          ],
+          [
+            21.4225,
+            39.8262
+          ]
+        ],
+        "color": "#0F4C3A",
+        "weight": 3,
+        "label": "Perjalanan Haji Wada' dari Madinah"
+      },
+      {
+        "pts": [
+          [
+            21.4225,
+            39.8262
+          ],
+          [
+            21.4133,
+            39.8933
+          ],
+          [
+            21.3833,
+            39.9361
+          ],
+          [
+            21.3549,
+            39.9841
+          ]
+        ],
+        "color": "#B8893A",
+        "weight": 3.5,
+        "label": "Makkah → Minā → (Namirah) → Arafah"
+      }
+    ],
+    "points": [
+      {
+        "ll": [
+          21.4133,
+          39.8933
+        ],
+        "label": "Minā"
+      },
+      {
+        "ll": [
+          21.3833,
+          39.9361
+        ],
+        "label": "Muzdalifah (batas Ḥums)"
+      }
+    ],
+    "micro": {
+      "narrative": "<p>Riwayat Ṭāriq ibn Syihāb: seorang Yahudi berkata kepada ʿUmar, \"Ada satu ayat dalam kitab kalian; seandainya turun kepada kami, kaum Yahudi, niscaya hari itu kami jadikan hari raya.\" ʿUmar bertanya, \"Ayat apa?\" Ia menjawab, <i>al-yauma akmaltu lakum dīnakum…</i>. ʿUmar berkata, \"Aku tahu hari dan tempat turunnya: di Arafah, pada hari Jumat.\"</p><p><b>Klasifikasi:</b> riwayat ini tidak menyebut kasus pemicu, tetapi mencatat <em>waktu dan tempat</em> turunnya ayat. Ayat ini juga menjadi kandidat dalam diskusi <span class=\"term\">ākhir mā nazal</span> bersama 2:281, 2:278, dan 4:176 (<i>al-Itqān</i>, <i>nauʿ</i> 8). Mayoritas memahami \"kesempurnaan\" pada aspek pokok syariat, bukan berarti tidak ada ayat lain yang turun setelahnya.</p>",
+      "actors": [
+        "Nabi Muhammad ﷺ",
+        "ʿUmar ibn al-Khaṭṭāb",
+        "Seorang Yahudi (anonim dalam riwayat sahih)",
+        "Jamaah Haji Wada'"
+      ],
+      "sources": [
+        [
+          "bukhari",
+          "Kitāb al-Īmān, no. 45; Kitāb al-Maghāzī, no. 4407; Kitāb al-Tafsīr, no. 4606"
+        ],
+        [
+          "muslim",
+          "Kitāb al-Tafsīr, no. 3017; Kitāb al-Ḥajj, no. 1218 (hadis Jābir tentang Haji Wada')"
+        ],
+        [
+          "itqan",
+          "nauʿ 8: Maʿrifat Ākhir mā Nazal"
+        ],
+        [
+          "lubab",
+          "s.v. Sūrat al-Māʾidah"
+        ]
+      ],
+      "status": "Sahih",
+      "statusNote": "Muttafaq ʿalaih."
+    },
+    "macro": "<p><strong>Koreksi ritual Ḥums.</strong> Pada masa jahiliyah, Quraisy dan sekutunya (<span class=\"term\">al-Ḥums</span>) tidak berwukuf di Arafah dan cukup di Muzdalifah sebagai penanda status. QS 2:199 (<i>tsumma afīḍū min ḥaitsu afāḍa al-nās</i>) dan praktik Nabi di Arafah menghapus hierarki ritual tersebut.</p><p><strong>Reformasi sosio-ekonomi.</strong> Khutbah Arafah (hadis Jābir) membatalkan riba jahiliyah, dimulai dengan riba al-ʿAbbās, dan menghapus tuntutan darah jahiliyah, dimulai dengan darah keluarga Nabi sendiri. Khutbah itu juga menegaskan hak-hak perempuan dan penghapusan <span class=\"term\">nasīʾ</span> (manipulasi kalender; bdk. 9:36–37).</p><p><strong>Koreksi ritual kurban.</strong> Daftar makanan haram menyasar praktik jahiliyah: sembelihan untuk <i>nuṣub</i> (batu-batu sesembahan) dan undian <i>azlām</i> di sisi berhala Hubal. Ayat ini menutup era tatanan religius-politik pagan di Arabia setelah ʿĀm al-Wufūd (9 H).</p>",
+    "muna": {
+      "before": "Ayat 1–2 (<i>aufū bi al-ʿuqūd</i>, larangan melanggar syiar dan hewan hadyu) membangun kerangka akad dan kesucian ritual. Ayat 3 merincinya dan memuncak pada deklarasi teologis.",
+      "after": "Ayat 4–5 kembali ke hukum makanan halal dan sembelihan Ahli Kitab. Klausa <i>al-yauma akmaltu…</i> disisipkan di tengah hukum makanan sebagai <span class=\"term\">jumlah muʿtariḍah</span>, gaya retoris yang menegaskan bahwa hukum-hukum praktis adalah bagian dari kesempurnaan agama.",
+      "cross": "QS al-Baqarah [2]: 173, al-Anʿām [6]: 145, al-Naḥl [16]: 115 (paralel hukum makanan); QS al-Naṣr [110] (isyarat dekatnya wafat Nabi); QS al-Ḥajj [22]: 27."
+    }
+  },
+  {
+    "id": "khamr",
+    "surah": 2,
+    "surahName": "Al-Baqarah",
+    "surahAr": "البقرة",
+    "ayat": "219",
+    "a1": 219,
+    "title": "Tadarruj Hukum Khamr: Dosa Besar Melebihi Manfaat",
+    "place": "Masjid Nabawi dan permukiman Madinah",
+    "classic": "Yathrib / al-Madīnah al-Munawwarah",
+    "modern": "Masjid Nabawi, pusat kota Madinah",
+    "ll": [
+      24.4672,
+      39.6111
+    ],
+    "zoom": 13,
+    "phase": "madaniyah",
+    "status": "Madaniyah",
+    "nuzulOrder": 87,
+    "year": "±2–3 H / ±624–625 M",
+    "t": 624.8,
+    "nuzulType": "Sababī (pertanyaan sahabat tentang khamr dan judi)",
+    "themes": [
+      "khamr",
+      "miras",
+      "judi",
+      "maysir",
+      "tadarruj",
+      "hukum bertahap",
+      "salat",
+      "maqasid"
+    ],
+    "arabic": [
+      [
+        219,
+        "۞ يَسْـَٔلُوْنَكَ عَنِ الْخَمْرِ وَالْمَيْسِرِۗ قُلْ فِيْهِمَآ اِثْمٌ كَبِيْرٌ وَّمَنَافِعُ لِلنَّاسِۖ وَاِثْمُهُمَآ اَكْبَرُ مِنْ نَّفْعِهِمَاۗ وَيَسْـَٔلُوْنَكَ مَاذَا يُنْفِقُوْنَ ەۗ قُلِ الْعَفْوَۗ  كَذٰلِكَ يُبَيِّنُ اللّٰهُ لَكُمُ الْاٰيٰتِ لَعَلَّكُمْ تَتَفَكَّرُوْنَۙ"
+      ]
+    ],
+    "tr": "Mereka bertanya kepadamu (Nabi Muhammad) tentang khamar dan judi. Katakanlah, “Pada keduanya terdapat dosa besar dan beberapa manfaat bagi manusia. (Akan tetapi,) dosa keduanya lebih besar daripada manfaatnya.” Mereka (juga) bertanya kepadamu (tentang) apa yang mereka infakkan. Katakanlah, “(Yang diinfakkan adalah) kelebihan (dari apa yang diperlukan).” Demikianlah Allah menerangkan ayat-ayat-Nya kepadamu agar kamu berpikir",
+    "topo": "Madinah: oasis vulkanik dengan kebun kurma dan pasar. Khamr umumnya dibuat dari perasan kurma, sehingga produksi dan konsumsinya menyatu dengan ekonomi pertanian oasis.",
+    "routes": [],
+    "micro": {
+      "narrative": "<p>Riwayat ʿUmar ibn al-Khaṭṭāb r.a.: ia berdoa, <i>“Ya Allah, jelaskanlah kepada kami hukum khamr dengan penjelasan yang memuaskan.”</i> Turunlah QS 2:219, lalu ʿUmar dipanggil dan dibacakan ayat itu, tetapi ia kembali berdoa dengan doa yang sama. Turun QS 4:43, dan doa itu diulang. Setelah QS 5:90–91 turun, ʿUmar berkata, <i>“Kami telah berhenti.”</i></p><p>Riwayat ini menjadi tulang punggung <span class=\"term\">tadarruj</span> khamr: tiga ayat Madaniyah turun menanggapi kegelisahan sahabat, di samping isyarat awal Makkiyah dalam QS 16:67. Sesudah QS 5:90, Anas r.a. meriwayatkan bahwa khamr ditumpahkan di jalan-jalan Madinah.</p>",
+      "actors": [
+        "ʿUmar ibn al-Khaṭṭāb",
+        "Abū Ṭalḥah al-Anṣārī (penuangan khamr)",
+        "Para sahabat Anshar"
+      ],
+      "sources": [
+        [
+          "wahidi",
+          "s.v. QS al-Baqarah [2]: 219"
+        ],
+        [
+          "abudawud",
+          "Kitāb al-Ashribah, bāb taḥrīm al-khamr"
+        ],
+        [
+          "tirmidzi",
+          "Kitāb al-Tafsīr, tafsīr Sūrat al-Māʾidah"
+        ],
+        [
+          "bukhari",
+          "Kitāb al-Tafsīr, tafsīr QS al-Māʾidah: 90 (riwayat Anas tentang khamr yang ditumpahkan)"
+        ],
+        [
+          "thabari",
+          "tafsir QS 2:219"
+        ]
+      ],
+      "status": "Hasan",
+      "statusNote": "Riwayat ʿUmar diriwayatkan antara lain oleh Abū Dāwud dan al-Tirmidzī; sebagian muhaddits menilainya sahih. Cocokkan takhrīj dan derajatnya pada edisi yang Anda gunakan."
+    },
+    "macro": "<p><strong>Ekonomi oasis dan kebiasaan sosial.</strong> Khamr dan judi (<i>maysir</i>) adalah bagian dari budaya sosial Arab pra-Islam, juga di Madinah. Karena itu syariat tidak memutus kebiasaan itu sekaligus, tetapi menuntun masyarakat bertahap.</p><p><strong>Logika bertahap.</strong> QS 2:219 tidak mengharamkan secara eksplisit. Ayat ini mengubah kerangka penilaian: manfaat ekonomi diakui, tetapi <i>itsm kabīr</i> lebih dominan. Itu menyiapkan psikologi masyarakat sebelum larangan waktu salat (QS 4:43) dan larangan mutlak (QS 5:90–91).</p>",
+    "muna": {
+      "before": "QS al-Baqarah 2:217–218 membahas perang di bulan haram dan hijrah-jihad; 2:219 berpindah ke pertanyaan hukum sosial (khamr, judi, infak), sebagai bagian dari rangkaian <i>yasʾalūnaka</i>.",
+      "after": "QS 2:219 berlanjut ke pertanyaan infak dan anak yatim (2:220), yang menautkan etika konsumsi dengan tanggung jawab sosial.",
+      "cross": "Tadarruj dilengkapi QS 16:67 (isyarat Makkiyah), 4:43 (larangan mendekati salat dalam keadaan mabuk), dan 5:90–91 (pengharaman mutlak)."
+    },
+    "tadarruj": [
+      {
+        "tahap": 1,
+        "ref": "QS. An-Nahl [16]: 67",
+        "surah": 16,
+        "a1": 67,
+        "a2": 67,
+        "tempat": "Makkiyah",
+        "ringkas": "Isyarat awal: dari buah kurma dan anggur manusia mengambil <i>sakar</i> (yang memabukkan) dan <i>rizqan hasanan</i> (rezeki yang baik). Al-Qur'an membandingkan keduanya tanpa melarang."
+      },
+      {
+        "tahap": 2,
+        "ref": "QS. Al-Baqarah [2]: 219",
+        "surah": 2,
+        "a1": 219,
+        "a2": 219,
+        "tempat": "Madaniyah",
+        "ringkas": "Penegasan: pada khamr dan judi ada dosa besar dan manfaat bagi manusia, tetapi dosanya lebih besar daripada manfaatnya."
+      },
+      {
+        "tahap": 3,
+        "ref": "QS. An-Nisā' [4]: 43",
+        "surah": 4,
+        "a1": 43,
+        "a2": 43,
+        "tempat": "Madaniyah",
+        "ringkas": "Pembatasan waktu: orang beriman dilarang mendekati salat dalam keadaan mabuk sampai mengerti apa yang diucapkan."
+      },
+      {
+        "tahap": 4,
+        "ref": "QS. Al-Mā'idah [5]: 90–91",
+        "surah": 5,
+        "a1": 90,
+        "a2": 91,
+        "tempat": "Madaniyah",
+        "ringkas": "Pengharaman mutlak: khamr, judi, berhala, dan undian adalah <i>rijsun min ʿamal asy-syaithān</i>; orang beriman diperintahkan menjauhinya."
+      }
+    ]
+  },
+  {
+    "id": "riba",
+    "surah": 2,
+    "surahName": "Al-Baqarah",
+    "surahAr": "البقرة",
+    "ayat": "275",
+    "a1": 275,
+    "title": "Tadarruj Hukum Riba: Penghapusan Total Sisa Riba",
+    "place": "Madinah (pasar dan permukiman) — konteks utang Thaqif/Makkah",
+    "classic": "Yathrib / al-Madīnah al-Munawwarah",
+    "modern": "Madinah; konteks utang piutang dengan Bani Thaqif (Ta'if) dan Bani Mughīrah (Makkah)",
+    "ll": [
+      24.4672,
+      39.6111
+    ],
+    "zoom": 13,
+    "phase": "madaniyah",
+    "status": "Madaniyah",
+    "nuzulOrder": 87,
+    "year": "±8–9 H / ±630–631 M",
+    "t": 630.6,
+    "nuzulType": "Sababī (sengketa piutang riba pasca-Fatḥ Makkah)",
+    "themes": [
+      "riba",
+      "bunga",
+      "jual beli",
+      "tadarruj",
+      "hukum bertahap",
+      "utang",
+      "maqasid",
+      "ekonomi"
+    ],
+    "arabic": [
+      [
+        275,
+        "اَلَّذِيْنَ يَأْكُلُوْنَ الرِّبٰوا لَا يَقُوْمُوْنَ اِلَّا كَمَا يَقُوْمُ الَّذِيْ يَتَخَبَّطُهُ الشَّيْطٰنُ مِنَ الْمَسِّۗ ذٰلِكَ بِاَنَّهُمْ قَالُوْٓا اِنَّمَا الْبَيْعُ مِثْلُ الرِّبٰواۘ وَاَحَلَّ اللّٰهُ الْبَيْعَ وَحَرَّمَ الرِّبٰواۗ  فَمَنْ جَاۤءَهٗ مَوْعِظَةٌ مِّنْ رَّبِّهٖ فَانْتَهٰى فَلَهٗ مَا سَلَفَۗ وَاَمْرُهٗٓ اِلَى اللّٰهِ ۗ وَمَنْ عَادَ فَاُولٰۤىِٕكَ اَصْحٰبُ النَّارِ ۚ هُمْ فِيْهَا خٰلِدُوْنَ"
+      ]
+    ],
+    "tr": "Orang-orang yang memakan (bertransaksi dengan) riba tidak dapat berdiri, kecuali seperti orang yang berdiri sempoyongan karena kesurupan setan. Demikian itu terjadi karena mereka berkata bahwa jual beli itu sama dengan riba. Padahal, Allah telah menghalalkan jual beli dan mengharamkan riba. Siapa pun yang telah sampai kepadanya peringatan dari Tuhannya (menyangkut riba), lalu dia berhenti sehingga apa yang telah diperolehnya dahulu menjadi miliknya dan urusannya (terserah) kepada Allah. Siapa yang mengulangi (transaksi riba), mereka itulah penghuni neraka. Mereka kekal di dalamnya.",
+    "topo": "Jaringan dagang Hijaz: Makkah, Ta'if, dan Madinah terhubung jalur kafilah. Piutang berbunga antar-suku berlangsung lintas kota.",
+    "routes": [],
+    "micro": {
+      "narrative": "<p>Riwayat tafsir (antara lain dari ʿAṭāʾ, ʿIkrimah, dan Mujāhid melalui al-Wāḥidī): Bani Thaqif memiliki piutang riba atas Bani al-Mughīrah dari Makkah. Setelah Fatḥ Makkah, Bani Thaqif menagih sisa riba tersebut, lalu turun ayat-ayat 2:278–279 yang memerintahkan meninggalkan sisa riba, disertai maklumat perang dari Allah dan Rasul-Nya bagi yang menolak.</p><p>Menurut riwayat Ibn ʿAbbās dalam al-Bukhārī, ayat riba termasuk wahyu yang turun menjelang akhir masa kenabian. Rangkaian <span class=\"term\">tadarruj</span> riba berjalan dari kritik moral Makkiyah (QS 30:39), kecaman atas riba Bani Israil (4:161), larangan riba berlipat (3:130), sampai penghapusan total (2:275–279).</p>",
+      "actors": [
+        "Bani Thaqif (Ta'if)",
+        "Bani al-Mughīrah (Makkah)",
+        "ʿAbbās ibn ʿAbd al-Muṭṭalib (disebut menggugurkan riba pada Haji Wadaʿ)",
+        "Rasulullah ﷺ"
+      ],
+      "sources": [
+        [
+          "wahidi",
+          "s.v. QS al-Baqarah [2]: 278–279"
+        ],
+        [
+          "thabari",
+          "tafsir QS 2:275–279"
+        ],
+        [
+          "ibnkatsir",
+          "tafsir QS 2:275–279"
+        ],
+        [
+          "bukhari",
+          "Kitāb al-Tafsīr, bāb tafsir ayat riba (riwayat Ibn ʿAbbās)"
+        ],
+        [
+          "lubab",
+          "s.v. QS al-Baqarah [2]: 278"
+        ]
+      ],
+      "status": "Hasan",
+      "statusNote": "Sabab bersumber dari riwayat tabiin yang saling menguatkan; derajat tiap jalur perlu diverifikasi pada edisi asbāb al-nuzūl yang Anda gunakan."
+    },
+    "macro": "<p><strong>Ekonomi dagang Hijaz.</strong> Kredit berbunga mengikat suku-suku lintas kota. Setelah Fatḥ Makkah, tagihan riba lama berpotensi memicu konflik antar-suku baru, sehingga penghapusan sisa riba juga berfungsi menutup sengketa piutang masa jahiliah.</p><p><strong>Logika bertahap.</strong> Alur dari kritik moral, kecaman historis, larangan praktik yang paling eksploitatif (berlipat ganda), sampai penghapusan total menunjukkan pendekatan tadarruj yang menyiapkan basis etika sebelum norma hukum ditegakkan penuh.</p>",
+    "muna": {
+      "before": "QS 2:261–274 menekankan infak dan sedekah sebagai etika harta; 2:275 menghadirkan antitesisnya, riba, sebagai praktik harta yang eksploitatif.",
+      "after": "QS 2:276–279 melanjutkan: Allah memusnahkan riba dan menyuburkan sedekah, lalu maklumat perang bagi yang tidak meninggalkan sisa riba; 2:282 beralih ke etika pencatatan utang.",
+      "cross": "Tadarruj riba mencakup QS 30:39 (kritik moral Makkiyah), 4:161 (riba Bani Israil), 3:130 (larangan riba berlipat), dan 2:275–279 (penghapusan total)."
+    },
+    "tadarruj": [
+      {
+        "tahap": 1,
+        "ref": "QS. Ar-Rūm [30]: 39",
+        "surah": 30,
+        "a1": 39,
+        "a2": 39,
+        "tempat": "Makkiyah",
+        "ringkas": "Kritik moral: harta yang diberikan sebagai riba agar bertambah pada harta manusia tidak bertambah di sisi Allah; yang bertambah adalah zakat yang dimaksudkan mencari rida-Nya."
+      },
+      {
+        "tahap": 2,
+        "ref": "QS. An-Nisā' [4]: 161",
+        "surah": 4,
+        "a1": 161,
+        "a2": 161,
+        "tempat": "Madaniyah",
+        "ringkas": "Kecaman historis: Bani Israil dilarang memakan riba, tetapi tetap melakukannya dan memakan harta orang dengan cara batil."
+      },
+      {
+        "tahap": 3,
+        "ref": "QS. Āli ʿImrān [3]: 130",
+        "surah": 3,
+        "a1": 130,
+        "a2": 130,
+        "tempat": "Madaniyah",
+        "ringkas": "Larangan riba berlipat ganda (<i>aḍʿāfan muḍāʿafah</i>) disertai perintah bertakwa."
+      },
+      {
+        "tahap": 4,
+        "ref": "QS. Al-Baqarah [2]: 275–279",
+        "surah": 2,
+        "a1": 275,
+        "a2": 279,
+        "tempat": "Madaniyah",
+        "ringkas": "Penghapusan total: jual beli dihalalkan dan riba diharamkan; sisa riba harus ditinggalkan, dan bagi yang menolak ada maklumat perang dari Allah dan Rasul-Nya."
+      }
+    ]
+  },
+  {
+    "id": "an-nur-11",
+    "surah": 24,
+    "surahName": "An-Nur",
+    "surahAr": "النّور",
+    "ayat": "11–16",
+    "a1": 11,
+    "title": "Peristiwa Berita Bohong (Hadits al-Ifk)",
+    "place": "Masjid Nabawi, Madinah",
+    "classic": "Masjid Nabawi, Madinah",
+    "modern": "Masjid Nabawi, Madinah",
+    "ll": [
+      24.4672,
+      39.6111
+    ],
+    "zoom": 13,
+    "phase": "madaniyah",
+    "status": "Madaniyah",
+    "nuzulOrder": 102,
+    "year": "5 H / 627 M",
+    "t": 627.1,
+    "nuzulType": "Sababī (turun terkait peristiwa/pertanyaan)",
+    "themes": [
+      "an-nur",
+      "masjid nabawi, madinah",
+      "peristiwa berita bohong (hadits al-ifk)"
+    ],
+    "arabic": [
+      [
+        11,
+        "اِنَّ الَّذِيْنَ جَاۤءُوْ بِالْاِفْكِ عُصْبَةٌ مِّنْكُمْۗ  لَا تَحْسَبُوْهُ شَرًّا لَّكُمْۗ بَلْ هُوَ خَيْرٌ لَّكُمْۗ لِكُلِّ امْرِئٍ مِّنْهُمْ مَّا اكْتَسَبَ مِنَ الْاِثْمِۚ وَالَّذِيْ تَوَلّٰى كِبْرَهٗ مِنْهُمْ لَهٗ عَذَابٌ عَظِيْمٌ"
+      ],
+      [
+        12,
+        "لَوْلَآ اِذْ سَمِعْتُمُوْهُ ظَنَّ الْمُؤْمِنُوْنَ وَالْمُؤْمِنٰتُ بِاَنْفُسِهِمْ خَيْرًاۙ وَّقَالُوْا هٰذَآ اِفْكٌ مُّبِيْنٌ"
+      ],
+      [
+        13,
+        "لَوْلَا جَاۤءُوْ عَلَيْهِ بِاَرْبَعَةِ شُهَدَاۤءَۚ فَاِذْ لَمْ يَأْتُوْا بِالشُّهَدَاۤءِ فَاُولٰۤىِٕكَ عِنْدَ اللّٰهِ هُمُ الْكٰذِبُوْنَ"
+      ],
+      [
+        14,
+        "وَلَوْلَا فَضْلُ اللّٰهِ عَلَيْكُمْ وَرَحْمَتُهٗ فِى الدُّنْيَا وَالْاٰخِرَةِ لَمَسَّكُمْ فِيْ مَآ اَفَضْتُمْ فِيْهِ عَذَابٌ عَظِيْمٌ "
+      ],
+      [
+        15,
+        "اِذْ تَلَقَّوْنَهٗ بِاَلْسِنَتِكُمْ وَتَقُوْلُوْنَ بِاَفْوَاهِكُمْ مَّا لَيْسَ لَكُمْ بِهٖ عِلْمٌ وَّتَحْسَبُوْنَهٗ هَيِّنًاۙ وَّهُوَ عِنْدَ اللّٰهِ عَظِيْمٌ ۚ"
+      ],
+      [
+        16,
+        "وَلَوْلَآ اِذْ سَمِعْتُمُوْهُ قُلْتُمْ مَّا يَكُوْنُ لَنَآ اَنْ نَّتَكَلَّمَ بِهٰذَاۖ سُبْحٰنَكَ هٰذَا بُهْتَانٌ عَظِيْمٌ"
+      ]
+    ],
+    "tr": "(11) Sesungguhnya orang-orang yang membawa berita bohong itu adalah kelompok di antara kamu (juga). Janganlah kamu mengira bahwa peristiwa itu buruk bagimu, sebaliknya itu baik bagimu. Setiap orang dari mereka akan mendapat balasan dari dosa yang diperbuatnya. Adapun orang yang mengambil peran besar di antara mereka, dia mendapat azab yang sangat berat. (12) Mengapa orang-orang mukmin dan mukminat tidak berbaik sangka terhadap kelompok mereka sendiri, ketika kamu mendengar berita bohong itu, dan berkata, “Ini adalah (berita) bohong yang nyata?” (13) Mengapa mereka (yang menuduh itu) tidak datang membawa empat saksi? Karena tidak membawa saksi-saksi, mereka itu adalah para pendusta dalam pandangan Allah. (14) Seandainya bukan karena karunia Allah dan rahmat-Nya kepadamu di dunia dan di akhirat, niscaya kamu ditimpa azab yang sangat berat disebabkan oleh pembicaraan kamu tentang (berita bohong) itu. (15) (Ingatlah) ketika kamu menerima (berita bohong) itu dari mulut ke mulut; kamu mengatakan dengan mulutmu apa yang tidak kamu ketahui sedikit pun; dan kamu menganggapnya remeh, padahal dalam pandangan Allah itu masalah besar. (16) Mengapa ketika mendengarnya (berita bohong itu), kamu tidak berkata, “Tidak pantas bagi kita membicarakan ini. Maha Suci Engkau. Ini adalah kebohongan yang besar.”",
+    "topo": "Kawasan pusat komunitas Madinah pasca-Ekspedisi Bani Musthaliq.",
+    "routes": [],
+    "micro": {
+      "narrative": "<p>Turun membebaskan Aisyah r.a. dari tuduhan keji yang disebarkan Abdullah bin Ubay pasca-ekspedisi Bani Musthaliq.</p>",
+      "actors": [
+        "Aisyah binti Abi Bakr",
+        "Nabi Muhammad SAW",
+        "Shafwan bin al-Mu'aththal"
+      ],
+      "sources": [
+        [
+          "bukhari",
+          "Kitab al-Maghazi no. 4141"
+        ]
+      ],
+      "status": "Sahih",
+      "statusNote": "Klasifikasi riwayat: Sahih."
+    },
+    "macro": "<p>Munafik Madinah memanfaatkan kerentanan sosial untuk memecah belah kehormatan keluarga Nabi dari dalam.</p>",
+    "muna": {
+      "before": "Didahului hukum qadzaf (tuduhan zina tanpa 4 saksi) pada ayat 4-10.",
+      "after": "Dilanjutkan peringatan keras agar mukmin tidak mudah menyebarkan rumor tanpa tabayyun.",
+      "cross": "Berkorelasi dengan QS. Al-Hujurat [49]: 6 tentang kewajiban verifikasi berita (tabayyun)."
+    }
+  },
+  {
+    "id": "al-mujadilah-1",
+    "surah": 58,
+    "surahName": "Al-Mujadilah",
+    "surahAr": "المجادلة",
+    "ayat": "1–4",
+    "a1": 1,
+    "title": "Gugatan Khaulah binti Tsa'labah (Hukum Zhihar)",
+    "place": "Masjid Nabawi, Madinah",
+    "classic": "Masjid Nabawi, Madinah",
+    "modern": "Masjid Nabawi, Madinah",
+    "ll": [
+      24.4672,
+      39.6111
+    ],
+    "zoom": 13,
+    "phase": "madaniyah",
+    "status": "Madaniyah",
+    "nuzulOrder": 105,
+    "year": "6 H / 628 M",
+    "t": 628.2,
+    "nuzulType": "Sababī (turun terkait peristiwa/pertanyaan)",
+    "themes": [
+      "al-mujadilah",
+      "masjid nabawi, madinah",
+      "gugatan khaulah binti tsa'labah (hukum zhihar)"
+    ],
+    "arabic": [
+      [
+        1,
+        "قَدْ سَمِعَ اللّٰهُ قَوْلَ الَّتِيْ تُجَادِلُكَ فِيْ زَوْجِهَا وَتَشْتَكِيْٓ اِلَى اللّٰهِ  ۖوَاللّٰهُ يَسْمَعُ تَحَاوُرَكُمَاۗ اِنَّ اللّٰهَ سَمِيْعٌۢ بَصِيْرٌ "
+      ],
+      [
+        2,
+        "اَلَّذِيْنَ يُظٰهِرُوْنَ مِنْكُمْ مِّنْ نِّسَاۤىِٕهِمْ مَّا هُنَّ اُمَّهٰتِهِمْۗ اِنْ اُمَّهٰتُهُمْ اِلَّا الّٰۤـِٔيْ وَلَدْنَهُمْۗ وَاِنَّهُمْ لَيَقُوْلُوْنَ مُنْكَرًا مِّنَ الْقَوْلِ وَزُوْرًاۗ وَاِنَّ اللّٰهَ لَعَفُوٌّ غَفُوْرٌ "
+      ],
+      [
+        3,
+        "وَالَّذِيْنَ يُظٰهِرُوْنَ مِنْ نِّسَاۤىِٕهِمْ ثُمَّ يَعُوْدُوْنَ لِمَا قَالُوْا فَتَحْرِيْرُ رَقَبَةٍ مِّنْ قَبْلِ اَنْ يَّتَمَاۤسَّاۗ ذٰلِكُمْ تُوْعَظُوْنَ بِهٖۗ وَاللّٰهُ بِمَا تَعْمَلُوْنَ خَبِيْرٌ "
+      ],
+      [
+        4,
+        "فَمَنْ لَّمْ يَجِدْ فَصِيَامُ شَهْرَيْنِ مُتَتَابِعَيْنِ مِنْ قَبْلِ اَنْ يَّتَمَاۤسَّاۗ فَمَنْ لَّمْ يَسْتَطِعْ فَاِطْعَامُ سِتِّيْنَ مِسْكِيْنًاۗ ذٰلِكَ لِتُؤْمِنُوْا بِاللّٰهِ وَرَسُوْلِهٖۗ وَتِلْكَ حُدُوْدُ اللّٰهِ ۗوَلِلْكٰفِرِيْنَ عَذَابٌ اَلِيْمٌ "
+      ]
+    ],
+    "tr": "(1) Sungguh, Allah telah mendengar ucapan wanita yang mengajukan gugatan kepadamu (Nabi Muhammad) tentang suaminya dan mengadukan kepada Allah, padahal Allah mendengar percakapan kamu berdua. Sesungguhnya Allah Maha Mendengar lagi Maha Melihat. (2) Orang-orang yang menzihar istrinya (menganggapnya sebagai ibu) di antara kamu, istri mereka itu bukanlah ibunya. Ibu-ibu mereka tidak lain hanyalah perempuan yang melahirkannya. Sesungguhnya mereka benar-benar telah mengucapkan suatu perkataan yang mungkar dan dusta. Sesungguhnya Allah benar-benar Maha Pemaaf lagi Maha Pengampun. (3) Orang-orang yang menzihar istrinya kemudian menarik kembali apa yang telah mereka ucapkan wajibmemerdekakan seorang budak sebelum kedua suami istri itu berhubungan badan. Demikianlah yang diajarkan kepadamu. Allah Maha Teliti terhadap apa yang kamu kerjakan. (4) Siapa yang tidak mendapatkan (hamba sahaya) wajib berpuasa dua bulan berturut-turut sebelum keduanya berhubungan badan. Akan tetapi, siapa yang tidak mampu, (wajib) memberi makan enam puluh orang miskin. Demikianlah agar kamu beriman kepada Allah dan Rasul-Nya. Itulah ketentuan-ketentuan Allah. Orang-orang kafir mendapat azab yang pedih.",
+    "topo": "Ruang dialog langsung antara warga Madinah dan Rasulullah di kompleks Masjid Nabawi.",
+    "routes": [],
+    "micro": {
+      "narrative": "<p>Khaulah binti Tsa'labah mengadukan suaminya Aus bin ash-Shamit yang menjatuhkan zhihar, lalu Allah menurunkan solusi kafarat yang membatalkan tradisi talak selamanya ala Jahiliyah.</p>",
+      "actors": [
+        "Khaulah binti Tsa'labah",
+        "Aus bin ash-Shamit",
+        "Nabi Muhammad SAW"
+      ],
+      "sources": [
+        [
+          "lubab",
+          "Bab Surah al-Mujadilah"
+        ]
+      ],
+      "status": "Sahih",
+      "statusNote": "Klasifikasi riwayat: Sahih."
+    },
+    "macro": "<p>Praktik zhihar (menyamakan punggung istri dengan ibu) pada masyarakat Arab pra-Islam menggantung status perempuan tanpa hak cerai maupun nafkah.</p>",
+    "muna": {
+      "before": "Menjadi pembuka Surah al-Mujadilah yang langsung merespons dialog keluhan seorang perempuan.",
+      "after": "Dilanjutkan ancaman bagi pihak yang menentang batas-batas hukum Allah (ayat 5-6).",
+      "cross": "Sejalan dengan semangat perlindungan hak perempuan dalam QS. An-Nisa' [4]: 19."
+    }
+  },
+  {
+    "id": "al-hasyr-7",
+    "surah": 59,
+    "surahName": "Al-Hasyr",
+    "surahAr": "الحشر",
+    "ayat": "7",
+    "a1": 7,
+    "title": "Prinsip Distribusi Kekayaan Fai' Bani Nadhir",
+    "place": "Perkampungan Bani Nadhir, Madinah",
+    "classic": "Perkampungan Bani Nadhir, Madinah",
+    "modern": "Perkampungan Bani Nadhir, Madinah",
+    "ll": [
+      24.441,
+      39.634
+    ],
+    "zoom": 13,
+    "phase": "madaniyah",
+    "status": "Madaniyah",
+    "nuzulOrder": 101,
+    "year": "4 H / 625 M",
+    "t": 625.8,
+    "nuzulType": "Sababī (turun terkait peristiwa/pertanyaan)",
+    "themes": [
+      "al-hasyr",
+      "perkampungan bani nadhir, madinah",
+      "prinsip distribusi kekayaan fai' bani nadhir"
+    ],
+    "arabic": [
+      [
+        7,
+        "مَآ اَفَاۤءَ اللّٰهُ عَلٰى رَسُوْلِهٖ مِنْ اَهْلِ الْقُرٰى فَلِلّٰهِ وَلِلرَّسُوْلِ وَلِذِى الْقُرْبٰى وَالْيَتٰمٰى وَالْمَسٰكِيْنِ وَابْنِ السَّبِيْلِۙ كَيْ لَا يَكُوْنَ دُوْلَةً ۢ بَيْنَ الْاَغْنِيَاۤءِ مِنْكُمْۗ وَمَآ اٰتٰىكُمُ الرَّسُوْلُ فَخُذُوْهُ وَمَا نَهٰىكُمْ عَنْهُ فَانْتَهُوْاۚ وَاتَّقُوا اللّٰهَ ۗاِنَّ اللّٰهَ شَدِيْدُ الْعِقَابِۘ "
+      ]
+    ],
+    "tr": "Apa saja (harta yang diperoleh tanpa peperangan) yang dianugerahkan Allah kepada Rasul-Nya dari penduduk beberapa negeri adalah untuk Allah, Rasul, kerabat (Rasul), anak yatim, orang miskin, dan orang yang dalam perjalanan. (Demikian) agar harta itu tidak hanya beredar di antara orang-orang kaya saja di antara kamu. Apa yang diberikan Rasul kepadamu terimalah. Apa yang dilarangnya bagimu tinggalkanlah. Bertakwalah kepada Allah. Sesungguhnya Allah sangat keras hukuman-Nya.",
+    "topo": "Lahan pertanian subur di tenggara Madinah yang ditinggalkan Bani Nadhir tanpa pertempuran.",
+    "routes": [],
+    "micro": {
+      "narrative": "<p>Harta rampasan tanpa perang (fai') dari Bani Nadhir ditetapkan untuk kepentingan publik, kerabat, yatim, miskin, dan ibnu sabil agar harta tidak hanya berputar di kalangan orang kaya.</p>",
+      "actors": [
+        "Nabi Muhammad SAW",
+        "Kaum Muhajirin",
+        "Kaum Anshar"
+      ],
+      "sources": [
+        [
+          "lubab",
+          "Bab Surah al-Hasyr"
+        ]
+      ],
+      "status": "Sahih",
+      "statusNote": "Klasifikasi riwayat: Sahih."
+    },
+    "macro": "<p>Struktur ekonomi Madinah pasca-hijrah menghadapi ketimpangan antara Muhajirin yang kehilangan aset di Makkah dan elit pemilik modal lokal.</p>",
+    "muna": {
+      "before": "Melanjutkan penjelasan ayat 6 bahwa harta fai' diperoleh tanpa mengerahkan kuda maupun unta.",
+      "after": "Dilanjutkan pujian terhadap solidaritas (itsar) kaum Anshar kepada Muhajirin pada ayat 8-9.",
+      "cross": "Senada dengan prinsip pemerataan distribusi pangan dan logistik dalam QS. Yusuf [12]: 59-62."
+    }
+  },
+  {
+    "id": "al-baqarah-89",
+    "surah": 2,
+    "surahName": "Al-Baqarah",
+    "surahAr": "البقرة",
+    "ayat": "89",
+    "a1": 89,
+    "title": "Pengakuan Kaum Anshar: Ancaman Yahudi Madinah akan Nabi Akhir Zaman",
+    "place": "Madinah (permukiman Yahudi dan Anshar)",
+    "classic": "Madinah (permukiman Yahudi dan Anshar)",
+    "modern": "Madinah (permukiman Yahudi dan Anshar)",
+    "ll": [
+      24.4672,
+      39.6111
+    ],
+    "zoom": 13,
+    "phase": "madaniyah",
+    "status": "Madaniyah",
+    "nuzulOrder": 87,
+    "year": "Periode Madinah (awal; perkiraan)",
+    "t": 623.5,
+    "nuzulType": "Sababī (turun terkait peristiwa/pertanyaan)",
+    "themes": [
+      "al-baqarah",
+      "madinah (permukiman yahudi dan anshar)",
+      "pengakuan kaum anshar: ancaman yahudi madinah akan nabi akhir zaman"
+    ],
+    "arabic": [
+      [
+        89,
+        "وَلَمَّا جَاۤءَهُمْ كِتٰبٌ مِّنْ عِنْدِ اللّٰهِ مُصَدِّقٌ لِّمَا مَعَهُمْۙ وَكَانُوْا مِنْ قَبْلُ يَسْتَفْتِحُوْنَ عَلَى الَّذِيْنَ كَفَرُوْاۚ فَلَمَّا جَاۤءَهُمْ مَّا عَرَفُوْا كَفَرُوْا بِهٖ ۖ فَلَعْنَةُ اللّٰهِ عَلَى الْكٰفِرِيْنَ "
+      ]
+    ],
+    "tr": "Setelah sampai kepada mereka Kitab (Al-Qur’an) dari Allah yang membenarkan apa yang ada pada mereka, sedangkan sebelumnya mereka memohon kemenangan atas orang-orang kafir, ternyata setelah sampai kepada mereka apa yang telah mereka ketahui itu, mereka mengingkarinya. Maka, laknat Allahlah terhadap orang-orang yang ingkar.",
+    "topo": "Oasis Madinah dengan benteng-benteng dan perkebunan kurma milik suku Yahudi (Bani Qainuqa‘, Nadhir, Quraizhah) berdampingan dengan kampung Aus dan Khazraj.",
+    "routes": [],
+    "micro": {
+      "narrative": "<p>Ibn Isḥāq meriwayatkan dari ‘Āṣim ibn ‘Umar ibn Qatādah, dari sejumlah tokoh kaumnya (Anshar): salah satu hal yang mendorong mereka menerima Islam, di samping rahmat dan hidayah Allah, ialah apa yang mereka dengar dari kaum Yahudi. Mereka sendiri musyrik penyembah berhala, sedangkan Yahudi adalah Ahli Kitab yang berilmu. Bila terjadi perselisihan, Yahudi mengancam bahwa zaman seorang nabi yang akan diutus sudah dekat dan mereka akan membunuh kaum Anshar bersamanya seperti kaum ‘Ād dan Iram. Ketika Allah mengutus Rasul-Nya, Anshar menyambutnya, sedangkan Yahudi mengingkarinya; tentang mereka itulah turun ayat-ayat dari surah al-Baqarah, antara lain QS 2:89. Penulis menilai riwayat ini hasan karena Ibn Isḥāq menyatakan penerimaan langsung (taḥdīts).</p>",
+      "actors": [
+        "Kaum Anshar (Aus dan Khazraj)",
+        "Yahudi Madinah",
+        "‘Āṣim ibn ‘Umar ibn Qatādah (perawi)",
+        "Ibn Isḥāq (perawi)"
+      ],
+      "sources": [
+        [
+          "musnad",
+          "Surah Al-Baqarah ayat 89 (hal. PDF 19–20)"
+        ]
+      ],
+      "status": "Hasan",
+      "statusNote": "Klasifikasi riwayat: Hasan."
+    },
+    "macro": "<p>Kehadiran komunitas Yahudi yang menguasai tradisi kitab di Madinah membentuk horizon eskatologis yang dikenal suku-suku Arab. Janji tentang nabi yang akan datang dipakai Yahudi sebagai alat tekan dalam persaingan antarsuku; setelah kenabian terwujud di luar kelompok mereka, sebagian menolaknya. Ayat ini mencatat penolakan tersebut sebagai sikap yang telah mereka kenal kebenarannya.</p>",
+    "muna": {
+      "before": "QS 2:83–88 menyoroti perjanjian dan pembangkangan Bani Israil; QS 2:89 melanjutkannya dengan penolakan mereka terhadap kitab yang membenarkan apa yang ada pada mereka.",
+      "after": "QS 2:90 menjelaskan akar penolakan itu sebagai kedengkian karena karunia Allah diberikan kepada pihak lain.",
+      "cross": "Berkorelasi dengan QS al-Baqarah [2]: 146 tentang Ahli Kitab yang mengenal Nabi sebagaimana mengenal anak-anak mereka."
+    }
+  },
+  {
+    "id": "al-baqarah-158",
+    "surah": 2,
+    "surahName": "Al-Baqarah",
+    "surahAr": "البقرة",
+    "ayat": "158",
+    "a1": 158,
+    "title": "Sa‘i antara Shafa dan Marwah: Keraguan Kaum Anshar",
+    "place": "Bukit Shafa–Marwah, Masjidil Haram, Makkah",
+    "classic": "Bukit Shafa–Marwah, Masjidil Haram, Makkah",
+    "modern": "Bukit Shafa–Marwah, Masjidil Haram, Makkah",
+    "ll": [
+      21.4238,
+      39.8275
+    ],
+    "zoom": 13,
+    "phase": "madaniyah",
+    "status": "Madaniyah",
+    "nuzulOrder": 87,
+    "year": "Periode Madinah (awal; perkiraan)",
+    "t": 624.0,
+    "nuzulType": "Sababī (turun terkait peristiwa/pertanyaan)",
+    "themes": [
+      "al-baqarah",
+      "bukit shafa–marwah, masjidil haram, makkah",
+      "sa‘i antara shafa dan marwah: keraguan kaum anshar"
+    ],
+    "arabic": [
+      [
+        158,
+        "۞ اِنَّ الصَّفَا وَالْمَرْوَةَ مِنْ شَعَاۤىِٕرِ اللّٰهِ ۚ فَمَنْ حَجَّ الْبَيْتَ اَوِ اعْتَمَرَ فَلَا جُنَاحَ عَلَيْهِ اَنْ يَّطَّوَّفَ بِهِمَا ۗ وَمَنْ تَطَوَّعَ خَيْرًاۙ فَاِنَّ اللّٰهَ شَاكِرٌ عَلِيْمٌ "
+      ]
+    ],
+    "tr": "Sesungguhnya Safa dan Marwah merupakan sebagian syiar (agama) Allah. Maka, siapa beribadah haji ke Baitullah atau berumrah, tidak ada dosa baginya mengerjakan sai antara keduanya. Siapa yang dengan kerelaan hati mengerjakan kebajikan, maka sesungguhnya Allah Maha Mensyukuri, lagi Maha Mengetahui.",
+    "topo": "Dua bukit batu rendah di sisi Masjidil Haram (kini dalam bangunan al-Mas‘ā), berjarak sekitar 400 m; koordinat adalah titik tengah perkiraan kedua bukit.",
+    "routes": [],
+    "micro": {
+      "narrative": "<p>Dalam riwayat al-Bukhārī dari ‘Urwah, ia bertanya kepada ‘Ā’isyah tentang makna “tidak ada dosa” untuk ber-ṭawāf di antara Shafa dan Marwah. ‘Ā’isyah menjawab bahwa ayat itu diturunkan terkait kaum Anshar yang pada masa Jahiliah berihlal untuk berhala Manāt di al-Mushallal sehingga merasa berat bersa‘i di antara keduanya. Setelah masuk Islam mereka bertanya kepada Rasulullah ﷺ, lalu turun QS 2:158. ‘Ā’isyah menegaskan bahwa Nabi telah menetapkan sa‘i sehingga tidak seorang pun boleh meninggalkannya. Abū Bakr ibn ‘Abd al-Raḥmān menambahkan bahwa ayat ini mencakup dua kelompok: mereka yang enggan bersa‘i karena berhala dan mereka yang bersa‘i lalu merasa berdosa setelah Islam. Anas ibn Mālik meriwayatkan bahwa para sahabat menganggap sa‘i sebagai urusan Jahiliah sehingga mereka menahan diri hingga ayat ini turun. Riwayat-riwayat ini sahih dan dikeluarkan antara lain oleh al-Bukhārī, Muslim, dan al-Tirmidzī; penulis menyimpulkan ayat ini mencakup seluruh kelompok tersebut.</p>",
+      "actors": [
+        "‘Ā’isyah binti Abī Bakr",
+        "‘Urwah ibn al-Zubayr",
+        "Abū Bakr ibn ‘Abd al-Raḥmān",
+        "Anas ibn Mālik",
+        "Kaum Anshar",
+        "Nabi Muhammad ﷺ"
+      ],
+      "sources": [
+        [
+          "musnad",
+          "Surah Al-Baqarah ayat 158 (hal. PDF 27–28)"
+        ]
+      ],
+      "status": "Sahih",
+      "statusNote": "Klasifikasi riwayat: Sahih."
+    },
+    "macro": "<p>Ritus haji Jahiliah telah dibentuk ulang oleh praktik berhala setempat: Manāt di al-Mushallal bagi Anshar, sementara berhala di Shafa dan Marwah bagi sebagian suku Makkah. Ayat ini menegaskan bahwa kedua bukit merupakan syi‘ār Allah, sehingga ritus Ibrahimi dipulihkan dan dilepaskan dari konotasi paganisme.</p>",
+    "muna": {
+      "before": "QS 2:153–157 menekankan sabar dan ujian; QS 2:158 mengaitkan ujian itu dengan teladan Hājar yang bersa‘i antara Shafa dan Marwah.",
+      "after": "QS 2:159–162 beralih pada ancaman bagi penyembunyi keterangan dan petunjuk.",
+      "cross": "Berkorelasi dengan QS al-Ḥajj [22]: 32 tentang pengagungan syi‘ār Allah."
+    }
+  },
+  {
+    "id": "an-nisa-83",
+    "surah": 4,
+    "surahName": "An-Nisa'",
+    "surahAr": "النساۤء",
+    "ayat": "83",
+    "a1": 83,
+    "title": "Isu Talak Nabi dan Kewajiban Merujuk Ulil Amri (QS. An-Nisa: 83)",
+    "place": "Masyrubah (ruang atas) Nabi dan Masjid Nabawi, Madinah",
+    "classic": "Masyrubah (ruang atas) Nabi dan Masjid Nabawi, Madinah",
+    "modern": "Masyrubah (ruang atas) Nabi dan Masjid Nabawi, Madinah",
+    "ll": [
+      24.4672,
+      39.6111
+    ],
+    "zoom": 13,
+    "phase": "madaniyah",
+    "status": "Madaniyah",
+    "nuzulOrder": 92,
+    "year": "Periode Madinah (tidak dirinci)",
+    "t": 630.0,
+    "nuzulType": "Sababī (turun terkait peristiwa/pertanyaan)",
+    "themes": [
+      "an-nisa'",
+      "masyrubah (ruang atas) nabi dan masjid nabawi, madinah",
+      "isu talak nabi dan kewajiban merujuk ulil amri (qs. an-nisa: 83)"
+    ],
+    "arabic": [
+      [
+        83,
+        "وَاِذَا جَاۤءَهُمْ اَمْرٌ مِّنَ الْاَمْنِ اَوِ الْخَوْفِ اَذَاعُوْا بِهٖ ۗ وَلَوْ رَدُّوْهُ اِلَى الرَّسُوْلِ وَاِلٰٓى اُولِى الْاَمْرِ مِنْهُمْ لَعَلِمَهُ الَّذِيْنَ يَسْتَنْۢبِطُوْنَهٗ مِنْهُمْ ۗ وَلَوْلَا فَضْلُ اللّٰهِ عَلَيْكُمْ وَرَحْمَتُهٗ لَاتَّبَعْتُمُ الشَّيْطٰنَ اِلَّا قَلِيْلًا "
+      ]
+    ],
+    "tr": "Apabila datang kepada mereka suatu berita tentang keamanan (kemenangan) atau ketakutan (kekalahan), mereka menyebarluaskannya. Padahal, seandainya mereka menyerahkannya kepada Rasul dan ululamri (pemegang kekuasaan) di antara mereka, tentulah orang-orang yang ingin mengetahui kebenarannya (akan dapat) mengetahuinya (secara resmi) dari mereka (Rasul dan ululamri). Sekiranya bukan karena karunia dan rahmat Allah kepadamu, tentulah engkau mengikuti setan, kecuali sebagian kecil saja (di antara kamu).",
+    "topo": "Ruang atas sederhana di samping Masjid Nabawi dengan tikar pelepah dan sedikit gandum; tangga dari batang kurma.",
+    "routes": [],
+    "micro": {
+      "narrative": "<p>Dalam riwayat Muslim dari ‘Abdullāh ibn ‘Abbās, ‘Umar ibn al-Khaṭṭāb mengisahkan bahwa ketika Nabi ﷺ menjauhi istri-istrinya, ia memasuki masjid dan mendapati orang-orang menggumamkan desas-desus bahwa Nabi telah menceraikan istri-istrinya. ‘Umar menemui ‘Ā’isyah dan Ḥafṣah, lalu menemui Nabi di ruang atas. Ia melihat tikar telah membekas di lambung beliau dan isi ruangan yang amat sederhana. Setelah Nabi menegaskan bahwa beliau tidak menceraikan mereka, ‘Umar bertanya apakah ia boleh mengabarkannya kepada orang-orang. Nabi mengizinkan, dan ia berseru di pintu masjid bahwa Rasulullah ﷺ tidak menceraikan istri-istrinya. Turunlah QS 4:83. ‘Umar berkata bahwa dialah yang meng-istinbāṭ kabar itu. Rangkaian riwayat yang sama menyebut turunnya ayat takhyīr.</p>",
+      "actors": [
+        "‘Umar ibn al-Khaṭṭāb",
+        "‘Abdullāh ibn ‘Abbās (perawi)",
+        "‘Ā’isyah binti Abī Bakr",
+        "Ḥafṣah binti ‘Umar",
+        "Rabāḥ (pelayan Nabi)",
+        "Nabi Muhammad ﷺ"
+      ],
+      "sources": [
+        [
+          "musnad",
+          "Surah An-Nisa ayat 83 (hal. PDF 80–81)"
+        ]
+      ],
+      "status": "Sahih",
+      "statusNote": "Klasifikasi riwayat: Sahih."
+    },
+    "macro": "<p>Desas-desus tentang rumah tangga Nabi cepat menyebar di komunitas yang sensitif secara politik di Madinah. Ayat ini menetapkan etika informasi: kabar tentang keamanan atau ketakutan tidak disebarkan sebelum dikembalikan kepada Rasul dan ulil amri yang mampu meng-istinbāṭ-nya.</p>",
+    "muna": {
+      "before": "QS 4:81–82 membahas orang-orang munafik yang berpura-pura taat lalu berbalik, dan ajakan men-tadabbur-i Al-Qur’an.",
+      "after": "QS 4:84 memerintahkan Nabi berjuang dan menggerakkan kaum mukminin.",
+      "cross": "Berkorelasi dengan QS al-Ḥujurāt [49]: 6 tentang kewajiban tabayyun atas berita."
+    }
+  },
+  {
+    "id": "an-nisa-94",
+    "surah": 4,
+    "surahName": "An-Nisa'",
+    "surahAr": "النساۤء",
+    "ayat": "94",
+    "a1": 94,
+    "title": "Pembunuhan Pengucap Salam dan Perintah Tabayyun",
+    "place": "Idam (pinggiran Madinah), pasukan sariyah kaum Muslimin",
+    "classic": "Idam (pinggiran Madinah), pasukan sariyah kaum Muslimin",
+    "modern": "Idam (pinggiran Madinah), pasukan sariyah kaum Muslimin",
+    "ll": [
+      24.4672,
+      39.6111
+    ],
+    "zoom": 13,
+    "phase": "madaniyah",
+    "status": "Madaniyah",
+    "nuzulOrder": 92,
+    "year": "Periode Madinah (tidak dirinci)",
+    "t": 628.0,
+    "nuzulType": "Sababī (turun terkait peristiwa/pertanyaan)",
+    "themes": [
+      "an-nisa'",
+      "idam (pinggiran madinah), pasukan sariyah kaum muslimin",
+      "pembunuhan pengucap salam dan perintah tabayyun"
+    ],
+    "arabic": [
+      [
+        94,
+        "يٰٓاَيُّهَا الَّذِيْنَ اٰمَنُوْٓا اِذَا ضَرَبْتُمْ فِيْ سَبِيْلِ اللّٰهِ فَتَبَيَّنُوْا وَلَا تَقُوْلُوْا لِمَنْ اَلْقٰىٓ اِلَيْكُمُ السَّلٰمَ لَسْتَ مُؤْمِنًاۚ تَبْتَغُوْنَ عَرَضَ الْحَيٰوةِ الدُّنْيَا ۖفَعِنْدَ اللّٰهِ مَغَانِمُ كَثِيْرَةٌ ۗ كَذٰلِكَ كُنْتُمْ مِّنْ قَبْلُ فَمَنَّ اللّٰهُ عَلَيْكُمْ فَتَبَيَّنُوْاۗ اِنَّ اللّٰهَ كَانَ بِمَا تَعْمَلُوْنَ خَبِيْرًا"
+      ]
+    ],
+    "tr": "Wahai orang-orang yang beriman, apabila kamu pergi (berperang) di jalan Allah, bertabayunlah (carilah kejelasan) dan janganlah kamu mengatakan kepada orang yang mengucapkan salam kepadamu, “Kamu bukan seorang mukmin,” (lalu kamu membunuhnya) dengan maksud mencari harta benda kehidupan dunia karena di sisi Allah ada harta yang banyak. Demikianlah keadaan kamu dahulu, lalu Allah menganugerahkan nikmat-Nya kepadamu, maka telitilah. Sesungguhnya Allah Maha Mengetahui apa yang kamu kerjakan.",
+    "topo": "Koordinat adalah titik default Madinah; lokasi kejadian (Idam) tidak dipetakan secara spesifik.",
+    "routes": [],
+    "micro": {
+      "narrative": "<p>Dalam riwayat al-Bukhārī dari Ibn ‘Abbās, seorang lelaki sedang bersama kambing-kambingnya ketika pasukan Muslim menyusulnya. Ia mengucapkan “as-salāmu ‘alaykum”, tetapi mereka membunuhnya dan mengambil kambingnya, lalu turun QS 4:94 hingga frasa “’araḍ al-ḥayāh al-dunyā”, yang oleh Ibn ‘Abbās ditafsirkan sebagai harta rampasan itu. Riwayat al-Tirmidzī, Aḥmad, dan al-Ḥākim menyebut korban dari Bani Sulaim. Riwayat Aḥmad dari ‘Abdullāh ibn Abī Ḥadrad menyebut pembunuhnya Muḥallim ibn Jatstsāmah dalam ekspedisi ke Iḍam; penulis menilainya hasan li-ghayrih. Riwayat al-Bazzār yang menyebut al-Miqdād sebagai pembunuh dinilai penulis tidak sahih.</p>",
+      "actors": [
+        "‘Abdullāh ibn ‘Abbās (perawi)",
+        "Muḥallim ibn Jatstsāmah",
+        "Abū Qatādah al-Ḥārits ibn Rib‘ī",
+        "‘Abdullāh ibn Abī Ḥadrad",
+        "Pasukan Muslim",
+        "Nabi Muhammad ﷺ"
+      ],
+      "sources": [
+        [
+          "musnad",
+          "Surah An-Nisa ayat 94 (hal. PDF 82–83)"
+        ]
+      ],
+      "status": "Sahih",
+      "statusNote": "Klasifikasi riwayat: Sahih."
+    },
+    "macro": "<p>Di tengah situasi perang dan ekspedisi, pasukan Muslim menghadapi persoalan identitas dan keselamatan orang yang tidak dikenal. Ayat ini menetapkan bahwa ucapan salam sebagai tanda keislaman wajib diverifikasi lebih dahulu dan tidak boleh dikalahkan oleh nafsu rampasan perang.</p>",
+    "muna": {
+      "before": "QS 4:92–93 mengatur diyat dan ancaman bagi pembunuhan mukmin secara sengaja.",
+      "after": "QS 4:95 menyatakan ketidaksamaan antara orang duduk dan mujahid.",
+      "cross": "Berkorelasi dengan QS al-Mā’idah [5]: 32 tentang kesucian jiwa dan QS al-Ḥujurāt [49]: 6 tentang tabayyun."
+    }
+  }
+]
