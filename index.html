@@ -328,7 +328,7 @@
 </main>
 
 <footer class="shrink-0 px-3 py-1 border-t hairline bg-parch-50 text-[10.5px] text-sand-600 text-center truncate">
-  Data Asbāb al-Nuzūl bersumber dari <a href="https://quranpedia.net" target="_blank" rel="noopener noreferrer" class="underline decoration-dotted underline-offset-2 hover:text-emer-700">Quranpedia.net</a> (dump 2026-08-10).
+  Data Asbāb al-Nuzūl bersumber dari <a href="https://quranpedia.net" target="_blank" rel="noopener noreferrer" class="underline decoration-dotted underline-offset-2 hover:text-emer-700">Quranpedia.net</a> (dump 2026-08-10) dan <a href="https://shamela.ws/book/2247" target="_blank" rel="noopener noreferrer" class="underline decoration-dotted underline-offset-2 hover:text-emer-700">al-Maktabah al-Shāmilah</a> (Lubāb al-Nuqūl).
 </footer>
 
 <!-- ===================== MOBILE BOTTOM NAV ===================== -->
@@ -1216,9 +1216,10 @@ document.getElementById('ayatRange').addEventListener('keydown', ev => { if (ev.
 const ASBAB = { data:null, idx:new Map(), byId:new Map(), bySurah:new Map(), promise:null };
 const ASBAB_LABEL = {
   2919:{ short:'al-Wāḥidī', sub:'al-Wāḥidī, Asbāb Nuzūl al-Qurʾān — riwayat klasik' },
+  2247:{ short:'al-Suyūṭī', sub:'al-Suyūṭī, Lubāb al-Nuqūl fī Asbāb al-Nuzūl — ringkasan riwayat dengan catatan status sanad; teks dari al-Maktabah al-Shāmilah' },
   460: { short:'al-Muzaynī', sub:'al-Muzaynī, al-Muḥarrar fī Asbāb Nuzūl al-Qurʾān — kajian takhrīj dan kritik sanad' }
 };
-const ASBAB_ORDER = [2919, 460], ASBAB_CAP = 8, ASBAB_BADGE_CAP = 30;
+const ASBAB_ORDER = [2919, 2247, 460], ASBAB_CAP = 8, ASBAB_BADGE_CAP = 30;
 
 function loadAsbabBooks(){
   if (ASBAB.promise) return ASBAB.promise;
@@ -1251,7 +1252,7 @@ function ayatNumsOf(e){
   return [...out];
 }
 function asbabFor(surah, nums){
-  const seen = new Set(), out = { 2919:[], 460:[] };
+  const seen = new Set(), out = { 2919:[], 2247:[], 460:[] };
   nums.forEach(a => (ASBAB.idx.get(surah + ':' + a) || []).forEach(en => {
     if (seen.has(en.id)) return; seen.add(en.id); out[en.book_id].push(en);
   }));
@@ -1263,6 +1264,10 @@ function chicagoAsbab(en){
   const ed = c.editor ? `, ed. ${c.editor}` : '';
   const edn = c.edition ? ', 1st ed.' : '';   // dataset 460: "Cetakan pertama"
   const vol = c.volumes && c.volumes > 1 ? `, vol. ${en.part}` : '';
+  if (en.shamela_url){   // Lubāb al-Nuqūl: tanpa tahun terbit; halaman = edisi cetak menurut Syamilah
+    const pg = en.page_end && en.page_end !== en.page ? `${en.page}–${en.page_end}` : en.page;
+    return `${c.author}, ${c.title}${ed} (${c.place}: ${c.publisher}, t.t.), ${pg}, pada QS ${en.surah}:${asbabRange(en)}, diakses melalui al-Maktabah al-Shāmilah, ${en.shamela_url}.`;
+  }
   return `${c.author}, ${c.title}${ed}${edn}${vol} (${c.place}: ${c.publisher}, ${c.year_hijri} H/${c.year_ce} M), ${en.page}, pada QS ${en.surah}:${asbabRange(en)}. Penomoran juz (${en.part}) dan halaman mengikuti edisi digital Quranpedia.net (dump ${ASBAB.data.source.dump_version}).`;
 }
 async function copyText(text){
@@ -1279,7 +1284,9 @@ async function copyText(text){
 function asbabEntryHtml(en){
   return `<article class="asb-entry rounded-xl border hairline bg-white/70 p-3">
     <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
-      <div class="text-[11px] font-mono text-sand-600">Juz ${esc(en.part)} · hlm. ${esc(en.page)} <span class="text-sand-600/80">(edisi digital Quranpedia.net)</span> · QS ${en.surah}:${asbabRange(en)}</div>
+      <div class="text-[11px] font-mono text-sand-600">${en.shamela_url
+        ? `hlm. ${esc(en.page)}${en.page_end && en.page_end !== en.page ? '–' + esc(en.page_end) : ''} · QS ${en.surah}:${asbabRange(en)} · <a href="${esc(en.shamela_url)}" target="_blank" rel="noopener noreferrer" class="underline decoration-dotted underline-offset-2 text-emer-700 hover:text-emer-800">buka di Syamilah ↗</a>`
+        : `Juz ${esc(en.part)} · hlm. ${esc(en.page)} <span class="text-sand-600/80">(edisi digital Quranpedia.net)</span> · QS ${en.surah}:${asbabRange(en)}`}</div>
       <button class="asb-copy text-[11px] font-semibold px-2 py-1 rounded-full border hairline bg-white/80 text-emer-700 hover:border-gold-500" data-id="${en.id}">Salin Sitasi (Chicago 16th)</button>
     </div>
     <div class="asbab-ar" dir="rtl" lang="ar">${en.arabic_html}</div>
@@ -1303,7 +1310,7 @@ function asbabBooksOfAyat(surah, a){
 }
 function asbabSurahBadge(n){
   const set = ASBAB.bySurah.get(n); if (!set) return '';
-  return `<span class="inline-block mt-1.5 ml-1.5 text-[10.5px] font-semibold px-1.5 py-0.5 rounded border hairline bg-parch-100 text-gold-600" title="Asbāb al-Nuzūl: al-Wāḥidī / al-Muzaynī">Asbāb al-Nuzūl · ${set.size} ayat</span>`;
+  return `<span class="inline-block mt-1.5 ml-1.5 text-[10.5px] font-semibold px-1.5 py-0.5 rounded border hairline bg-parch-100 text-gold-600" title="Asbāb al-Nuzūl: al-Wāḥidī / al-Suyūṭī / al-Muzaynī">Asbāb al-Nuzūl · ${set.size} ayat</span>`;
 }
 async function fillAsbab(e){
   const isSr = String(e.id).startsWith('sr-');
@@ -1329,9 +1336,9 @@ async function fillAsbab(e){
   }
   if (!box) return;
   const g = asbabFor(e.surah, nums);
-  if (!g[2919].length && !g[460].length){ box.innerHTML = ''; return; }
+  if (!ASBAB_ORDER.some(b => g[b].length)){ box.innerHTML = ''; return; }
   box.innerHTML = '<div class="kicker text-sand-600 mb-1.5">Teks Primer Kitab (Asbāb al-Nuzūl)</div>' + asbabPanelHtml(g) +
-    '<p class="text-[10.5px] text-sand-600 mt-2">Teks Arab ditampilkan utuh dari dataset Quranpedia.net (dump ' + esc(d.source.dump_version) + '). Penomoran juz dan halaman mengikuti edisi digital tersebut.</p>';
+    '<p class="text-[10.5px] text-sand-600 mt-2">Teks Arab ditampilkan utuh. al-Wāḥidī dan al-Muzaynī dari dataset Quranpedia.net (dump ' + esc(d.source.dump_version) + '; juz dan halaman mengikuti edisi digital tersebut). al-Suyūṭī dari al-Maktabah al-Shāmilah (halaman mengikuti edisi cetak); pencocokan ke ayat dilakukan otomatis dan perlu diverifikasi.</p>';
 }
 function openAsbabModal(sn, a){
   let m = document.getElementById('asbabModal');
