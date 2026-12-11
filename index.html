@@ -3,13 +3,13 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-<title>Asbabun Nuzul Geohistorical Sandbox</title>
+<title>Atlas Geohistoris Asbāb al-Nuzūl</title>
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230F4C3A'/%3E%3Cpath d='M32 14c-5-4-12-5-19-4v38c7-1 14 0 19 4 5-4 12-5 19-4V10c-7-1-14 0-19 4Z' fill='%23F5EDDB'/%3E%3Cpath d='M32 14v38' stroke='%230F4C3A' stroke-width='2.5'/%3E%3Ccircle cx='42' cy='27' r='4.5' fill='%23B8893A'/%3E%3Cpath d='M42 31.5V38' stroke='%23B8893A' stroke-width='2.5' stroke-linecap='round'/%3E%3C/svg%3E" />
 <meta name="description" content="Platform riset & edukasi Ilmu Al-Qur'an dan Tafsir: visualisasi Sabab al-Nuzul di atas peta topografi Hijaz secara kronologis dan geografis." />
 
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=JetBrains+Mono:wght@400;500;600&family=Poppins:wght@400;500;600;700;800&family=Crimson+Pro:wght@500;600;700&display=swap" rel="stylesheet" />
 
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
@@ -23,13 +23,14 @@
   }
   html,body{height:100%;}
   body{
-    font-family:"Plus Jakarta Sans",system-ui,sans-serif; color:var(--ink);
+    font-family:"Poppins",system-ui,sans-serif; color:var(--ink);
     background:var(--parch-100);
     background-image:
       radial-gradient(ellipse at 20% 0%, rgba(212,168,83,.10), transparent 55%),
       radial-gradient(ellipse at 100% 100%, rgba(15,76,58,.07), transparent 50%);
   }
   .font-arabic{font-family:"Amiri",serif;}
+  .font-display{font-family:"Crimson Pro",Georgia,"Times New Roman",serif; font-optical-sizing:auto; letter-spacing:0;}
   .ayah{font-family:"Amiri",serif; font-size:1.65rem; line-height:2.45; color:#1d1710; word-spacing:.06em;}
   .ayah .num{font-family:"Amiri",serif; color:var(--gold); font-size:1.1rem; padding:0 .25rem; white-space:nowrap;}
   .asbab-ar{font-family:"Amiri",serif; font-size:1.25rem; line-height:2.4; color:#1d1710; text-align:right; overflow-wrap:anywhere;}
@@ -65,7 +66,7 @@
 
   /* Map */
   #map{background:#E8DFCC;}
-  .leaflet-container{font-family:"Plus Jakarta Sans",sans-serif;}
+  .leaflet-container{font-family:"Poppins",sans-serif;}
   .leaflet-tile-pane{filter:sepia(.28) saturate(.92) contrast(1.02);}
   .leaflet-popup-content-wrapper,.leaflet-popup-tip{background:#FBF7EE; color:var(--ink); box-shadow:0 8px 24px -8px rgba(42,33,24,.4);}
   .leaflet-popup-content{margin:10px 14px; font-size:12.5px; line-height:1.45;}
@@ -124,11 +125,11 @@
 <header class="relative z-[1100] shrink-0 bg-emer-800 text-parch-100 border-b border-gold-500/40">
   <div class="h-14 px-3 lg:px-4 flex items-center gap-3">
     <!-- Brand -->
-    <a href="#" class="flex items-center gap-2.5 min-w-0" aria-label="Asbabun Nuzul Geohistorical Sandbox">
+    <a href="#" class="flex items-center gap-2.5 min-w-0" aria-label="Atlas Geohistoris Asbāb al-Nuzūl">
       <span aria-hidden="true" lang="ar" dir="rtl" class="shrink-0 font-arabic text-gold-300 text-[26px] leading-none pr-2.5 border-r border-gold-500/40 -mt-1">سَبَب</span>
       <div class="min-w-0 leading-tight">
-        <div class="font-extrabold tracking-tight text-[13.5px] sm:text-[15px] truncate">Asbabun Nuzul <span class="text-gold-300">Geohistorical</span> Sandbox</div>
-        <div class="hidden sm:block kicker text-parch-300/80 !text-[9.5px]">Atlas Sabab al-Nuzul · Hijaz abad ke-7</div>
+        <h1 class="font-bold tracking-tight text-[13.5px] sm:text-[15px] truncate">Atlas Geohistoris <span class="text-gold-300">Asbāb al-Nuzūl</span></h1>
+        <div class="hidden sm:block kicker text-parch-300/80 !text-[9.5px]">Kajian Lokasi &amp; Konteks Turunnya Wahyu · Hijaz Abad Ke-7 M</div>
       </div>
     </a>
 
@@ -138,7 +139,7 @@
     <div class="hidden md:flex items-center gap-2">
       <span class="kicker text-parch-300/80">Urutan</span>
       <div class="seg flex rounded-lg bg-emer-900/70 p-0.5 border border-parch-100/10" role="group" aria-label="Mode urutan wahyu">
-        <button data-order="chrono" aria-pressed="true" class="px-2.5 py-1 rounded-md text-[12px] font-semibold text-parch-200">Kronologis Nuzul</button>
+        <button data-order="chrono" aria-pressed="true" class="px-2.5 py-1 rounded-md text-[12px] font-semibold text-parch-200 whitespace-nowrap" title="Urut menurut waktu turunnya ayat">Waktu Turun</button>
         <button data-order="mushaf" aria-pressed="false" class="px-2.5 py-1 rounded-md text-[12px] font-semibold text-parch-200">Mushaf</button>
       </div>
     </div>
@@ -148,35 +149,35 @@
       <button id="layersBtn" aria-haspopup="true" aria-expanded="false" aria-controls="layersMenu"
         class="flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg border border-parch-100/20 hover:bg-emer-700 text-[12.5px] font-semibold">
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3 2 8l10 5 10-5-10-5Z"/><path d="m2 13 10 5 10-5"/><path d="m2 18 10 5 10-5" opacity=".5"/></svg>
-        <span class="hidden sm:inline">Lapisan Peta</span>
+        <span class="hidden sm:inline whitespace-nowrap">Pilihan Peta</span>
         <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
       </button>
       <div id="layersMenu" hidden role="menu"
         class="menu absolute right-0 mt-2 w-[300px] rounded-xl bg-parch-50 text-sand-900 shadow-2xl border hairline p-3">
-        <div class="kicker text-sand-600 mb-2">Tribal &amp; Geopolitical Layers</div>
+        <div class="kicker text-sand-600 mb-2">Tampilkan di Peta</div>
         <label class="flex gap-3 p-2 rounded-lg hover:bg-parch-100 cursor-pointer">
           <input type="checkbox" id="lyrRoutes" class="mt-0.5 accent-emer-700 w-4 h-4" />
           <span>
-            <span class="block font-semibold text-[13px]">Layer 1 · Jalur Perdagangan &amp; Hijrah</span>
+            <span class="block font-semibold text-[13px]">Jalur Dagang &amp; Hijrah</span>
             <span class="block text-[11.5px] text-sand-600 leading-snug">Riḥlat al-Syitā' (Makkah–Yaman), Riḥlat al-Ṣaif (Makkah–Syam), rute Hijrah 1 H.</span>
           </span>
         </label>
         <label class="flex gap-3 p-2 rounded-lg hover:bg-parch-100 cursor-pointer">
           <input type="checkbox" id="lyrTribes" class="mt-0.5 accent-emer-700 w-4 h-4" />
           <span>
-            <span class="block font-semibold text-[13px]">Layer 2 · Wilayah Kabilah Utama</span>
+            <span class="block font-semibold text-[13px]">Wilayah Kabilah (Suku)</span>
             <span class="block text-[11.5px] text-sand-600 leading-snug">Quraisy, Aus &amp; Khazraj, Tsaqif, Hawazin, Bani Nadhir &amp; Quraizhah, Ghassan/Romawi.</span>
           </span>
         </label>
         <label class="flex gap-3 p-2 rounded-lg hover:bg-parch-100 cursor-pointer">
           <input type="checkbox" id="lyrSites" class="mt-0.5 accent-emer-700 w-4 h-4" checked />
           <span>
-            <span class="block font-semibold text-[13px]">Titik Seluruh Peristiwa</span>
+            <span class="block font-semibold text-[13px]">Semua Lokasi Peristiwa</span>
             <span class="block text-[11.5px] text-sand-600 leading-snug">Penanda kecil untuk semua lokasi dalam dataset.</span>
           </span>
         </label>
         <div class="border-t hairline mt-2 pt-2">
-          <div class="kicker text-sand-600 mb-1.5">Peta Dasar</div>
+          <div class="kicker text-sand-600 mb-1.5">Jenis Peta</div>
           <div class="grid grid-cols-3 gap-1.5" role="radiogroup" aria-label="Peta dasar">
             <button data-base="topo" aria-checked="true" role="radio" class="base-btn text-[11.5px] font-semibold rounded-md border hairline py-1.5">Topografi</button>
             <button data-base="terrain" aria-checked="false" role="radio" class="base-btn text-[11.5px] font-semibold rounded-md border hairline py-1.5">Relief</button>
@@ -191,10 +192,13 @@
       </div>
     </div>
 
+    <!-- Panduan -->
+    <button id="guideBtn" class="w-8 h-8 grid place-items-center rounded-lg border border-parch-100/20 text-parch-100 hover:bg-emer-700 text-[14px] font-bold" aria-label="Cara memakai" title="Cara memakai">?</button>
+
     <!-- Journey -->
     <button id="journeyBtn" class="flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg bg-gold-500 hover:bg-gold-400 text-emer-900 text-[12.5px] font-bold">
       <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="6" cy="18" r="2.5"/><circle cx="18" cy="6" r="2.5"/><path d="M8.5 17.5c5 0 2-11 7-11"/></svg>
-      <span class="hidden sm:inline">Journey Simulator</span>
+      <span class="hidden sm:inline whitespace-nowrap">Hitung Jarak</span>
     </button>
   </div>
 
@@ -202,7 +206,7 @@
   <div class="md:hidden px-3 pb-2 flex items-center gap-2">
     <span class="kicker text-parch-300/80">Urutan</span>
     <div class="seg flex rounded-lg bg-emer-900/70 p-0.5 border border-parch-100/10" role="group" aria-label="Mode urutan wahyu (mobile)">
-      <button data-order="chrono" aria-pressed="true" class="px-2.5 py-1 rounded-md text-[12px] font-semibold text-parch-200">Kronologis Nuzul</button>
+      <button data-order="chrono" aria-pressed="true" class="px-2.5 py-1 rounded-md text-[12px] font-semibold text-parch-200 whitespace-nowrap" title="Urut menurut waktu turunnya ayat">Waktu Turun</button>
       <button data-order="mushaf" aria-pressed="false" class="px-2.5 py-1 rounded-md text-[12px] font-semibold text-parch-200">Mushaf</button>
     </div>
   </div>
@@ -220,8 +224,8 @@
           class="w-full pl-8 pr-3 py-2 rounded-lg bg-white/80 border hairline focus:outline-none focus:ring-2 focus:ring-emer-500/40 text-[13px] placeholder:text-sand-600/70" aria-label="Cari peristiwa" />
       </div>
       <div id="modeToggle" class="flex gap-1.5" role="group" aria-label="Mode daftar">
-        <button class="pill flex-1 px-2.5 py-1 rounded-full border hairline text-[11.5px] font-semibold bg-white/70" data-mode="sabab" aria-pressed="true">Kajian Sabab (15+)</button>
-        <button class="pill flex-1 px-2.5 py-1 rounded-full border hairline text-[11.5px] font-semibold bg-white/70" data-mode="surah" aria-pressed="false">Jelajah 114 Surah</button>
+        <button class="pill flex-1 px-2.5 py-1 rounded-full border hairline text-[11.5px] font-semibold bg-white/70" data-mode="sabab" aria-pressed="true" title="Peristiwa sebab turunnya ayat yang sudah dikaji">Peristiwa Nuzul</button>
+        <button class="pill flex-1 px-2.5 py-1 rounded-full border hairline text-[11.5px] font-semibold bg-white/70" data-mode="surah" aria-pressed="false">Semua 114 Surah</button>
       </div>
       <div id="surahTools" hidden class="space-y-2">
         <div id="surahFilter" class="flex flex-wrap gap-1.5" role="group" aria-label="Filter Makkiyah/Madaniyah">
@@ -244,7 +248,7 @@
       </div>
       <div class="flex items-center justify-between text-[11px] text-sand-600">
         <span id="listMeta" class="font-mono"></span>
-        <button id="phaseInfoBtn" class="underline decoration-dotted underline-offset-2 hover:text-emer-700">Tentang periodisasi</button>
+        <button id="phaseInfoBtn" class="underline decoration-dotted underline-offset-2 hover:text-emer-700">Apa arti fase ini?</button>
       </div>
       <div id="phaseInfo" hidden class="text-[11.5px] leading-snug text-sand-700 bg-parch-100 border hairline rounded-lg p-2.5">
         Periodisasi heuristik berbasis kronologi sirah: <b>Makkiyah Awal</b> (th. 1–4 kenabian: dakwah sirriyah s.d. awal jahriyah), <b>Pertengahan</b> (th. 5–9: persekusi, hijrah Habasyah, boikot Syi'b), <b>Akhir</b> (th. 10–13: <span class="term">'Ām al-Ḥuzn</span> s.d. Hijrah), <b>Madaniyah</b> (pasca-Hijrah, 1–10 H). Klasifikasi <span class="term">Makkiyah/Madaniyah</span> mengikuti kriteria <span class="term">zamānī</span> (sebelum/sesudah Hijrah), bukan tempat turun.
@@ -278,9 +282,9 @@
     </div>
 
     <!-- Floating Geo-Info Card -->
-    <div id="geoCard" class="absolute left-3 bottom-3 z-[500] w-[min(330px,calc(100%-1.5rem))] rounded-xl bg-parch-50/90 backdrop-blur border hairline shadow-xl">
+    <div id="geoCard" class="absolute left-3 bottom-3 z-[500] w-[min(330px,calc(100%-1.5rem))] rounded-md bg-parch-50/95 border border-sand-600/50">
       <button id="geoToggle" class="w-full flex items-center justify-between px-3 pt-2.5 pb-1.5" aria-expanded="true" aria-controls="geoBody">
-        <span class="kicker text-emer-700">Geo-Info · Lokasi Nuzul</span>
+        <span class="kicker text-emer-700">Lokasi Turunnya Ayat</span>
         <svg id="geoChevron" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="transition-transform"><path d="m6 15 6-6 6 6"/></svg>
       </button>
       <div id="geoBody" class="px-3 pb-3 text-[12px] space-y-1.5"></div>
@@ -288,19 +292,19 @@
   </section>
 
   <!-- ===== RIGHT PANEL ===== -->
-  <section id="panel-tafsir" data-panel="tafsir" class="panel flex-col min-h-0 lg:flex lg:w-[32%] lg:min-w-[340px] border-l hairline paper" aria-label="Bedah ayat">
+  <section id="panel-tafsir" data-panel="tafsir" class="panel flex-col min-h-0 lg:flex lg:w-[32%] lg:min-w-[340px] border-l hairline paper" aria-label="Penjelasan ayat">
     <div id="tafsirScroll" class="flex-1 min-h-0 overflow-y-auto scroll-thin">
       <div id="ayahHeader" class="p-4 border-b hairline"></div>
       <div class="sticky top-0 z-10 bg-parch-50/95 backdrop-blur border-b hairline px-2">
         <div class="flex" role="tablist" aria-label="Analisis konteks">
           <button role="tab" id="tab-micro" aria-controls="tp-micro" aria-selected="true" class="tab-btn flex-1 px-2 py-2.5 border-b-2 border-transparent text-[12px] font-bold text-sand-600 hover:text-emer-700">
-            <span class="tab-dot inline-block w-1.5 h-1.5 rounded-full bg-transparent align-middle mr-1"></span>Konteks Mikro</button>
+            <span class="tab-dot inline-block w-1.5 h-1.5 rounded-full bg-transparent align-middle mr-1"></span>Sebab Turun</button>
           <button role="tab" id="tab-macro" aria-controls="tp-macro" aria-selected="false" class="tab-btn flex-1 px-2 py-2.5 border-b-2 border-transparent text-[12px] font-bold text-sand-600 hover:text-emer-700">
-            <span class="tab-dot inline-block w-1.5 h-1.5 rounded-full bg-transparent align-middle mr-1"></span>Konteks Makro</button>
+            <span class="tab-dot inline-block w-1.5 h-1.5 rounded-full bg-transparent align-middle mr-1"></span>Latar Zaman</button>
           <button role="tab" id="tab-muna" aria-controls="tp-muna" aria-selected="false" class="tab-btn flex-1 px-2 py-2.5 border-b-2 border-transparent text-[12px] font-bold text-sand-600 hover:text-emer-700">
-            <span class="tab-dot inline-block w-1.5 h-1.5 rounded-full bg-transparent align-middle mr-1"></span>Munasabah</button>
+            <span class="tab-dot inline-block w-1.5 h-1.5 rounded-full bg-transparent align-middle mr-1"></span>Kaitan Ayat</button>
           <button role="tab" id="tab-mufassir" aria-controls="tp-mufassir" aria-selected="false" class="tab-btn flex-1 px-2 py-2.5 border-b-2 border-transparent text-[12px] font-bold text-sand-600 hover:text-emer-700">
-            <span class="tab-dot inline-block w-1.5 h-1.5 rounded-full bg-transparent align-middle mr-1"></span>Mufassir</button>
+            <span class="tab-dot inline-block w-1.5 h-1.5 rounded-full bg-transparent align-middle mr-1"></span>Kata Mufassir</button>
         </div>
       </div>
       <div class="p-4">
@@ -311,12 +315,12 @@
       </div>
     </div>
     <div class="shrink-0 border-t hairline p-3 bg-parch-50 flex items-center gap-2">
-      <button id="citeBtn" class="flex-1 flex items-center justify-center gap-2 px-3 py-2.5 rounded-lg bg-emer-700 hover:bg-emer-600 text-parch-50 font-bold text-[13px]">
+      <button id="citeBtn" class="flex-1 whitespace-nowrap flex items-center justify-center gap-2 px-3 py-2.5 rounded-lg bg-emer-700 hover:bg-emer-600 text-parch-50 font-bold text-[13px]">
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg>
-        Salin Sitasi Akademik
+        Salin Rujukan
       </button>
-      <button id="citePreviewBtn" class="px-3 py-2.5 rounded-lg border hairline bg-white/70 hover:bg-white text-[12px] font-semibold" aria-expanded="false" aria-controls="citePreview" title="Pratinjau sitasi">Pratinjau</button>
-      <button id="mdDownloadBtn" class="px-3 py-2.5 rounded-lg border hairline bg-white/70 hover:bg-white text-[12px] font-semibold whitespace-nowrap" title="Unduh ringkasan riset sebagai Markdown">Unduh Riset (.md)</button>
+      <button id="citePreviewBtn" class="whitespace-nowrap px-3 py-2.5 rounded-lg border hairline bg-white/70 hover:bg-white text-[12px] font-semibold" aria-expanded="false" aria-controls="citePreview" title="Lihat rujukan sebelum disalin">Lihat</button>
+      <button id="mdDownloadBtn" class="px-3 py-2.5 rounded-lg border hairline bg-white/70 hover:bg-white text-[12px] font-semibold whitespace-nowrap" title="Unduh ringkasan sebagai file teks (.md)">Unduh Catatan</button>
     </div>
     <div id="citePreview" hidden class="shrink-0 border-t hairline px-3 pb-3 pt-2 bg-parch-100 text-[11.5px] leading-relaxed max-h-48 overflow-y-auto scroll-thin"></div>
   </section>
@@ -341,9 +345,25 @@
   <button class="mtab relative flex flex-col items-center justify-center gap-0.5 text-sand-600 text-[11px] font-bold" data-target="tafsir">
     <span class="mtab-bar absolute top-0 left-6 right-6 h-0.5 bg-gold-500 opacity-0"></span>
     <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M4 5a2 2 0 0 1 2-2h12v16H6a2 2 0 0 0-2 2V5Z"/><path d="M4 19a2 2 0 0 1 2-2h12"/><path d="M9 7h6"/></svg>
-    Panel Tafsir
+    Tafsir
   </button>
 </nav>
+
+<!-- ===================== PANDUAN 3 LANGKAH ===================== -->
+<div id="guideModal" class="fixed inset-0 z-[2100] hidden" role="dialog" aria-modal="true" aria-labelledby="gTitle">
+  <div class="modal-backdrop absolute inset-0" data-gclose></div>
+  <div class="absolute inset-x-0 bottom-0 sm:inset-auto sm:top-1/2 sm:left-1/2 sm:-translate-x-1/2 sm:-translate-y-1/2 w-full sm:w-[440px] max-h-[92vh] overflow-y-auto bg-parch-50 rounded-t-2xl sm:rounded-2xl shadow-2xl border hairline p-5">
+    <h2 id="gTitle" class="text-[18px] font-bold text-emer-800 leading-tight">Cara memakai</h2>
+    <p class="text-[13px] text-sand-600 mt-1">Web ini memetakan tempat dan peristiwa turunnya ayat Al-Qur'an.</p>
+    <ol class="mt-4 space-y-3 text-[13.5px]">
+      <li class="flex gap-3"><span class="shrink-0 w-7 h-7 grid place-items-center rounded-full bg-emer-700 text-parch-50 font-bold">1</span><span><b>Pilih peristiwa</b> dari daftar. Ketik nama surah atau tempat di kotak cari bila perlu.<span class="lg:hidden"> Di HP, buka tab <b>Daftar Ayat</b>.</span></span></li>
+      <li class="flex gap-3"><span class="shrink-0 w-7 h-7 grid place-items-center rounded-full bg-emer-700 text-parch-50 font-bold">2</span><span><b>Lihat lokasinya di peta.</b> Ketuk titik di peta untuk keterangan tempat.<span class="lg:hidden"> Di HP, buka tab <b>Peta</b>.</span></span></li>
+      <li class="flex gap-3"><span class="shrink-0 w-7 h-7 grid place-items-center rounded-full bg-emer-700 text-parch-50 font-bold">3</span><span><b>Baca ayat dan sebab turunnya:</b> teks Arab, terjemahan, dan riwayat dari kitab asbabun nuzul.<span class="lg:hidden"> Di HP, buka tab <b>Tafsir</b>.</span></span></li>
+    </ol>
+    <p class="text-[12px] text-sand-600 mt-4">Panduan ini bisa dibuka lagi lewat tombol <b>?</b> di atas.</p>
+    <button id="gOk" data-gclose class="mt-4 w-full px-3 py-2.5 rounded-lg bg-emer-700 hover:bg-emer-600 text-parch-50 font-bold text-[13px]">Mulai</button>
+  </div>
+</div>
 
 <!-- ===================== JOURNEY MODAL ===================== -->
 <div id="journeyModal" class="fixed inset-0 z-[2000] hidden" role="dialog" aria-modal="true" aria-labelledby="jTitle">
@@ -351,7 +371,7 @@
   <div class="absolute inset-x-0 bottom-0 sm:inset-auto sm:top-1/2 sm:left-1/2 sm:-translate-x-1/2 sm:-translate-y-1/2 w-full sm:w-[560px] max-h-[92vh] overflow-y-auto scroll-thin bg-parch-50 rounded-t-2xl sm:rounded-2xl shadow-2xl border hairline">
     <div class="sticky top-0 bg-parch-50/95 backdrop-blur px-5 pt-4 pb-3 border-b hairline flex items-start gap-3">
       <div class="flex-1">
-        <div class="kicker text-gold-600">Geo-Distance &amp; Journey Simulator</div>
+        <div class="kicker text-gold-600">Hitung Jarak &amp; Waktu Tempuh</div>
         <h2 id="jTitle" class="text-[18px] font-extrabold text-emer-800 leading-tight">Simulasi Jarak &amp; Waktu Tempuh Zaman Nabi</h2>
       </div>
       <button class="w-8 h-8 grid place-items-center rounded-lg hover:bg-parch-200" data-close aria-label="Tutup">
@@ -375,7 +395,7 @@
 
       <div class="grid sm:grid-cols-2 gap-3">
         <label class="block">
-          <span class="kicker text-sand-600">Faktor liku medan (rute darat ÷ garis udara)</span>
+          <span class="kicker text-sand-600">Kelokan jalan (jalan darat dibanding garis lurus)</span>
           <div class="flex items-center gap-2 mt-1">
             <input id="jTort" type="range" min="1" max="1.6" step="0.05" value="1.25" class="flex-1 accent-emer-700" />
             <span id="jTortVal" class="font-mono text-[12px] w-10 text-right">1.25×</span>
@@ -696,7 +716,7 @@ function filteredEvents(){
 function renderList(){
   if (state.mode === 'surah'){ renderSurahList(); return; }
   const arr = filteredEvents();
-  document.getElementById('listMeta').textContent = `${arr.length} dari ${EVENTS.length} peristiwa · ${state.order === 'chrono' ? 'kronologis' : 'mushaf'}`;
+  document.getElementById('listMeta').textContent = `${arr.length} dari ${EVENTS.length} peristiwa · ${state.order === 'chrono' ? 'urut waktu turun' : 'urut mushaf'}`;
   if (!arr.length){
     listEl.innerHTML = `<li class="text-center text-sand-600 text-[13px] py-10">Tidak ada peristiwa yang cocok.<br><button class="mt-2 underline text-emer-700" id="resetFilter">Reset filter</button></li>`;
     document.getElementById('resetFilter').onclick = () => { state.query=''; state.phase='all'; document.getElementById('search').value=''; syncPills(); renderList(); };
@@ -720,15 +740,8 @@ function renderList(){
               <div class="text-[11px] font-semibold text-sand-600 truncate">QS ${esc(e.surahName)}</div>
               <div class="font-arabic text-[15px] text-sand-700 leading-none shrink-0" dir="rtl" lang="ar">${e.surahAr}</div>
             </div>
-            <div class="font-bold text-[13.5px] leading-snug text-sand-900 mt-0.5">${esc(e.title)}</div>
-            <div class="flex items-center gap-1 text-[11.5px] text-sand-600 mt-1">
-              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="shrink-0"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
-              <span class="truncate">${esc(e.place)}</span>
-            </div>
-            <div class="flex flex-wrap items-center gap-1.5 mt-2">
-              <span class="font-mono text-[10.5px] font-semibold px-1.5 py-0.5 rounded bg-parch-100 border hairline text-sand-800">${esc(e.year.split(' · ')[0])}</span>
-              <span class="text-[10.5px] font-bold px-1.5 py-0.5 rounded" style="color:${ph.color}; background:${ph.color}14">${e.status}</span>
-            </div>
+            <div class="font-display font-semibold text-[16px] leading-snug text-sand-900 mt-0.5">${esc(e.title)}</div>
+            <div class="text-[11.5px] text-sand-600 mt-1 leading-snug">${esc(e.place)} ·${esc(e.year.split(' · ')[0])}</div>
           </div>
         </div>
       </button>
@@ -775,7 +788,7 @@ function renderGeoCard(e){
       <div class="rounded-lg bg-white/70 border hairline px-2 py-1.5"><div class="kicker text-sand-600 !text-[9px]">↔ Masjid Nabawi</div><div class="font-mono font-semibold text-[12.5px]">${dN < 1 ? fmt(dN*1000)+' m' : fmt(dN, dN<20?1:0)+' km'}</div></div>
     </div>
     <details class="group" open>
-      <summary class="kicker text-sand-600 flex items-center gap-1 pt-1">Kondisi Topografi <span class="group-open:rotate-90 transition-transform">›</span></summary>
+      <summary class="kicker text-sand-600 flex items-center gap-1 pt-1">Kondisi Alam Sekitar <span class="group-open:rotate-90 transition-transform">›</span></summary>
       <p class="text-[11.5px] leading-snug text-sand-800 mt-1">${e.topo}</p>
     </details>
     ${qibla}`;
@@ -865,7 +878,7 @@ function renderMufassir(e){
         <ul class="mt-2 text-[11.5px] list-disc pl-5 text-sand-700">${MUFASSIR_REFS.kontemporer.map(r => `<li>${r}</li>`).join('')}</ul>
       </section>
     </div>
-    ${m.auto ? '<p class="text-[10.5px] text-sand-600 mt-3">Catatan: ringkasan ini disintesis otomatis dari Konteks Mikro (kolom klasik) dan Konteks Makro (kolom kontemporer), bukan kutipan langsung para mufassir. Verifikasi pada kitab aslinya.</p>' : ''}`;
+    ${m.auto ? '<p class="text-[10.5px] text-sand-600 mt-3">Catatan: ringkasan ini disintesis otomatis dari tab Sebab Turun (kolom klasik) dan Latar Zaman (kolom kontemporer), bukan kutipan langsung para mufassir. Verifikasi pada kitab aslinya.</p>' : ''}`;
 }
 
 function renderTafsir(e){
@@ -874,16 +887,16 @@ function renderTafsir(e){
   document.getElementById('ayahHeader').innerHTML = `
     <div class="flex items-start justify-between gap-3">
       <div>
-        <div class="kicker text-gold-600">Bedah Ayat · ${state.order==='chrono'?'Kronologis':'Mushaf'}</div>
-        <h2 class="text-[18px] font-extrabold text-emer-800 leading-tight mt-0.5">QS ${esc(e.surahName)} [${e.surah}]: ${e.ayat}</h2>
-        <div class="text-[12.5px] text-sand-700 font-semibold mt-0.5">${esc(e.title)}</div>
+        <div class="kicker text-gold-600">Penjelasan Ayat · ${state.order==='chrono'?'Urut Turun':'Urut Mushaf'}</div>
+        <h2 class="font-display text-[22px] font-bold text-emer-800 leading-tight mt-0.5">QS ${esc(e.surahName)} [${e.surah}]: ${e.ayat}</h2>
+        <div class="font-display text-[16px] text-sand-700 font-semibold leading-snug mt-0.5">${esc(e.title)}</div>
       </div>
       <div class="font-arabic text-[26px] leading-none text-emer-700 shrink-0" dir="rtl" lang="ar">${e.surahAr}</div>
     </div>
     <div class="flex flex-wrap gap-1.5 mt-3">
       <span class="text-[11px] font-bold px-2 py-0.5 rounded-full text-parch-50" style="background:${ph.color}">${e.status}</span>
       ${ph.label !== e.status ? `<span class="text-[11px] font-semibold px-2 py-0.5 rounded-full border hairline bg-white/70">${ph.label}</span>` : ''}
-      <span class="text-[11px] font-mono font-semibold px-2 py-0.5 rounded-full border hairline bg-white/70" title="Urutan nuzul surah menurut daftar Mushaf Standar Mesir (al-Azhar)">Tartīb Nuzūl ${e.nuzulOrder ? 'ke-'+e.nuzulOrder+'/114' : 'tidak dirinci'}</span>
+      <span class="text-[11px] font-mono font-semibold px-2 py-0.5 rounded-full border hairline bg-white/70" title="Urutan nuzul surah menurut daftar Mushaf Standar Mesir (al-Azhar)">Urutan turun ${e.nuzulOrder ? 'ke-'+e.nuzulOrder+'/114' : 'tidak dirinci'}</span>
       <span class="text-[11px] font-mono font-semibold px-2 py-0.5 rounded-full border hairline bg-white/70">${esc(e.year)}</span>
     </div>
     ${e.keyNote?`<div class="text-[11px] text-sand-600 mt-2 font-mono">${e.keyNote} — teks 142–143 lihat mushaf.</div>`:''}
@@ -1038,7 +1051,7 @@ async function copyCitation(){
     try { ok = document.execCommand('copy'); } catch(_){ ok = false; }
     ta.remove();
   }
-  toast(ok ? 'Sitasi akademik tersalin ke clipboard.' : 'Gagal menyalin — buka Pratinjau dan salin manual.');
+  toast(ok ? 'Rujukan tersalin. Tempel di dokumen Anda.' : 'Gagal menyalin. Buka Lihat Rujukan lalu salin manual.');
 }
 
 /* =====================================================================
@@ -1089,7 +1102,7 @@ function parseAyatRange(max){
 function buildSurahEvent(d, a, b){
   const mk = d.tempatTurun === 'Mekah';
   const ayat = d.ayat.filter(x => x.nomorAyat >= a && x.nomorAyat <= b);
-  const place = mk ? 'Makkah (default koordinat Makkiyah)' : 'Madinah (default koordinat Madaniyah)';
+  const place = mk ? 'Makkah (Titik rujukan Makkah)' : 'Madinah (Titik rujukan Madinah)';
   const prev = d.suratSebelumnya, next = d.suratSelanjutnya;
   return {
     id:`sr-${d.nomor}`, surah:d.nomor, surahName:d.namaLatin, surahAr:d.nama,
@@ -1159,7 +1172,7 @@ async function renderSurahList(){
             <span class="shrink-0 font-mono text-[11px] font-semibold px-1.5 py-1 rounded-md bg-parch-200 text-sand-800 leading-none mt-0.5">${s.nomor}</span>
             <div class="min-w-0 flex-1">
               <div class="flex items-baseline justify-between gap-2">
-                <div class="font-bold text-[13.5px] text-sand-900 truncate">${esc(s.namaLatin)}</div>
+                <div class="font-display font-semibold text-[16px] text-sand-900 truncate">${esc(s.namaLatin)}</div>
                 <div class="font-arabic text-[15px] text-sand-700 leading-none shrink-0" dir="rtl" lang="ar">${s.nama}</div>
               </div>
               <div class="text-[11.5px] text-sand-600 mt-0.5">${esc(s.arti)} · ${s.jumlahAyat} ayat</div>
@@ -1289,7 +1302,7 @@ function asbabEntryHtml(en){
       <div class="text-[11px] font-mono text-sand-600">${en.shamela_url
         ? `hlm. ${esc(en.page)}${en.page_end && en.page_end !== en.page ? '–' + esc(en.page_end) : ''} · QS ${en.surah}:${asbabRange(en)} · <a href="${esc(en.shamela_url)}" target="_blank" rel="noopener noreferrer" class="underline decoration-dotted underline-offset-2 text-emer-700 hover:text-emer-800">buka di Syamilah ↗</a>`
         : `Juz ${esc(en.part)} · hlm. ${esc(en.page)} <span class="text-sand-600/80">(edisi digital Quranpedia.net)</span> · QS ${en.surah}:${asbabRange(en)}`}</div>
-      <button class="asb-copy text-[11px] font-semibold px-2 py-1 rounded-full border hairline bg-white/80 text-emer-700 hover:border-gold-500" data-id="${en.id}">Salin Sitasi (Chicago 16th)</button>
+      <button class="asb-copy text-[11px] font-semibold px-2 py-1 rounded-full border hairline bg-white/80 text-emer-700 hover:border-gold-500" data-id="${en.id}" title="Format Chicago edisi 16">Salin Rujukan</button>
     </div>
     <div class="asbab-ar" dir="rtl" lang="ar">${en.arabic_html}</div>
   </article>`;
@@ -1385,7 +1398,7 @@ document.addEventListener('click', ev => {
   const c = ev.target.closest('.asb-copy');
   if (c){
     const en = ASBAB.byId.get(c.dataset.id);
-    if (en) copyText(chicagoAsbab(en)).then(ok => toast(ok ? 'Sitasi Chicago 16th tersalin.' : 'Gagal menyalin sitasi.'));
+    if (en) copyText(chicagoAsbab(en)).then(ok => toast(ok ? 'Rujukan (format Chicago) tersalin.' : 'Gagal menyalin sitasi.'));
     return;
   }
   const bd = ev.target.closest('.asb-badge');
@@ -1401,8 +1414,8 @@ document.querySelectorAll('[data-order]').forEach(b => b.addEventListener('click
   state.order = b.dataset.order;
   document.querySelectorAll('[data-order]').forEach(x => x.setAttribute('aria-pressed', x.dataset.order === state.order));
   renderList();
-  const e = byId[state.activeId]; if (e) document.querySelector('#ayahHeader .kicker').textContent = `Bedah Ayat · ${state.order==='chrono'?'Kronologis':'Mushaf'}`;
-  toast(state.order === 'chrono' ? 'Urutan: Kronologis Nuzul (13 SH → 10 H)' : 'Urutan: Mushaf (Surah 1 → 114)');
+  const e = byId[state.activeId]; if (e) document.querySelector('#ayahHeader .kicker').textContent = `Penjelasan Ayat · ${state.order==='chrono'?'Urut Turun':'Urut Mushaf'}`;
+  toast(state.order === 'chrono' ? 'Urutan: waktu turun (13 SH → 10 H)' : 'Urutan: Mushaf (Surah 1 → 114)');
 }));
 // phase pills
 function syncPills(){ document.querySelectorAll('#phasePills .pill').forEach(p => p.setAttribute('aria-pressed', p.dataset.phase === state.phase)); }
@@ -1535,12 +1548,12 @@ function computeJourney(){
     <div class="text-[11.5px] text-sand-600 mt-1 font-mono">Arah awal ${brg.toFixed(1)}° (${compass(brg)})</div>
     <div class="grid sm:grid-cols-2 gap-2 mt-3">
       <div class="rounded-lg bg-parch-100 border hairline p-2.5">
-        <div class="flex items-center gap-1.5 font-bold text-[12.5px]">🚶 Berjalan kaki <span class="font-mono text-[10.5px] text-sand-600">4 km/j</span></div>
+        <div class="flex items-center gap-1.5 font-bold text-[12.5px]">Berjalan kaki<span class="font-mono text-[10.5px] text-sand-600">4 km/j</span></div>
         <div class="font-mono text-[15px] font-semibold mt-0.5">${fmt(walkH, 1)} jam bersih</div>
         <div class="text-[11.5px] text-sand-700">≈ ${dayStr(walkD)} @ ${hrs} jam/hari</div>
       </div>
       <div class="rounded-lg bg-parch-100 border hairline p-2.5">
-        <div class="flex items-center gap-1.5 font-bold text-[12.5px]">🐪 Kafilah unta <span class="font-mono text-[10.5px] text-sand-600">35–45 km/hari</span></div>
+        <div class="flex items-center gap-1.5 font-bold text-[12.5px]">Kafilah unta<span class="font-mono text-[10.5px] text-sand-600">35–45 km/hari</span></div>
         <div class="font-mono text-[15px] font-semibold mt-0.5">${dayStr(camelMin)} – ${dayStr(camelMax)}</div>
         <div class="text-[11.5px] text-sand-700">sekitar ${fmt(Math.ceil(camelMin))}–${fmt(Math.ceil(camelMax))} kali bermalam</div>
       </div>
@@ -1573,6 +1586,16 @@ document.getElementById('jShow').onclick = () => {
 };
 document.getElementById('jClear').onclick = () => { layerJourney.clearLayers(); toast('Garis simulasi dihapus.'); };
 const jModal = document.getElementById('journeyModal');
+/* ---- Panduan 3 langkah: tampil sekali di kunjungan pertama ---- */
+const gModal = document.getElementById('guideModal');
+let gPrevFocus = null;
+function openGuide(){ gPrevFocus = document.activeElement; gModal.classList.remove('hidden'); setTimeout(() => document.getElementById('gOk').focus(), 30); }
+function closeGuide(){ if (gModal.classList.contains('hidden')) return; gModal.classList.add('hidden'); try { localStorage.setItem('guideSeen', '1'); } catch (_) {} if (gPrevFocus) gPrevFocus.focus(); }
+document.getElementById('guideBtn').addEventListener('click', openGuide);
+gModal.addEventListener('click', ev => { if (ev.target.closest('[data-gclose]')) closeGuide(); });
+document.addEventListener('keydown', ev => { if (ev.key === 'Escape') closeGuide(); });
+try { if (!localStorage.getItem('guideSeen')) openGuide(); } catch (_) { openGuide(); }
+
 let jPrevFocus = null;
 function openJourney(){ jPrevFocus = document.activeElement; jModal.classList.remove('hidden'); computeJourney(); setTimeout(() => jFrom.focus(), 30); }
 function closeJourney(){ if (jModal.classList.contains('hidden')) return; jModal.classList.add('hidden'); if (jPrevFocus) jPrevFocus.focus(); }
